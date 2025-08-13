@@ -1,0 +1,8 @@
+archive: aqbil.zip
+test_cases:
+- in: aqbil/1satu.in
+  out: aqbil/1satu.out
+  points: 15
+- in: aqbil/2dua.in
+  out: aqbil/2dua.out
+  points: 10

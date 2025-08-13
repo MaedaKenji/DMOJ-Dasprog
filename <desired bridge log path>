@@ -1,0 +1,2301 @@
+INFO 2025-07-08 14:37:35,655 daemon Exiting due to SIGINT
+INFO 2025-07-08 16:39:49,823 judge_handler Judge connected from: ('172.19.0.6', 46022)
+INFO 2025-07-08 16:39:49,842 judge_handler Judge authenticated: ('172.19.0.6', 46022) (judge)
+INFO 2025-07-08 17:08:03,926 judge_handler Judge disconnected from: ('172.19.0.6', 46022) with name judge
+INFO 2025-07-08 17:09:56,942 judge_handler Judge connected from: ('172.19.0.6', 45590)
+INFO 2025-07-08 17:09:56,960 judge_handler Judge authenticated: ('172.19.0.6', 45590) (judge)
+INFO 2025-07-08 17:13:17,145 daemon Exiting due to SIGINT
+INFO 2025-07-08 17:14:51,210 judge_handler Judge connected from: ('172.19.0.6', 46934)
+INFO 2025-07-08 17:14:51,230 judge_handler Judge authenticated: ('172.19.0.6', 46934) (judge)
+INFO 2025-07-08 17:16:05,615 judge_list Free judges: 1
+INFO 2025-07-08 17:16:05,615 judge_list Dispatched submission 1 to: judge
+INFO 2025-07-08 17:16:05,634 judge_handler Submission acknowledged: 1
+INFO 2025-07-08 17:16:05,713 judge_handler judge: Submission generated compiler messages: 1
+INFO 2025-07-08 17:16:05,715 judge_handler judge: Grading has begun on: 1
+ERROR 2025-07-08 17:16:05,718 judge_handler Judge judge failed while handling submission 1
+Traceback (most recent call last):
+  File "/home/dmoj/site/judge/bridge/judge_handler.py", line 458, in on_internal_error
+    raise ValueError('\n\n' + packet['message'])
+ValueError: 
+
+Traceback (most recent call last):
+  File "/judge/dmoj/problem.py", line 271, in open
+    return open(os.path.join(self.problem_root_dir, key), 'rb')
+FileNotFoundError: [Errno 2] No such file or directory: '/problems/aplusb/1.in'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/judge/dmoj/judge.py", line 415, in _worker_process_main
+    ipc_msg = next(case_gen)
+  File "/judge/dmoj/judge.py", line 506, in _grade_cases
+    result = self.grader.grade(case)
+  File "/judge/dmoj/graders/standard.py", line 21, in grade
+    input_file = case.input_data_io()
+  File "/judge/dmoj/problem.py", line 463, in input_data_io
+    result = self._input_data_io = self._make_input_data_io()
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/judge/dmoj/problem.py", line 480, in _make_input_data_io
+    return self.problem.problem_data.as_fd(self.config['in'], normalize=not self.has_binary_data)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/judge/dmoj/problem.py", line 280, in as_fd
+    with self.open(key) as f:
+         ~~~~~~~~~^^^^^
+  File "/judge/dmoj/problem.py", line 276, in open
+    raise KeyError('file "%s" could not be found in "%s"' % (key, self.problem_root_dir))
+KeyError: 'file "1.in" could not be found in "/problems/aplusb"'
+
+INFO 2025-07-08 17:16:05,728 judge_list Judge available after grading 1: judge
+INFO 2025-07-08 17:20:56,408 judge_list Free judges: 1
+INFO 2025-07-08 17:20:56,408 judge_list Dispatched submission 2 to: judge
+INFO 2025-07-08 17:20:56,427 judge_handler Submission acknowledged: 2
+INFO 2025-07-08 17:20:56,515 judge_handler judge: Submission generated compiler messages: 2
+INFO 2025-07-08 17:20:56,517 judge_handler judge: Grading has begun on: 2
+ERROR 2025-07-08 17:20:56,520 judge_handler Judge judge failed while handling submission 2
+Traceback (most recent call last):
+  File "/home/dmoj/site/judge/bridge/judge_handler.py", line 458, in on_internal_error
+    raise ValueError('\n\n' + packet['message'])
+ValueError: 
+
+Traceback (most recent call last):
+  File "/judge/dmoj/problem.py", line 271, in open
+    return open(os.path.join(self.problem_root_dir, key), 'rb')
+FileNotFoundError: [Errno 2] No such file or directory: '/problems/aplusb/1.in'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/judge/dmoj/judge.py", line 415, in _worker_process_main
+    ipc_msg = next(case_gen)
+  File "/judge/dmoj/judge.py", line 506, in _grade_cases
+    result = self.grader.grade(case)
+  File "/judge/dmoj/graders/standard.py", line 21, in grade
+    input_file = case.input_data_io()
+  File "/judge/dmoj/problem.py", line 463, in input_data_io
+    result = self._input_data_io = self._make_input_data_io()
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/judge/dmoj/problem.py", line 480, in _make_input_data_io
+    return self.problem.problem_data.as_fd(self.config['in'], normalize=not self.has_binary_data)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/judge/dmoj/problem.py", line 280, in as_fd
+    with self.open(key) as f:
+         ~~~~~~~~~^^^^^
+  File "/judge/dmoj/problem.py", line 276, in open
+    raise KeyError('file "%s" could not be found in "%s"' % (key, self.problem_root_dir))
+KeyError: 'file "1.in" could not be found in "/problems/aplusb"'
+
+INFO 2025-07-08 17:20:56,525 judge_list Judge available after grading 2: judge
+INFO 2025-07-08 17:21:32,029 judge_list Free judges: 1
+INFO 2025-07-08 17:21:32,029 judge_list Dispatched submission 3 to: judge
+INFO 2025-07-08 17:21:32,048 judge_handler Submission acknowledged: 3
+INFO 2025-07-08 17:21:32,124 judge_handler judge: Submission generated compiler messages: 3
+INFO 2025-07-08 17:21:32,128 judge_handler judge: Grading has begun on: 3
+INFO 2025-07-08 17:21:32,131 judge_handler judge: 1 test case(s) completed on: 3
+INFO 2025-07-08 17:21:32,135 judge_handler judge: Grading has ended on: 3
+INFO 2025-07-08 17:21:32,135 judge_list Judge available after grading 3: judge
+INFO 2025-07-08 17:22:47,138 judge_list Free judges: 1
+INFO 2025-07-08 17:22:47,138 judge_list Dispatched submission 4 to: judge
+INFO 2025-07-08 17:22:47,160 judge_handler Submission acknowledged: 4
+INFO 2025-07-08 17:22:47,236 judge_handler judge: Submission generated compiler messages: 4
+INFO 2025-07-08 17:22:47,239 judge_handler judge: Grading has begun on: 4
+INFO 2025-07-08 17:22:47,243 judge_handler judge: 1 test case(s) completed on: 4
+INFO 2025-07-08 17:22:47,247 judge_handler judge: Grading has ended on: 4
+INFO 2025-07-08 17:22:47,247 judge_list Judge available after grading 4: judge
+INFO 2025-07-08 17:23:59,304 judge_list Free judges: 1
+INFO 2025-07-08 17:23:59,304 judge_list Dispatched submission 5 to: judge
+INFO 2025-07-08 17:23:59,323 judge_handler Submission acknowledged: 5
+ERROR 2025-07-08 17:23:59,343 judge_handler Judge judge failed while handling submission 5
+Traceback (most recent call last):
+  File "/home/dmoj/site/judge/bridge/judge_handler.py", line 458, in on_internal_error
+    raise ValueError('\n\n' + packet['message'])
+ValueError: 
+
+Traceback (most recent call last):
+  File "/judge/dmoj/judge.py", line 415, in _worker_process_main
+    ipc_msg = next(case_gen)
+  File "/judge/dmoj/judge.py", line 454, in _grade_cases
+    problem = Problem(
+        self.submission.problem_id, self.submission.time_limit, self.submission.memory_limit, self.submission.meta
+    )
+  File "/judge/dmoj/problem.py", line 73, in __init__
+    assert root_dir is not None
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+INFO 2025-07-08 17:23:59,348 judge_list Judge available after grading 5: judge
+INFO 2025-07-08 17:24:26,328 daemon Exiting due to SIGINT
+INFO 2025-07-08 17:24:41,335 judge_handler Judge connected from: ('172.19.0.6', 58940)
+INFO 2025-07-08 17:24:41,356 judge_handler Judge authenticated: ('172.19.0.6', 58940) (judge)
+INFO 2025-07-08 17:30:01,231 judge_handler Judge disconnected from: ('172.19.0.6', 58940) with name judge
+INFO 2025-07-08 17:30:11,025 judge_handler Judge connected from: ('172.19.0.6', 42860)
+INFO 2025-07-08 17:30:11,047 judge_handler Judge authenticated: ('172.19.0.6', 42860) (judge)
+INFO 2025-07-08 17:31:43,935 judge_list Free judges: 1
+INFO 2025-07-08 17:31:43,936 judge_list Dispatched submission 4 to: judge
+INFO 2025-07-08 17:31:43,955 judge_handler Submission acknowledged: 4
+INFO 2025-07-08 17:31:44,045 judge_handler judge: Submission generated compiler messages: 4
+INFO 2025-07-08 17:31:44,047 judge_handler judge: Grading has begun on: 4
+INFO 2025-07-08 17:31:44,063 judge_handler judge: 2 test case(s) completed on: 4
+INFO 2025-07-08 17:31:44,066 judge_handler judge: Grading has ended on: 4
+INFO 2025-07-08 17:31:44,066 judge_list Judge available after grading 4: judge
+INFO 2025-07-08 17:45:52,223 daemon Exiting due to SIGINT
+INFO 2025-07-08 17:46:06,807 judge_handler Judge connected from: ('172.19.0.6', 46566)
+INFO 2025-07-08 17:46:06,826 judge_handler Judge authenticated: ('172.19.0.6', 46566) (judge)
+INFO 2025-07-08 17:47:55,541 judge_list Free judges: 1
+INFO 2025-07-08 17:47:55,541 judge_list Dispatched submission 6 to: judge
+INFO 2025-07-08 17:47:55,560 judge_handler Submission acknowledged: 6
+INFO 2025-07-08 17:47:55,746 judge_handler judge: Submission generated compiler messages: 6
+INFO 2025-07-08 17:47:55,747 judge_handler judge: Grading has begun on: 6
+INFO 2025-07-08 17:47:55,769 judge_handler judge: 2 test case(s) completed on: 6
+INFO 2025-07-08 17:47:55,771 judge_handler judge: Grading has ended on: 6
+INFO 2025-07-08 17:47:55,772 judge_list Judge available after grading 6: judge
+INFO 2025-07-08 17:51:16,138 judge_list Free judges: 0
+INFO 2025-07-08 17:51:16,138 judge_list Queued submission: 7
+INFO 2025-07-08 17:51:47,990 judge_list Free judges: 0
+INFO 2025-07-08 17:51:47,990 judge_list Queued submission: 8
+INFO 2025-07-08 17:51:58,405 judge_handler judge: Updated problem list
+INFO 2025-07-08 17:52:22,638 judge_list Abort request: 8
+INFO 2025-07-08 17:52:48,140 judge_list Free judges: 0
+INFO 2025-07-08 17:52:48,141 judge_list Queued submission: 9
+INFO 2025-07-08 17:53:04,088 judge_list Abort request: 9
+INFO 2025-07-08 17:55:37,250 judge_list Free judges: 0
+INFO 2025-07-08 17:55:37,250 judge_list Queued submission: 10
+INFO 2025-07-08 17:56:07,270 judge_list Abort request: 10
+INFO 2025-07-08 17:56:55,128 daemon Exiting due to SIGINT
+INFO 2025-07-08 17:57:10,055 judge_handler Judge connected from: ('172.19.0.6', 41844)
+INFO 2025-07-08 17:57:10,085 judge_handler Judge authenticated: ('172.19.0.6', 41844) (judge)
+INFO 2025-07-08 17:57:31,477 judge_list Free judges: 1
+INFO 2025-07-08 17:57:31,477 judge_list Dispatched submission 11 to: judge
+INFO 2025-07-08 17:57:31,513 judge_handler Submission acknowledged: 11
+INFO 2025-07-08 17:57:31,624 judge_handler judge: Submission generated compiler messages: 11
+INFO 2025-07-08 17:57:31,626 judge_handler judge: Grading has begun on: 11
+INFO 2025-07-08 17:57:31,645 judge_handler judge: 2 test case(s) completed on: 11
+INFO 2025-07-08 17:57:31,652 judge_handler judge: Grading has ended on: 11
+INFO 2025-07-08 17:57:31,652 judge_list Judge available after grading 11: judge
+INFO 2025-07-08 17:57:45,011 judge_list Free judges: 1
+INFO 2025-07-08 17:57:45,012 judge_list Dispatched submission 12 to: judge
+INFO 2025-07-08 17:57:45,041 judge_handler Submission acknowledged: 12
+INFO 2025-07-08 17:57:45,140 judge_handler judge: Submission generated compiler messages: 12
+INFO 2025-07-08 17:57:45,141 judge_handler judge: Grading has begun on: 12
+INFO 2025-07-08 17:57:45,159 judge_handler judge: 1 test case(s) completed on: 12
+INFO 2025-07-08 17:57:45,163 judge_handler judge: 1 test case(s) completed on: 12
+INFO 2025-07-08 17:57:45,165 judge_handler judge: Grading has ended on: 12
+INFO 2025-07-08 17:57:45,165 judge_list Judge available after grading 12: judge
+INFO 2025-07-08 17:58:47,275 judge_list Free judges: 1
+INFO 2025-07-08 17:58:47,276 judge_list Dispatched submission 12 to: judge
+INFO 2025-07-08 17:58:47,301 judge_handler Submission acknowledged: 12
+INFO 2025-07-08 17:58:47,421 judge_handler judge: Submission generated compiler messages: 12
+INFO 2025-07-08 17:58:47,423 judge_handler judge: Grading has begun on: 12
+INFO 2025-07-08 17:58:47,445 judge_handler judge: 2 test case(s) completed on: 12
+INFO 2025-07-08 17:58:47,448 judge_handler judge: Grading has ended on: 12
+INFO 2025-07-08 17:58:47,448 judge_list Judge available after grading 12: judge
+INFO 2025-07-08 17:59:39,973 judge_handler judge: Updated problem list
+INFO 2025-07-08 17:59:45,858 judge_handler judge: Updated problem list
+INFO 2025-07-08 17:59:45,866 judge_handler judge: Updated problem list
+INFO 2025-07-09 07:30:33,083 judge_handler Judge connected from: ('172.19.0.6', 41568)
+INFO 2025-07-09 07:30:33,114 judge_handler Judge authenticated: ('172.19.0.6', 41568) (judge)
+INFO 2025-07-09 07:47:17,378 judge_handler Judge connected from: ('172.19.0.6', 34418)
+INFO 2025-07-09 07:47:17,397 judge_handler Judge authenticated: ('172.19.0.6', 34418) (judge)
+INFO 2025-07-09 07:57:34,648 judge_handler Judge connected from: ('172.19.0.6', 49746)
+INFO 2025-07-09 07:57:34,666 judge_handler Judge authenticated: ('172.19.0.6', 49746) (judge)
+INFO 2025-07-11 06:36:06,641 judge_handler Judge connected from: ('172.19.0.5', 60508)
+INFO 2025-07-11 06:36:06,663 judge_handler Judge authenticated: ('172.19.0.5', 60508) (judge)
+INFO 2025-07-19 08:44:12,848 judge_handler Judge connected from: ('172.19.0.5', 37296)
+INFO 2025-07-19 08:44:12,867 judge_handler Judge authenticated: ('172.19.0.5', 37296) (judge)
+INFO 2025-07-20 07:57:52,177 judge_handler Judge connected from: ('172.19.0.4', 48620)
+INFO 2025-07-20 07:57:52,197 judge_handler Judge authenticated: ('172.19.0.4', 48620) (judge)
+INFO 2025-08-01 04:03:14,706 judge_handler Judge connected from: ('172.19.0.4', 42406)
+INFO 2025-08-01 04:03:14,726 judge_handler Judge authenticated: ('172.19.0.4', 42406) (judge)
+INFO 2025-08-01 04:16:07,043 judge_handler Judge connected from: ('172.19.0.4', 39058)
+INFO 2025-08-01 04:16:07,063 judge_handler Judge authenticated: ('172.19.0.4', 39058) (judge)
+INFO 2025-08-01 04:25:21,369 judge_handler Judge connected from: ('172.19.0.6', 52614)
+INFO 2025-08-01 04:25:21,389 judge_handler Judge authenticated: ('172.19.0.6', 52614) (judge)
+INFO 2025-08-01 04:32:19,243 judge_handler Judge connected from: ('172.19.0.3', 56988)
+INFO 2025-08-01 04:32:19,264 judge_handler Judge authenticated: ('172.19.0.3', 56988) (judge)
+INFO 2025-08-02 18:47:11,000 judge_list Free judges: 1
+INFO 2025-08-02 18:47:11,004 judge_list Dispatched submission 13 to: judge
+INFO 2025-08-02 18:47:11,039 judge_handler Submission acknowledged: 13
+INFO 2025-08-02 18:47:11,248 judge_handler judge: Submission generated compiler messages: 13
+INFO 2025-08-02 18:47:11,251 judge_handler judge: Grading has begun on: 13
+INFO 2025-08-02 18:47:11,538 judge_handler judge: 2 test case(s) completed on: 13
+INFO 2025-08-02 18:47:11,544 judge_handler judge: Grading has ended on: 13
+INFO 2025-08-02 18:47:11,544 judge_list Judge available after grading 13: judge
+INFO 2025-08-02 18:47:56,749 judge_list Free judges: 1
+INFO 2025-08-02 18:47:56,749 judge_list Dispatched submission 14 to: judge
+INFO 2025-08-02 18:47:56,770 judge_handler Submission acknowledged: 14
+INFO 2025-08-02 18:47:56,846 judge_handler judge: Submission generated compiler messages: 14
+INFO 2025-08-02 18:47:56,848 judge_handler judge: Grading has begun on: 14
+INFO 2025-08-02 18:47:56,860 judge_handler judge: 2 test case(s) completed on: 14
+INFO 2025-08-02 18:47:56,865 judge_handler judge: Grading has ended on: 14
+INFO 2025-08-02 18:47:56,865 judge_list Judge available after grading 14: judge
+INFO 2025-08-02 18:55:06,573 daemon Exiting due to SIGINT
+INFO 2025-08-02 18:55:50,133 judge_handler Judge connected from: ('172.19.0.3', 33676)
+INFO 2025-08-02 18:55:50,154 judge_handler Judge authenticated: ('172.19.0.3', 33676) (judge)
+INFO 2025-08-02 19:07:52,235 judge_list Free judges: 1
+INFO 2025-08-02 19:07:52,235 judge_list Dispatched submission 15 to: judge
+INFO 2025-08-02 19:07:52,257 judge_handler Submission acknowledged: 15
+INFO 2025-08-02 19:07:52,353 judge_handler judge: Submission failed to compile: 15
+INFO 2025-08-02 19:07:52,353 judge_list Judge available after grading 15: judge
+INFO 2025-08-02 19:08:13,619 judge_list Free judges: 1
+INFO 2025-08-02 19:08:13,620 judge_list Dispatched submission 16 to: judge
+INFO 2025-08-02 19:08:13,640 judge_handler Submission acknowledged: 16
+INFO 2025-08-02 19:08:13,757 judge_handler judge: Submission generated compiler messages: 16
+INFO 2025-08-02 19:08:13,759 judge_handler judge: Grading has begun on: 16
+INFO 2025-08-02 19:08:13,776 judge_handler judge: 2 test case(s) completed on: 16
+INFO 2025-08-02 19:08:13,780 judge_handler judge: Grading has ended on: 16
+INFO 2025-08-02 19:08:13,780 judge_list Judge available after grading 16: judge
+INFO 2025-08-02 19:09:18,603 judge_list Free judges: 1
+INFO 2025-08-02 19:09:18,603 judge_list Dispatched submission 17 to: judge
+INFO 2025-08-02 19:09:18,624 judge_handler Submission acknowledged: 17
+INFO 2025-08-02 19:09:18,707 judge_handler judge: Submission generated compiler messages: 17
+INFO 2025-08-02 19:09:18,709 judge_handler judge: Grading has begun on: 17
+INFO 2025-08-02 19:09:18,724 judge_handler judge: 2 test case(s) completed on: 17
+INFO 2025-08-02 19:09:18,729 judge_handler judge: Grading has ended on: 17
+INFO 2025-08-02 19:09:18,729 judge_list Judge available after grading 17: judge
+INFO 2025-08-02 19:24:29,790 daemon Exiting due to SIGINT
+INFO 2025-08-02 19:26:49,515 judge_handler Judge connected from: ('172.19.0.3', 53220)
+INFO 2025-08-02 19:26:49,536 judge_handler Judge authenticated: ('172.19.0.3', 53220) (judge)
+INFO 2025-08-02 19:27:02,673 daemon Exiting due to SIGINT
+INFO 2025-08-02 19:30:13,412 judge_handler Judge connected from: ('172.19.0.3', 58740)
+INFO 2025-08-02 19:30:13,433 judge_handler Judge authenticated: ('172.19.0.3', 58740) (judge)
+INFO 2025-08-03 07:02:09,910 judge_list Free judges: 1
+INFO 2025-08-03 07:02:09,910 judge_list Dispatched submission 18 to: judge
+INFO 2025-08-03 07:02:09,932 judge_handler Submission acknowledged: 18
+INFO 2025-08-03 07:02:10,087 judge_handler judge: Submission generated compiler messages: 18
+INFO 2025-08-03 07:02:10,088 judge_handler judge: Grading has begun on: 18
+INFO 2025-08-03 07:02:10,102 judge_handler judge: 2 test case(s) completed on: 18
+INFO 2025-08-03 07:02:10,104 judge_handler judge: Grading has ended on: 18
+INFO 2025-08-03 07:02:10,104 judge_list Judge available after grading 18: judge
+INFO 2025-08-03 07:06:14,717 judge_list Free judges: 1
+INFO 2025-08-03 07:06:14,718 judge_list Dispatched submission 19 to: judge
+INFO 2025-08-03 07:06:14,738 judge_handler Submission acknowledged: 19
+INFO 2025-08-03 07:06:14,814 judge_handler judge: Submission generated compiler messages: 19
+INFO 2025-08-03 07:06:14,816 judge_handler judge: Grading has begun on: 19
+INFO 2025-08-03 07:06:14,875 judge_handler judge: 2 test case(s) completed on: 19
+INFO 2025-08-03 07:06:14,880 judge_handler judge: Grading has ended on: 19
+INFO 2025-08-03 07:06:14,880 judge_list Judge available after grading 19: judge
+INFO 2025-08-03 07:19:53,013 judge_list Free judges: 1
+INFO 2025-08-03 07:19:53,013 judge_list Dispatched submission 20 to: judge
+INFO 2025-08-03 07:19:53,033 judge_handler Submission acknowledged: 20
+INFO 2025-08-03 07:19:53,192 judge_handler judge: Submission generated compiler messages: 20
+INFO 2025-08-03 07:19:53,195 judge_handler judge: Grading has begun on: 20
+INFO 2025-08-03 07:19:53,213 judge_handler judge: 2 test case(s) completed on: 20
+INFO 2025-08-03 07:19:53,220 judge_handler judge: Grading has ended on: 20
+INFO 2025-08-03 07:19:53,220 judge_list Judge available after grading 20: judge
+INFO 2025-08-03 07:19:53,864 judge_list Free judges: 1
+INFO 2025-08-03 07:19:53,864 judge_list Dispatched submission 21 to: judge
+INFO 2025-08-03 07:19:53,885 judge_handler Submission acknowledged: 21
+INFO 2025-08-03 07:19:53,920 judge_list Free judges: 0
+INFO 2025-08-03 07:19:53,920 judge_list Queued submission: 22
+INFO 2025-08-03 07:19:53,969 judge_handler judge: Submission generated compiler messages: 21
+INFO 2025-08-03 07:19:53,971 judge_handler judge: Grading has begun on: 21
+INFO 2025-08-03 07:19:53,984 judge_handler judge: 2 test case(s) completed on: 21
+INFO 2025-08-03 07:19:53,990 judge_handler judge: Grading has ended on: 21
+INFO 2025-08-03 07:19:53,990 judge_list Judge available after grading 21: judge
+INFO 2025-08-03 07:19:54,010 judge_list Dispatched queued submission 22: judge
+INFO 2025-08-03 07:19:54,023 judge_handler Submission acknowledged: 22
+INFO 2025-08-03 07:19:54,037 judge_list Free judges: 0
+INFO 2025-08-03 07:19:54,037 judge_list Queued submission: 23
+INFO 2025-08-03 07:19:54,094 judge_handler judge: Submission generated compiler messages: 22
+INFO 2025-08-03 07:19:54,097 judge_handler judge: Grading has begun on: 22
+INFO 2025-08-03 07:19:54,109 judge_handler judge: 2 test case(s) completed on: 22
+INFO 2025-08-03 07:19:54,114 judge_handler judge: Grading has ended on: 22
+INFO 2025-08-03 07:19:54,114 judge_list Judge available after grading 22: judge
+INFO 2025-08-03 07:19:54,134 judge_list Dispatched queued submission 23: judge
+INFO 2025-08-03 07:19:54,144 judge_handler Submission acknowledged: 23
+INFO 2025-08-03 07:19:54,215 judge_handler judge: Submission generated compiler messages: 23
+INFO 2025-08-03 07:19:54,218 judge_handler judge: Grading has begun on: 23
+INFO 2025-08-03 07:19:54,230 judge_handler judge: 2 test case(s) completed on: 23
+INFO 2025-08-03 07:19:54,235 judge_handler judge: Grading has ended on: 23
+INFO 2025-08-03 07:19:54,235 judge_list Judge available after grading 23: judge
+INFO 2025-08-03 07:19:55,326 judge_list Free judges: 1
+INFO 2025-08-03 07:19:55,327 judge_list Dispatched submission 24 to: judge
+INFO 2025-08-03 07:19:55,348 judge_handler Submission acknowledged: 24
+INFO 2025-08-03 07:19:55,386 judge_list Free judges: 0
+INFO 2025-08-03 07:19:55,386 judge_list Queued submission: 25
+INFO 2025-08-03 07:19:55,438 judge_handler judge: Submission generated compiler messages: 24
+INFO 2025-08-03 07:19:55,440 judge_handler judge: Grading has begun on: 24
+INFO 2025-08-03 07:19:55,453 judge_handler judge: 2 test case(s) completed on: 24
+INFO 2025-08-03 07:19:55,458 judge_handler judge: Grading has ended on: 24
+INFO 2025-08-03 07:19:55,458 judge_list Judge available after grading 24: judge
+INFO 2025-08-03 07:19:55,479 judge_list Dispatched queued submission 25: judge
+INFO 2025-08-03 07:19:55,489 judge_handler Submission acknowledged: 25
+INFO 2025-08-03 07:19:55,557 judge_handler judge: Submission generated compiler messages: 25
+INFO 2025-08-03 07:19:55,561 judge_handler judge: Grading has begun on: 25
+INFO 2025-08-03 07:19:55,572 judge_handler judge: 2 test case(s) completed on: 25
+INFO 2025-08-03 07:19:55,578 judge_handler judge: Grading has ended on: 25
+INFO 2025-08-03 07:19:55,578 judge_list Judge available after grading 25: judge
+INFO 2025-08-03 07:19:55,701 judge_list Free judges: 1
+INFO 2025-08-03 07:19:55,701 judge_list Dispatched submission 26 to: judge
+INFO 2025-08-03 07:19:55,722 judge_handler Submission acknowledged: 26
+INFO 2025-08-03 07:19:55,758 judge_list Free judges: 0
+INFO 2025-08-03 07:19:55,758 judge_list Queued submission: 27
+INFO 2025-08-03 07:19:55,802 judge_handler judge: Submission generated compiler messages: 26
+INFO 2025-08-03 07:19:55,805 judge_handler judge: Grading has begun on: 26
+INFO 2025-08-03 07:19:55,818 judge_handler judge: 2 test case(s) completed on: 26
+INFO 2025-08-03 07:19:55,823 judge_handler judge: Grading has ended on: 26
+INFO 2025-08-03 07:19:55,823 judge_list Judge available after grading 26: judge
+INFO 2025-08-03 07:19:55,844 judge_list Dispatched queued submission 27: judge
+INFO 2025-08-03 07:19:55,857 judge_handler Submission acknowledged: 27
+INFO 2025-08-03 07:19:55,875 judge_list Free judges: 0
+INFO 2025-08-03 07:19:55,875 judge_list Queued submission: 28
+INFO 2025-08-03 07:19:55,925 judge_handler judge: Submission generated compiler messages: 27
+INFO 2025-08-03 07:19:55,927 judge_handler judge: Grading has begun on: 27
+INFO 2025-08-03 07:19:55,941 judge_handler judge: 2 test case(s) completed on: 27
+INFO 2025-08-03 07:19:55,948 judge_handler judge: Grading has ended on: 27
+INFO 2025-08-03 07:19:55,948 judge_list Judge available after grading 27: judge
+INFO 2025-08-03 07:19:55,968 judge_list Dispatched queued submission 28: judge
+INFO 2025-08-03 07:19:55,978 judge_handler Submission acknowledged: 28
+INFO 2025-08-03 07:19:56,046 judge_handler judge: Submission generated compiler messages: 28
+INFO 2025-08-03 07:19:56,049 judge_handler judge: Grading has begun on: 28
+INFO 2025-08-03 07:19:56,061 judge_handler judge: 2 test case(s) completed on: 28
+INFO 2025-08-03 07:19:56,068 judge_handler judge: Grading has ended on: 28
+INFO 2025-08-03 07:19:56,068 judge_list Judge available after grading 28: judge
+INFO 2025-08-03 07:19:57,017 judge_list Free judges: 1
+INFO 2025-08-03 07:19:57,017 judge_list Dispatched submission 29 to: judge
+INFO 2025-08-03 07:19:57,038 judge_handler Submission acknowledged: 29
+INFO 2025-08-03 07:19:57,073 judge_list Free judges: 0
+INFO 2025-08-03 07:19:57,073 judge_list Queued submission: 30
+INFO 2025-08-03 07:19:57,118 judge_handler judge: Submission generated compiler messages: 29
+INFO 2025-08-03 07:19:57,121 judge_handler judge: Grading has begun on: 29
+INFO 2025-08-03 07:19:57,133 judge_handler judge: 2 test case(s) completed on: 29
+INFO 2025-08-03 07:19:57,138 judge_handler judge: Grading has ended on: 29
+INFO 2025-08-03 07:19:57,138 judge_list Judge available after grading 29: judge
+INFO 2025-08-03 07:19:57,159 judge_list Dispatched queued submission 30: judge
+INFO 2025-08-03 07:19:57,172 judge_handler Submission acknowledged: 30
+INFO 2025-08-03 07:19:57,190 judge_list Free judges: 0
+INFO 2025-08-03 07:19:57,190 judge_list Queued submission: 31
+INFO 2025-08-03 07:19:57,241 judge_handler judge: Submission generated compiler messages: 30
+INFO 2025-08-03 07:19:57,243 judge_handler judge: Grading has begun on: 30
+INFO 2025-08-03 07:19:57,255 judge_handler judge: 2 test case(s) completed on: 30
+INFO 2025-08-03 07:19:57,260 judge_handler judge: Grading has ended on: 30
+INFO 2025-08-03 07:19:57,260 judge_list Judge available after grading 30: judge
+INFO 2025-08-03 07:19:57,280 judge_list Dispatched queued submission 31: judge
+INFO 2025-08-03 07:19:57,293 judge_handler Submission acknowledged: 31
+INFO 2025-08-03 07:19:57,361 judge_handler judge: Submission generated compiler messages: 31
+INFO 2025-08-03 07:19:57,364 judge_handler judge: Grading has begun on: 31
+INFO 2025-08-03 07:19:57,377 judge_handler judge: 2 test case(s) completed on: 31
+INFO 2025-08-03 07:19:57,383 judge_list Free judges: 0
+INFO 2025-08-03 07:19:57,384 judge_list Queued submission: 32
+INFO 2025-08-03 07:19:57,384 judge_handler judge: Grading has ended on: 31
+INFO 2025-08-03 07:19:57,384 judge_list Judge available after grading 31: judge
+INFO 2025-08-03 07:19:57,405 judge_list Dispatched queued submission 32: judge
+INFO 2025-08-03 07:19:57,415 judge_handler Submission acknowledged: 32
+INFO 2025-08-03 07:19:57,418 judge_list Free judges: 0
+INFO 2025-08-03 07:19:57,418 judge_list Queued submission: 33
+INFO 2025-08-03 07:19:57,484 judge_handler judge: Submission generated compiler messages: 32
+INFO 2025-08-03 07:19:57,488 judge_handler judge: Grading has begun on: 32
+INFO 2025-08-03 07:19:57,494 judge_handler judge: 1 test case(s) completed on: 32
+INFO 2025-08-03 07:19:57,504 judge_handler judge: 1 test case(s) completed on: 32
+INFO 2025-08-03 07:19:57,509 judge_handler judge: Grading has ended on: 32
+INFO 2025-08-03 07:19:57,509 judge_list Judge available after grading 32: judge
+INFO 2025-08-03 07:19:57,530 judge_list Dispatched queued submission 33: judge
+INFO 2025-08-03 07:19:57,540 judge_handler Submission acknowledged: 33
+INFO 2025-08-03 07:19:57,609 judge_handler judge: Submission generated compiler messages: 33
+INFO 2025-08-03 07:19:57,612 judge_handler judge: Grading has begun on: 33
+INFO 2025-08-03 07:19:57,624 judge_handler judge: 2 test case(s) completed on: 33
+INFO 2025-08-03 07:19:57,631 judge_handler judge: Grading has ended on: 33
+INFO 2025-08-03 07:19:57,631 judge_list Judge available after grading 33: judge
+INFO 2025-08-03 07:19:58,472 judge_list Free judges: 1
+INFO 2025-08-03 07:19:58,472 judge_list Dispatched submission 34 to: judge
+INFO 2025-08-03 07:19:58,492 judge_handler Submission acknowledged: 34
+INFO 2025-08-03 07:19:58,530 judge_list Free judges: 0
+INFO 2025-08-03 07:19:58,531 judge_list Queued submission: 35
+INFO 2025-08-03 07:19:58,577 judge_handler judge: Submission generated compiler messages: 34
+INFO 2025-08-03 07:19:58,579 judge_handler judge: Grading has begun on: 34
+INFO 2025-08-03 07:19:58,592 judge_handler judge: 2 test case(s) completed on: 34
+INFO 2025-08-03 07:19:58,599 judge_handler judge: Grading has ended on: 34
+INFO 2025-08-03 07:19:58,599 judge_list Judge available after grading 34: judge
+INFO 2025-08-03 07:19:58,620 judge_list Dispatched queued submission 35: judge
+INFO 2025-08-03 07:19:58,630 judge_handler Submission acknowledged: 35
+INFO 2025-08-03 07:19:58,644 judge_list Free judges: 0
+INFO 2025-08-03 07:19:58,644 judge_list Queued submission: 36
+INFO 2025-08-03 07:19:58,698 judge_handler judge: Submission generated compiler messages: 35
+INFO 2025-08-03 07:19:58,701 judge_handler judge: Grading has begun on: 35
+INFO 2025-08-03 07:19:58,712 judge_handler judge: 2 test case(s) completed on: 35
+INFO 2025-08-03 07:19:58,717 judge_handler judge: Grading has ended on: 35
+INFO 2025-08-03 07:19:58,717 judge_list Judge available after grading 35: judge
+INFO 2025-08-03 07:19:58,738 judge_list Dispatched queued submission 36: judge
+INFO 2025-08-03 07:19:58,748 judge_handler Submission acknowledged: 36
+INFO 2025-08-03 07:19:58,816 judge_handler judge: Submission generated compiler messages: 36
+INFO 2025-08-03 07:19:58,819 judge_handler judge: Grading has begun on: 36
+INFO 2025-08-03 07:19:58,829 judge_list Free judges: 0
+INFO 2025-08-03 07:19:58,829 judge_list Queued submission: 37
+INFO 2025-08-03 07:19:58,834 judge_handler judge: 2 test case(s) completed on: 36
+INFO 2025-08-03 07:19:58,839 judge_handler judge: Grading has ended on: 36
+INFO 2025-08-03 07:19:58,839 judge_list Judge available after grading 36: judge
+INFO 2025-08-03 07:19:58,860 judge_list Dispatched queued submission 37: judge
+INFO 2025-08-03 07:19:58,871 judge_handler Submission acknowledged: 37
+INFO 2025-08-03 07:19:58,889 judge_list Free judges: 0
+INFO 2025-08-03 07:19:58,889 judge_list Queued submission: 38
+INFO 2025-08-03 07:19:58,942 judge_handler judge: Submission generated compiler messages: 37
+INFO 2025-08-03 07:19:58,945 judge_handler judge: Grading has begun on: 37
+INFO 2025-08-03 07:19:58,959 judge_handler judge: 2 test case(s) completed on: 37
+INFO 2025-08-03 07:19:58,964 judge_handler judge: Grading has ended on: 37
+INFO 2025-08-03 07:19:58,964 judge_list Judge available after grading 37: judge
+INFO 2025-08-03 07:19:58,985 judge_list Dispatched queued submission 38: judge
+INFO 2025-08-03 07:19:58,995 judge_handler Submission acknowledged: 38
+INFO 2025-08-03 07:19:59,064 judge_handler judge: Submission generated compiler messages: 38
+INFO 2025-08-03 07:19:59,069 judge_handler judge: Grading has begun on: 38
+INFO 2025-08-03 07:19:59,080 judge_handler judge: 2 test case(s) completed on: 38
+INFO 2025-08-03 07:19:59,085 judge_handler judge: Grading has ended on: 38
+INFO 2025-08-03 07:19:59,085 judge_list Judge available after grading 38: judge
+INFO 2025-08-03 07:19:59,803 judge_list Free judges: 1
+INFO 2025-08-03 07:19:59,803 judge_list Dispatched submission 39 to: judge
+INFO 2025-08-03 07:19:59,825 judge_handler Submission acknowledged: 39
+INFO 2025-08-03 07:19:59,859 judge_list Free judges: 0
+INFO 2025-08-03 07:19:59,859 judge_list Queued submission: 40
+INFO 2025-08-03 07:19:59,908 judge_handler judge: Submission generated compiler messages: 39
+INFO 2025-08-03 07:19:59,910 judge_handler judge: Grading has begun on: 39
+INFO 2025-08-03 07:19:59,924 judge_handler judge: 2 test case(s) completed on: 39
+INFO 2025-08-03 07:19:59,931 judge_handler judge: Grading has ended on: 39
+INFO 2025-08-03 07:19:59,931 judge_list Judge available after grading 39: judge
+INFO 2025-08-03 07:19:59,952 judge_list Dispatched queued submission 40: judge
+INFO 2025-08-03 07:19:59,963 judge_handler Submission acknowledged: 40
+INFO 2025-08-03 07:19:59,974 judge_list Free judges: 0
+INFO 2025-08-03 07:19:59,974 judge_list Queued submission: 41
+INFO 2025-08-03 07:20:00,033 judge_handler judge: Submission generated compiler messages: 40
+INFO 2025-08-03 07:20:00,036 judge_handler judge: Grading has begun on: 40
+INFO 2025-08-03 07:20:00,048 judge_handler judge: 2 test case(s) completed on: 40
+INFO 2025-08-03 07:20:00,053 judge_handler judge: Grading has ended on: 40
+INFO 2025-08-03 07:20:00,053 judge_list Judge available after grading 40: judge
+INFO 2025-08-03 07:20:00,074 judge_list Dispatched queued submission 41: judge
+INFO 2025-08-03 07:20:00,086 judge_handler Submission acknowledged: 41
+INFO 2025-08-03 07:20:00,144 judge_list Free judges: 0
+INFO 2025-08-03 07:20:00,144 judge_list Queued submission: 42
+INFO 2025-08-03 07:20:00,157 judge_handler judge: Submission generated compiler messages: 41
+INFO 2025-08-03 07:20:00,160 judge_handler judge: Grading has begun on: 41
+INFO 2025-08-03 07:20:00,178 judge_handler judge: 2 test case(s) completed on: 41
+INFO 2025-08-03 07:20:00,185 judge_handler judge: Grading has ended on: 41
+INFO 2025-08-03 07:20:00,185 judge_list Judge available after grading 41: judge
+INFO 2025-08-03 07:20:00,206 judge_list Dispatched queued submission 42: judge
+INFO 2025-08-03 07:20:00,216 judge_handler Submission acknowledged: 42
+INFO 2025-08-03 07:20:00,233 judge_list Free judges: 0
+INFO 2025-08-03 07:20:00,233 judge_list Queued submission: 43
+INFO 2025-08-03 07:20:00,287 judge_handler judge: Submission generated compiler messages: 42
+INFO 2025-08-03 07:20:00,290 judge_handler judge: Grading has begun on: 42
+INFO 2025-08-03 07:20:00,302 judge_handler judge: 2 test case(s) completed on: 42
+INFO 2025-08-03 07:20:00,307 judge_handler judge: Grading has ended on: 42
+INFO 2025-08-03 07:20:00,308 judge_list Judge available after grading 42: judge
+INFO 2025-08-03 07:20:00,329 judge_list Dispatched queued submission 43: judge
+INFO 2025-08-03 07:20:00,339 judge_handler Submission acknowledged: 43
+INFO 2025-08-03 07:20:00,408 judge_handler judge: Submission generated compiler messages: 43
+INFO 2025-08-03 07:20:00,411 judge_handler judge: Grading has begun on: 43
+INFO 2025-08-03 07:20:00,424 judge_handler judge: 2 test case(s) completed on: 43
+INFO 2025-08-03 07:20:00,429 judge_handler judge: Grading has ended on: 43
+INFO 2025-08-03 07:20:00,429 judge_list Judge available after grading 43: judge
+INFO 2025-08-03 07:20:01,431 judge_list Free judges: 1
+INFO 2025-08-03 07:20:01,431 judge_list Dispatched submission 44 to: judge
+INFO 2025-08-03 07:20:01,452 judge_handler Submission acknowledged: 44
+INFO 2025-08-03 07:20:01,485 judge_list Free judges: 0
+INFO 2025-08-03 07:20:01,485 judge_list Queued submission: 45
+INFO 2025-08-03 07:20:01,533 judge_handler judge: Submission generated compiler messages: 44
+INFO 2025-08-03 07:20:01,536 judge_handler judge: Grading has begun on: 44
+INFO 2025-08-03 07:20:01,549 judge_handler judge: 2 test case(s) completed on: 44
+INFO 2025-08-03 07:20:01,554 judge_handler judge: Grading has ended on: 44
+INFO 2025-08-03 07:20:01,554 judge_list Judge available after grading 44: judge
+INFO 2025-08-03 07:20:01,575 judge_list Dispatched queued submission 45: judge
+INFO 2025-08-03 07:20:01,586 judge_handler Submission acknowledged: 45
+INFO 2025-08-03 07:20:01,606 judge_list Free judges: 0
+INFO 2025-08-03 07:20:01,607 judge_list Queued submission: 46
+INFO 2025-08-03 07:20:01,661 judge_handler judge: Submission generated compiler messages: 45
+INFO 2025-08-03 07:20:01,664 judge_handler judge: Grading has begun on: 45
+INFO 2025-08-03 07:20:01,678 judge_handler judge: 2 test case(s) completed on: 45
+INFO 2025-08-03 07:20:01,683 judge_handler judge: Grading has ended on: 45
+INFO 2025-08-03 07:20:01,683 judge_list Judge available after grading 45: judge
+INFO 2025-08-03 07:20:01,704 judge_list Dispatched queued submission 46: judge
+INFO 2025-08-03 07:20:01,717 judge_handler Submission acknowledged: 46
+INFO 2025-08-03 07:20:01,722 judge_list Free judges: 0
+INFO 2025-08-03 07:20:01,722 judge_list Queued submission: 47
+INFO 2025-08-03 07:20:01,784 judge_handler judge: Submission generated compiler messages: 46
+INFO 2025-08-03 07:20:01,787 judge_handler judge: Grading has begun on: 46
+INFO 2025-08-03 07:20:01,800 judge_handler judge: 2 test case(s) completed on: 46
+INFO 2025-08-03 07:20:01,806 judge_handler judge: Grading has ended on: 46
+INFO 2025-08-03 07:20:01,806 judge_list Judge available after grading 46: judge
+INFO 2025-08-03 07:20:01,828 judge_list Dispatched queued submission 47: judge
+INFO 2025-08-03 07:20:01,842 judge_handler Submission acknowledged: 47
+INFO 2025-08-03 07:20:01,912 judge_handler judge: Submission generated compiler messages: 47
+INFO 2025-08-03 07:20:01,914 judge_handler judge: Grading has begun on: 47
+INFO 2025-08-03 07:20:01,943 judge_handler judge: 2 test case(s) completed on: 47
+INFO 2025-08-03 07:20:01,949 judge_handler judge: Grading has ended on: 47
+INFO 2025-08-03 07:20:01,949 judge_list Judge available after grading 47: judge
+INFO 2025-08-03 07:20:02,622 judge_list Free judges: 1
+INFO 2025-08-03 07:20:02,622 judge_list Dispatched submission 48 to: judge
+INFO 2025-08-03 07:20:02,643 judge_handler Submission acknowledged: 48
+INFO 2025-08-03 07:20:02,676 judge_list Free judges: 0
+INFO 2025-08-03 07:20:02,677 judge_list Queued submission: 49
+INFO 2025-08-03 07:20:02,725 judge_handler judge: Submission generated compiler messages: 48
+INFO 2025-08-03 07:20:02,730 judge_handler judge: Grading has begun on: 48
+INFO 2025-08-03 07:20:02,741 judge_handler judge: 2 test case(s) completed on: 48
+INFO 2025-08-03 07:20:02,746 judge_handler judge: Grading has ended on: 48
+INFO 2025-08-03 07:20:02,746 judge_list Judge available after grading 48: judge
+INFO 2025-08-03 07:20:02,767 judge_list Dispatched queued submission 49: judge
+INFO 2025-08-03 07:20:02,778 judge_handler Submission acknowledged: 49
+INFO 2025-08-03 07:20:02,796 judge_list Free judges: 0
+INFO 2025-08-03 07:20:02,796 judge_list Queued submission: 50
+INFO 2025-08-03 07:20:02,851 judge_handler judge: Submission generated compiler messages: 49
+INFO 2025-08-03 07:20:02,854 judge_handler judge: Grading has begun on: 49
+INFO 2025-08-03 07:20:02,867 judge_handler judge: 2 test case(s) completed on: 49
+INFO 2025-08-03 07:20:02,873 judge_handler judge: Grading has ended on: 49
+INFO 2025-08-03 07:20:02,873 judge_list Judge available after grading 49: judge
+INFO 2025-08-03 07:20:02,894 judge_list Dispatched queued submission 50: judge
+INFO 2025-08-03 07:20:02,904 judge_handler Submission acknowledged: 50
+INFO 2025-08-03 07:20:02,974 judge_handler judge: Submission generated compiler messages: 50
+INFO 2025-08-03 07:20:02,977 judge_handler judge: Grading has begun on: 50
+INFO 2025-08-03 07:20:02,994 judge_handler judge: 2 test case(s) completed on: 50
+INFO 2025-08-03 07:20:03,001 judge_handler judge: Grading has ended on: 50
+INFO 2025-08-03 07:20:03,001 judge_list Judge available after grading 50: judge
+INFO 2025-08-03 07:20:03,009 judge_list Free judges: 1
+INFO 2025-08-03 07:20:03,009 judge_list Dispatched submission 51 to: judge
+INFO 2025-08-03 07:20:03,030 judge_handler Submission acknowledged: 51
+INFO 2025-08-03 07:20:03,110 judge_handler judge: Submission generated compiler messages: 51
+INFO 2025-08-03 07:20:03,115 judge_handler judge: Grading has begun on: 51
+INFO 2025-08-03 07:20:03,126 judge_handler judge: 2 test case(s) completed on: 51
+INFO 2025-08-03 07:20:03,131 judge_handler judge: Grading has ended on: 51
+INFO 2025-08-03 07:20:03,131 judge_list Judge available after grading 51: judge
+INFO 2025-08-03 07:20:03,921 judge_list Free judges: 1
+INFO 2025-08-03 07:20:03,921 judge_list Dispatched submission 52 to: judge
+INFO 2025-08-03 07:20:03,943 judge_handler Submission acknowledged: 52
+INFO 2025-08-03 07:20:03,982 judge_list Free judges: 0
+INFO 2025-08-03 07:20:03,982 judge_list Queued submission: 53
+INFO 2025-08-03 07:20:04,032 judge_handler judge: Submission generated compiler messages: 52
+INFO 2025-08-03 07:20:04,035 judge_handler judge: Grading has begun on: 52
+INFO 2025-08-03 07:20:04,064 judge_handler judge: 2 test case(s) completed on: 52
+INFO 2025-08-03 07:20:04,073 judge_handler judge: Grading has ended on: 52
+INFO 2025-08-03 07:20:04,073 judge_list Judge available after grading 52: judge
+INFO 2025-08-03 07:20:04,094 judge_list Dispatched queued submission 53: judge
+INFO 2025-08-03 07:20:04,104 judge_list Free judges: 0
+INFO 2025-08-03 07:20:04,104 judge_list Queued submission: 54
+INFO 2025-08-03 07:20:04,105 judge_handler Submission acknowledged: 53
+INFO 2025-08-03 07:20:04,179 judge_handler judge: Submission generated compiler messages: 53
+INFO 2025-08-03 07:20:04,181 judge_handler judge: Grading has begun on: 53
+INFO 2025-08-03 07:20:04,196 judge_handler judge: 2 test case(s) completed on: 53
+INFO 2025-08-03 07:20:04,201 judge_handler judge: Grading has ended on: 53
+INFO 2025-08-03 07:20:04,201 judge_list Judge available after grading 53: judge
+INFO 2025-08-03 07:20:04,224 judge_list Dispatched queued submission 54: judge
+INFO 2025-08-03 07:20:04,242 judge_handler Submission acknowledged: 54
+INFO 2025-08-03 07:20:04,304 judge_handler judge: Submission generated compiler messages: 54
+INFO 2025-08-03 07:20:04,307 judge_handler judge: Grading has begun on: 54
+INFO 2025-08-03 07:20:04,319 judge_handler judge: 2 test case(s) completed on: 54
+INFO 2025-08-03 07:20:04,325 judge_handler judge: Grading has ended on: 54
+INFO 2025-08-03 07:20:04,325 judge_list Judge available after grading 54: judge
+INFO 2025-08-03 07:20:05,009 judge_list Free judges: 1
+INFO 2025-08-03 07:20:05,009 judge_list Dispatched submission 55 to: judge
+INFO 2025-08-03 07:20:05,030 judge_handler Submission acknowledged: 55
+INFO 2025-08-03 07:20:05,066 judge_list Free judges: 0
+INFO 2025-08-03 07:20:05,066 judge_list Queued submission: 56
+INFO 2025-08-03 07:20:05,112 judge_handler judge: Submission generated compiler messages: 55
+INFO 2025-08-03 07:20:05,115 judge_handler judge: Grading has begun on: 55
+INFO 2025-08-03 07:20:05,127 judge_handler judge: 2 test case(s) completed on: 55
+INFO 2025-08-03 07:20:05,132 judge_handler judge: Grading has ended on: 55
+INFO 2025-08-03 07:20:05,132 judge_list Judge available after grading 55: judge
+INFO 2025-08-03 07:20:05,154 judge_list Dispatched queued submission 56: judge
+INFO 2025-08-03 07:20:05,166 judge_handler Submission acknowledged: 56
+INFO 2025-08-03 07:20:05,188 judge_list Free judges: 0
+INFO 2025-08-03 07:20:05,188 judge_list Queued submission: 57
+INFO 2025-08-03 07:20:05,238 judge_handler judge: Submission generated compiler messages: 56
+INFO 2025-08-03 07:20:05,240 judge_handler judge: Grading has begun on: 56
+INFO 2025-08-03 07:20:05,247 judge_handler judge: 1 test case(s) completed on: 56
+INFO 2025-08-03 07:20:05,253 judge_handler judge: 1 test case(s) completed on: 56
+INFO 2025-08-03 07:20:05,259 judge_handler judge: Grading has ended on: 56
+INFO 2025-08-03 07:20:05,260 judge_list Judge available after grading 56: judge
+INFO 2025-08-03 07:20:05,281 judge_list Dispatched queued submission 57: judge
+INFO 2025-08-03 07:20:05,292 judge_handler Submission acknowledged: 57
+INFO 2025-08-03 07:20:05,305 judge_list Free judges: 0
+INFO 2025-08-03 07:20:05,305 judge_list Queued submission: 58
+INFO 2025-08-03 07:20:05,361 judge_handler judge: Submission generated compiler messages: 57
+INFO 2025-08-03 07:20:05,364 judge_handler judge: Grading has begun on: 57
+INFO 2025-08-03 07:20:05,375 judge_handler judge: 2 test case(s) completed on: 57
+INFO 2025-08-03 07:20:05,382 judge_handler judge: Grading has ended on: 57
+INFO 2025-08-03 07:20:05,383 judge_list Judge available after grading 57: judge
+INFO 2025-08-03 07:20:05,404 judge_list Dispatched queued submission 58: judge
+INFO 2025-08-03 07:20:05,415 judge_handler Submission acknowledged: 58
+INFO 2025-08-03 07:20:05,490 judge_handler judge: Submission generated compiler messages: 58
+INFO 2025-08-03 07:20:05,492 judge_handler judge: Grading has begun on: 58
+INFO 2025-08-03 07:20:05,506 judge_handler judge: 2 test case(s) completed on: 58
+INFO 2025-08-03 07:20:05,511 judge_handler judge: Grading has ended on: 58
+INFO 2025-08-03 07:20:05,512 judge_list Judge available after grading 58: judge
+INFO 2025-08-03 07:20:06,182 judge_list Free judges: 1
+INFO 2025-08-03 07:20:06,182 judge_list Dispatched submission 59 to: judge
+INFO 2025-08-03 07:20:06,203 judge_handler Submission acknowledged: 59
+INFO 2025-08-03 07:20:06,240 judge_list Free judges: 0
+INFO 2025-08-03 07:20:06,240 judge_list Queued submission: 60
+INFO 2025-08-03 07:20:06,286 judge_handler judge: Submission generated compiler messages: 59
+INFO 2025-08-03 07:20:06,289 judge_handler judge: Grading has begun on: 59
+INFO 2025-08-03 07:20:06,301 judge_handler judge: 2 test case(s) completed on: 59
+INFO 2025-08-03 07:20:06,306 judge_handler judge: Grading has ended on: 59
+INFO 2025-08-03 07:20:06,306 judge_list Judge available after grading 59: judge
+INFO 2025-08-03 07:20:06,329 judge_list Dispatched queued submission 60: judge
+INFO 2025-08-03 07:20:06,338 judge_handler Submission acknowledged: 60
+INFO 2025-08-03 07:20:06,361 judge_list Free judges: 0
+INFO 2025-08-03 07:20:06,361 judge_list Queued submission: 61
+INFO 2025-08-03 07:20:06,415 judge_handler judge: Submission generated compiler messages: 60
+INFO 2025-08-03 07:20:06,418 judge_handler judge: Grading has begun on: 60
+INFO 2025-08-03 07:20:06,430 judge_handler judge: 2 test case(s) completed on: 60
+INFO 2025-08-03 07:20:06,435 judge_handler judge: Grading has ended on: 60
+INFO 2025-08-03 07:20:06,435 judge_list Judge available after grading 60: judge
+INFO 2025-08-03 07:20:06,456 judge_list Dispatched queued submission 61: judge
+INFO 2025-08-03 07:20:06,469 judge_handler Submission acknowledged: 61
+INFO 2025-08-03 07:20:06,476 judge_list Free judges: 0
+INFO 2025-08-03 07:20:06,476 judge_list Queued submission: 62
+INFO 2025-08-03 07:20:06,536 judge_handler judge: Submission generated compiler messages: 61
+INFO 2025-08-03 07:20:06,539 judge_handler judge: Grading has begun on: 61
+INFO 2025-08-03 07:20:06,553 judge_handler judge: 2 test case(s) completed on: 61
+INFO 2025-08-03 07:20:06,560 judge_handler judge: Grading has ended on: 61
+INFO 2025-08-03 07:20:06,560 judge_list Judge available after grading 61: judge
+INFO 2025-08-03 07:20:06,581 judge_list Dispatched queued submission 62: judge
+INFO 2025-08-03 07:20:06,591 judge_handler Submission acknowledged: 62
+INFO 2025-08-03 07:20:06,663 judge_handler judge: Submission generated compiler messages: 62
+INFO 2025-08-03 07:20:06,665 judge_handler judge: Grading has begun on: 62
+INFO 2025-08-03 07:20:06,678 judge_handler judge: 2 test case(s) completed on: 62
+INFO 2025-08-03 07:20:06,683 judge_handler judge: Grading has ended on: 62
+INFO 2025-08-03 07:20:06,683 judge_list Judge available after grading 62: judge
+INFO 2025-08-03 07:21:55,019 judge_list Free judges: 1
+INFO 2025-08-03 07:21:55,020 judge_list Dispatched submission 63 to: judge
+INFO 2025-08-03 07:21:55,042 judge_handler Submission acknowledged: 63
+INFO 2025-08-03 07:21:55,207 judge_handler judge: Submission generated compiler messages: 63
+INFO 2025-08-03 07:21:55,212 judge_handler judge: Grading has begun on: 63
+INFO 2025-08-03 07:21:55,249 judge_handler judge: 2 test case(s) completed on: 63
+INFO 2025-08-03 07:21:55,254 judge_handler judge: Grading has ended on: 63
+INFO 2025-08-03 07:21:55,254 judge_list Judge available after grading 63: judge
+INFO 2025-08-03 07:21:55,722 judge_list Free judges: 1
+INFO 2025-08-03 07:21:55,722 judge_list Dispatched submission 64 to: judge
+INFO 2025-08-03 07:21:55,743 judge_handler Submission acknowledged: 64
+INFO 2025-08-03 07:21:55,781 judge_list Free judges: 0
+INFO 2025-08-03 07:21:55,781 judge_list Queued submission: 65
+INFO 2025-08-03 07:21:55,831 judge_handler judge: Submission generated compiler messages: 64
+INFO 2025-08-03 07:21:55,833 judge_handler judge: Grading has begun on: 64
+INFO 2025-08-03 07:21:55,865 judge_handler judge: 2 test case(s) completed on: 64
+INFO 2025-08-03 07:21:55,871 judge_handler judge: Grading has ended on: 64
+INFO 2025-08-03 07:21:55,871 judge_list Judge available after grading 64: judge
+INFO 2025-08-03 07:21:55,892 judge_list Dispatched queued submission 65: judge
+INFO 2025-08-03 07:21:55,905 judge_handler Submission acknowledged: 65
+INFO 2025-08-03 07:21:55,925 judge_list Free judges: 0
+INFO 2025-08-03 07:21:55,925 judge_list Queued submission: 66
+INFO 2025-08-03 07:21:55,980 judge_handler judge: Submission generated compiler messages: 65
+INFO 2025-08-03 07:21:55,982 judge_handler judge: Grading has begun on: 65
+INFO 2025-08-03 07:21:56,016 judge_handler judge: 2 test case(s) completed on: 65
+INFO 2025-08-03 07:21:56,023 judge_handler judge: Grading has ended on: 65
+INFO 2025-08-03 07:21:56,023 judge_list Judge available after grading 65: judge
+INFO 2025-08-03 07:21:56,045 judge_list Dispatched queued submission 66: judge
+INFO 2025-08-03 07:21:56,055 judge_handler Submission acknowledged: 66
+INFO 2025-08-03 07:21:56,133 judge_handler judge: Submission generated compiler messages: 66
+INFO 2025-08-03 07:21:56,136 judge_handler judge: Grading has begun on: 66
+INFO 2025-08-03 07:21:56,167 judge_handler judge: 2 test case(s) completed on: 66
+INFO 2025-08-03 07:21:56,175 judge_handler judge: Grading has ended on: 66
+INFO 2025-08-03 07:21:56,175 judge_list Judge available after grading 66: judge
+INFO 2025-08-03 07:21:56,976 judge_list Free judges: 1
+INFO 2025-08-03 07:21:56,976 judge_list Dispatched submission 67 to: judge
+INFO 2025-08-03 07:21:56,997 judge_handler Submission acknowledged: 67
+INFO 2025-08-03 07:21:57,032 judge_list Free judges: 0
+INFO 2025-08-03 07:21:57,032 judge_list Queued submission: 68
+INFO 2025-08-03 07:21:57,085 judge_handler judge: Submission generated compiler messages: 67
+INFO 2025-08-03 07:21:57,088 judge_handler judge: Grading has begun on: 67
+INFO 2025-08-03 07:21:57,124 judge_handler judge: 2 test case(s) completed on: 67
+INFO 2025-08-03 07:21:57,130 judge_handler judge: Grading has ended on: 67
+INFO 2025-08-03 07:21:57,130 judge_list Judge available after grading 67: judge
+INFO 2025-08-03 07:21:57,153 judge_list Dispatched queued submission 68: judge
+INFO 2025-08-03 07:21:57,166 judge_handler Submission acknowledged: 68
+INFO 2025-08-03 07:21:57,236 judge_handler judge: Submission generated compiler messages: 68
+INFO 2025-08-03 07:21:57,239 judge_handler judge: Grading has begun on: 68
+INFO 2025-08-03 07:21:57,248 judge_list Free judges: 0
+INFO 2025-08-03 07:21:57,248 judge_list Queued submission: 69
+INFO 2025-08-03 07:21:57,264 judge_handler judge: 2 test case(s) completed on: 68
+INFO 2025-08-03 07:21:57,269 judge_handler judge: Grading has ended on: 68
+INFO 2025-08-03 07:21:57,269 judge_list Judge available after grading 68: judge
+INFO 2025-08-03 07:21:57,291 judge_list Dispatched queued submission 69: judge
+INFO 2025-08-03 07:21:57,304 judge_handler Submission acknowledged: 69
+INFO 2025-08-03 07:21:57,309 judge_list Free judges: 0
+INFO 2025-08-03 07:21:57,309 judge_list Queued submission: 70
+INFO 2025-08-03 07:21:57,378 judge_handler judge: Submission generated compiler messages: 69
+INFO 2025-08-03 07:21:57,380 judge_handler judge: Grading has begun on: 69
+INFO 2025-08-03 07:21:57,413 judge_handler judge: 2 test case(s) completed on: 69
+INFO 2025-08-03 07:21:57,421 judge_handler judge: Grading has ended on: 69
+INFO 2025-08-03 07:21:57,421 judge_list Judge available after grading 69: judge
+INFO 2025-08-03 07:21:57,443 judge_list Dispatched queued submission 70: judge
+INFO 2025-08-03 07:21:57,457 judge_handler Submission acknowledged: 70
+INFO 2025-08-03 07:21:57,528 judge_handler judge: Submission generated compiler messages: 70
+INFO 2025-08-03 07:21:57,531 judge_handler judge: Grading has begun on: 70
+INFO 2025-08-03 07:21:57,556 judge_handler judge: 1 test case(s) completed on: 70
+INFO 2025-08-03 07:21:57,562 judge_handler judge: 1 test case(s) completed on: 70
+INFO 2025-08-03 07:21:57,567 judge_handler judge: Grading has ended on: 70
+INFO 2025-08-03 07:21:57,567 judge_list Judge available after grading 70: judge
+INFO 2025-08-03 07:21:58,124 judge_list Free judges: 1
+INFO 2025-08-03 07:21:58,124 judge_list Dispatched submission 71 to: judge
+INFO 2025-08-03 07:21:58,144 judge_handler Submission acknowledged: 71
+INFO 2025-08-03 07:21:58,179 judge_list Free judges: 0
+INFO 2025-08-03 07:21:58,179 judge_list Queued submission: 72
+INFO 2025-08-03 07:21:58,225 judge_handler judge: Submission generated compiler messages: 71
+INFO 2025-08-03 07:21:58,230 judge_handler judge: Grading has begun on: 71
+INFO 2025-08-03 07:21:58,261 judge_handler judge: 2 test case(s) completed on: 71
+INFO 2025-08-03 07:21:58,268 judge_handler judge: Grading has ended on: 71
+INFO 2025-08-03 07:21:58,268 judge_list Judge available after grading 71: judge
+INFO 2025-08-03 07:21:58,289 judge_list Dispatched queued submission 72: judge
+INFO 2025-08-03 07:21:58,299 judge_handler Submission acknowledged: 72
+INFO 2025-08-03 07:21:58,322 judge_list Free judges: 0
+INFO 2025-08-03 07:21:58,323 judge_list Queued submission: 73
+INFO 2025-08-03 07:21:58,371 judge_handler judge: Submission generated compiler messages: 72
+INFO 2025-08-03 07:21:58,374 judge_handler judge: Grading has begun on: 72
+INFO 2025-08-03 07:21:58,386 judge_handler judge: 2 test case(s) completed on: 72
+INFO 2025-08-03 07:21:58,391 judge_handler judge: Grading has ended on: 72
+INFO 2025-08-03 07:21:58,391 judge_list Judge available after grading 72: judge
+INFO 2025-08-03 07:21:58,412 judge_list Dispatched queued submission 73: judge
+INFO 2025-08-03 07:21:58,422 judge_handler Submission acknowledged: 73
+INFO 2025-08-03 07:21:58,435 judge_list Free judges: 0
+INFO 2025-08-03 07:21:58,435 judge_list Queued submission: 74
+INFO 2025-08-03 07:21:58,490 judge_handler judge: Submission generated compiler messages: 73
+INFO 2025-08-03 07:21:58,493 judge_handler judge: Grading has begun on: 73
+INFO 2025-08-03 07:21:58,505 judge_handler judge: 2 test case(s) completed on: 73
+INFO 2025-08-03 07:21:58,510 judge_handler judge: Grading has ended on: 73
+INFO 2025-08-03 07:21:58,510 judge_list Judge available after grading 73: judge
+INFO 2025-08-03 07:21:58,532 judge_list Dispatched queued submission 74: judge
+INFO 2025-08-03 07:21:58,544 judge_handler Submission acknowledged: 74
+INFO 2025-08-03 07:21:58,613 judge_handler judge: Submission generated compiler messages: 74
+INFO 2025-08-03 07:21:58,615 judge_handler judge: Grading has begun on: 74
+INFO 2025-08-03 07:21:58,628 judge_handler judge: 2 test case(s) completed on: 74
+INFO 2025-08-03 07:21:58,633 judge_handler judge: Grading has ended on: 74
+INFO 2025-08-03 07:21:58,633 judge_list Judge available after grading 74: judge
+INFO 2025-08-03 07:21:59,234 judge_list Free judges: 1
+INFO 2025-08-03 07:21:59,234 judge_list Dispatched submission 75 to: judge
+INFO 2025-08-03 07:21:59,254 judge_handler Submission acknowledged: 75
+INFO 2025-08-03 07:21:59,287 judge_list Free judges: 0
+INFO 2025-08-03 07:21:59,287 judge_list Queued submission: 76
+INFO 2025-08-03 07:21:59,335 judge_handler judge: Submission generated compiler messages: 75
+INFO 2025-08-03 07:21:59,337 judge_handler judge: Grading has begun on: 75
+INFO 2025-08-03 07:21:59,350 judge_handler judge: 2 test case(s) completed on: 75
+INFO 2025-08-03 07:21:59,355 judge_handler judge: Grading has ended on: 75
+INFO 2025-08-03 07:21:59,355 judge_list Judge available after grading 75: judge
+INFO 2025-08-03 07:21:59,376 judge_list Dispatched queued submission 76: judge
+INFO 2025-08-03 07:21:59,386 judge_handler Submission acknowledged: 76
+INFO 2025-08-03 07:21:59,400 judge_list Free judges: 0
+INFO 2025-08-03 07:21:59,400 judge_list Queued submission: 77
+INFO 2025-08-03 07:21:59,457 judge_handler judge: Submission generated compiler messages: 76
+INFO 2025-08-03 07:21:59,460 judge_handler judge: Grading has begun on: 76
+INFO 2025-08-03 07:21:59,473 judge_handler judge: 2 test case(s) completed on: 76
+INFO 2025-08-03 07:21:59,478 judge_handler judge: Grading has ended on: 76
+INFO 2025-08-03 07:21:59,478 judge_list Judge available after grading 76: judge
+INFO 2025-08-03 07:21:59,499 judge_list Dispatched queued submission 77: judge
+INFO 2025-08-03 07:21:59,509 judge_handler Submission acknowledged: 77
+INFO 2025-08-03 07:21:59,560 judge_list Free judges: 0
+INFO 2025-08-03 07:21:59,560 judge_list Queued submission: 78
+INFO 2025-08-03 07:21:59,592 judge_handler judge: Submission generated compiler messages: 77
+INFO 2025-08-03 07:21:59,595 judge_handler judge: Grading has begun on: 77
+INFO 2025-08-03 07:21:59,606 judge_handler judge: 2 test case(s) completed on: 77
+INFO 2025-08-03 07:21:59,611 judge_handler judge: Grading has ended on: 77
+INFO 2025-08-03 07:21:59,611 judge_list Judge available after grading 77: judge
+INFO 2025-08-03 07:21:59,632 judge_list Dispatched queued submission 78: judge
+INFO 2025-08-03 07:21:59,642 judge_handler Submission acknowledged: 78
+INFO 2025-08-03 07:21:59,711 judge_handler judge: Submission generated compiler messages: 78
+INFO 2025-08-03 07:21:59,713 judge_handler judge: Grading has begun on: 78
+INFO 2025-08-03 07:21:59,724 judge_handler judge: 2 test case(s) completed on: 78
+INFO 2025-08-03 07:21:59,729 judge_handler judge: Grading has ended on: 78
+INFO 2025-08-03 07:21:59,729 judge_list Judge available after grading 78: judge
+INFO 2025-08-03 07:22:00,339 judge_list Free judges: 1
+INFO 2025-08-03 07:22:00,339 judge_list Dispatched submission 79 to: judge
+INFO 2025-08-03 07:22:00,360 judge_handler Submission acknowledged: 79
+INFO 2025-08-03 07:22:00,395 judge_list Free judges: 0
+INFO 2025-08-03 07:22:00,395 judge_list Queued submission: 80
+INFO 2025-08-03 07:22:00,441 judge_handler judge: Submission generated compiler messages: 79
+INFO 2025-08-03 07:22:00,444 judge_handler judge: Grading has begun on: 79
+INFO 2025-08-03 07:22:00,457 judge_handler judge: 2 test case(s) completed on: 79
+INFO 2025-08-03 07:22:00,464 judge_handler judge: Grading has ended on: 79
+INFO 2025-08-03 07:22:00,464 judge_list Judge available after grading 79: judge
+INFO 2025-08-03 07:22:00,485 judge_list Dispatched queued submission 80: judge
+INFO 2025-08-03 07:22:00,496 judge_handler Submission acknowledged: 80
+INFO 2025-08-03 07:22:00,510 judge_list Free judges: 0
+INFO 2025-08-03 07:22:00,511 judge_list Queued submission: 81
+INFO 2025-08-03 07:22:00,565 judge_handler judge: Submission generated compiler messages: 80
+INFO 2025-08-03 07:22:00,570 judge_handler judge: Grading has begun on: 80
+INFO 2025-08-03 07:22:00,581 judge_handler judge: 2 test case(s) completed on: 80
+INFO 2025-08-03 07:22:00,591 judge_handler judge: Grading has ended on: 80
+INFO 2025-08-03 07:22:00,591 judge_list Judge available after grading 80: judge
+INFO 2025-08-03 07:22:00,612 judge_list Dispatched queued submission 81: judge
+INFO 2025-08-03 07:22:00,622 judge_handler Submission acknowledged: 81
+INFO 2025-08-03 07:22:00,644 judge_list Free judges: 0
+INFO 2025-08-03 07:22:00,644 judge_list Queued submission: 82
+INFO 2025-08-03 07:22:00,693 judge_handler judge: Submission generated compiler messages: 81
+INFO 2025-08-03 07:22:00,696 judge_handler judge: Grading has begun on: 81
+INFO 2025-08-03 07:22:00,709 judge_handler judge: 2 test case(s) completed on: 81
+INFO 2025-08-03 07:22:00,713 judge_handler judge: Grading has ended on: 81
+INFO 2025-08-03 07:22:00,713 judge_list Judge available after grading 81: judge
+INFO 2025-08-03 07:22:00,734 judge_list Dispatched queued submission 82: judge
+INFO 2025-08-03 07:22:00,744 judge_handler Submission acknowledged: 82
+INFO 2025-08-03 07:22:00,812 judge_handler judge: Submission generated compiler messages: 82
+INFO 2025-08-03 07:22:00,814 judge_handler judge: Grading has begun on: 82
+INFO 2025-08-03 07:22:00,827 judge_handler judge: 2 test case(s) completed on: 82
+INFO 2025-08-03 07:22:00,831 judge_handler judge: Grading has ended on: 82
+INFO 2025-08-03 07:22:00,831 judge_list Judge available after grading 82: judge
+INFO 2025-08-03 07:22:01,558 judge_list Free judges: 1
+INFO 2025-08-03 07:22:01,558 judge_list Dispatched submission 83 to: judge
+INFO 2025-08-03 07:22:01,579 judge_handler Submission acknowledged: 83
+INFO 2025-08-03 07:22:01,613 judge_list Free judges: 0
+INFO 2025-08-03 07:22:01,613 judge_list Queued submission: 84
+INFO 2025-08-03 07:22:01,660 judge_handler judge: Submission generated compiler messages: 83
+INFO 2025-08-03 07:22:01,663 judge_handler judge: Grading has begun on: 83
+INFO 2025-08-03 07:22:01,678 judge_handler judge: 2 test case(s) completed on: 83
+INFO 2025-08-03 07:22:01,684 judge_handler judge: Grading has ended on: 83
+INFO 2025-08-03 07:22:01,684 judge_list Judge available after grading 83: judge
+INFO 2025-08-03 07:22:01,705 judge_list Dispatched queued submission 84: judge
+INFO 2025-08-03 07:22:01,715 judge_handler Submission acknowledged: 84
+INFO 2025-08-03 07:22:01,725 judge_list Free judges: 0
+INFO 2025-08-03 07:22:01,726 judge_list Queued submission: 85
+INFO 2025-08-03 07:22:01,785 judge_handler judge: Submission generated compiler messages: 84
+INFO 2025-08-03 07:22:01,789 judge_handler judge: Grading has begun on: 84
+INFO 2025-08-03 07:22:01,800 judge_handler judge: 2 test case(s) completed on: 84
+INFO 2025-08-03 07:22:01,805 judge_handler judge: Grading has ended on: 84
+INFO 2025-08-03 07:22:01,805 judge_list Judge available after grading 84: judge
+INFO 2025-08-03 07:22:01,826 judge_list Dispatched queued submission 85: judge
+INFO 2025-08-03 07:22:01,836 judge_handler Submission acknowledged: 85
+INFO 2025-08-03 07:22:01,839 judge_list Free judges: 0
+INFO 2025-08-03 07:22:01,840 judge_list Queued submission: 86
+INFO 2025-08-03 07:22:01,906 judge_handler judge: Submission generated compiler messages: 85
+INFO 2025-08-03 07:22:01,908 judge_handler judge: Grading has begun on: 85
+INFO 2025-08-03 07:22:01,921 judge_handler judge: 2 test case(s) completed on: 85
+INFO 2025-08-03 07:22:01,925 judge_handler judge: Grading has ended on: 85
+INFO 2025-08-03 07:22:01,925 judge_list Judge available after grading 85: judge
+INFO 2025-08-03 07:22:01,947 judge_list Dispatched queued submission 86: judge
+INFO 2025-08-03 07:22:01,956 judge_handler Submission acknowledged: 86
+INFO 2025-08-03 07:22:02,031 judge_handler judge: Submission generated compiler messages: 86
+INFO 2025-08-03 07:22:02,034 judge_handler judge: Grading has begun on: 86
+INFO 2025-08-03 07:22:02,045 judge_handler judge: 2 test case(s) completed on: 86
+INFO 2025-08-03 07:22:02,050 judge_handler judge: Grading has ended on: 86
+INFO 2025-08-03 07:22:02,050 judge_list Judge available after grading 86: judge
+INFO 2025-08-03 07:22:02,627 judge_list Free judges: 1
+INFO 2025-08-03 07:22:02,627 judge_list Dispatched submission 87 to: judge
+INFO 2025-08-03 07:22:02,649 judge_handler Submission acknowledged: 87
+INFO 2025-08-03 07:22:02,682 judge_list Free judges: 0
+INFO 2025-08-03 07:22:02,682 judge_list Queued submission: 88
+INFO 2025-08-03 07:22:02,730 judge_handler judge: Submission generated compiler messages: 87
+INFO 2025-08-03 07:22:02,732 judge_handler judge: Grading has begun on: 87
+INFO 2025-08-03 07:22:02,745 judge_handler judge: 2 test case(s) completed on: 87
+INFO 2025-08-03 07:22:02,750 judge_handler judge: Grading has ended on: 87
+INFO 2025-08-03 07:22:02,750 judge_list Judge available after grading 87: judge
+INFO 2025-08-03 07:22:02,771 judge_list Dispatched queued submission 88: judge
+INFO 2025-08-03 07:22:02,781 judge_handler Submission acknowledged: 88
+INFO 2025-08-03 07:22:02,800 judge_list Free judges: 0
+INFO 2025-08-03 07:22:02,800 judge_list Queued submission: 89
+INFO 2025-08-03 07:22:02,849 judge_handler judge: Submission generated compiler messages: 88
+INFO 2025-08-03 07:22:02,852 judge_handler judge: Grading has begun on: 88
+INFO 2025-08-03 07:22:02,865 judge_handler judge: 2 test case(s) completed on: 88
+INFO 2025-08-03 07:22:02,870 judge_handler judge: Grading has ended on: 88
+INFO 2025-08-03 07:22:02,870 judge_list Judge available after grading 88: judge
+INFO 2025-08-03 07:22:02,892 judge_list Dispatched queued submission 89: judge
+INFO 2025-08-03 07:22:02,902 judge_handler Submission acknowledged: 89
+INFO 2025-08-03 07:22:02,948 judge_list Free judges: 0
+INFO 2025-08-03 07:22:02,948 judge_list Queued submission: 90
+INFO 2025-08-03 07:22:02,973 judge_handler judge: Submission generated compiler messages: 89
+INFO 2025-08-03 07:22:02,977 judge_handler judge: Grading has begun on: 89
+INFO 2025-08-03 07:22:02,986 judge_handler judge: 2 test case(s) completed on: 89
+INFO 2025-08-03 07:22:02,990 judge_handler judge: Grading has ended on: 89
+INFO 2025-08-03 07:22:02,990 judge_list Judge available after grading 89: judge
+INFO 2025-08-03 07:22:03,011 judge_list Dispatched queued submission 90: judge
+INFO 2025-08-03 07:22:03,022 judge_handler Submission acknowledged: 90
+INFO 2025-08-03 07:22:03,091 judge_handler judge: Submission generated compiler messages: 90
+INFO 2025-08-03 07:22:03,093 judge_handler judge: Grading has begun on: 90
+INFO 2025-08-03 07:22:03,105 judge_handler judge: 2 test case(s) completed on: 90
+INFO 2025-08-03 07:22:03,110 judge_handler judge: Grading has ended on: 90
+INFO 2025-08-03 07:22:03,110 judge_list Judge available after grading 90: judge
+INFO 2025-08-03 07:22:03,714 judge_list Free judges: 1
+INFO 2025-08-03 07:22:03,714 judge_list Dispatched submission 91 to: judge
+INFO 2025-08-03 07:22:03,735 judge_handler Submission acknowledged: 91
+INFO 2025-08-03 07:22:03,769 judge_list Free judges: 0
+INFO 2025-08-03 07:22:03,769 judge_list Queued submission: 92
+INFO 2025-08-03 07:22:03,818 judge_handler judge: Submission generated compiler messages: 91
+INFO 2025-08-03 07:22:03,821 judge_handler judge: Grading has begun on: 91
+INFO 2025-08-03 07:22:03,834 judge_handler judge: 2 test case(s) completed on: 91
+INFO 2025-08-03 07:22:03,838 judge_handler judge: Grading has ended on: 91
+INFO 2025-08-03 07:22:03,838 judge_list Judge available after grading 91: judge
+INFO 2025-08-03 07:22:03,859 judge_list Dispatched queued submission 92: judge
+INFO 2025-08-03 07:22:03,871 judge_handler Submission acknowledged: 92
+INFO 2025-08-03 07:22:03,882 judge_list Free judges: 0
+INFO 2025-08-03 07:22:03,882 judge_list Queued submission: 93
+INFO 2025-08-03 07:22:03,939 judge_handler judge: Submission generated compiler messages: 92
+INFO 2025-08-03 07:22:03,941 judge_handler judge: Grading has begun on: 92
+INFO 2025-08-03 07:22:03,954 judge_handler judge: 2 test case(s) completed on: 92
+INFO 2025-08-03 07:22:03,960 judge_handler judge: Grading has ended on: 92
+INFO 2025-08-03 07:22:03,960 judge_list Judge available after grading 92: judge
+INFO 2025-08-03 07:22:03,981 judge_list Dispatched queued submission 93: judge
+INFO 2025-08-03 07:22:03,991 judge_handler Submission acknowledged: 93
+INFO 2025-08-03 07:22:03,994 judge_list Free judges: 0
+INFO 2025-08-03 07:22:03,994 judge_list Queued submission: 94
+INFO 2025-08-03 07:22:04,066 judge_handler judge: Submission generated compiler messages: 93
+INFO 2025-08-03 07:22:04,069 judge_handler judge: Grading has begun on: 93
+INFO 2025-08-03 07:22:04,082 judge_handler judge: 2 test case(s) completed on: 93
+INFO 2025-08-03 07:22:04,087 judge_handler judge: Grading has ended on: 93
+INFO 2025-08-03 07:22:04,087 judge_list Judge available after grading 93: judge
+INFO 2025-08-03 07:22:04,108 judge_list Dispatched queued submission 94: judge
+INFO 2025-08-03 07:22:04,118 judge_handler Submission acknowledged: 94
+INFO 2025-08-03 07:22:04,189 judge_handler judge: Submission generated compiler messages: 94
+INFO 2025-08-03 07:22:04,191 judge_handler judge: Grading has begun on: 94
+INFO 2025-08-03 07:22:04,204 judge_handler judge: 2 test case(s) completed on: 94
+INFO 2025-08-03 07:22:04,208 judge_handler judge: Grading has ended on: 94
+INFO 2025-08-03 07:22:04,208 judge_list Judge available after grading 94: judge
+INFO 2025-08-03 07:22:04,799 judge_list Free judges: 1
+INFO 2025-08-03 07:22:04,800 judge_list Dispatched submission 95 to: judge
+INFO 2025-08-03 07:22:04,820 judge_handler Submission acknowledged: 95
+INFO 2025-08-03 07:22:04,854 judge_list Free judges: 0
+INFO 2025-08-03 07:22:04,854 judge_list Queued submission: 96
+INFO 2025-08-03 07:22:04,902 judge_handler judge: Submission generated compiler messages: 95
+INFO 2025-08-03 07:22:04,904 judge_handler judge: Grading has begun on: 95
+INFO 2025-08-03 07:22:04,917 judge_handler judge: 2 test case(s) completed on: 95
+INFO 2025-08-03 07:22:04,922 judge_handler judge: Grading has ended on: 95
+INFO 2025-08-03 07:22:04,922 judge_list Judge available after grading 95: judge
+INFO 2025-08-03 07:22:04,942 judge_list Dispatched queued submission 96: judge
+INFO 2025-08-03 07:22:04,952 judge_handler Submission acknowledged: 96
+INFO 2025-08-03 07:22:04,968 judge_list Free judges: 0
+INFO 2025-08-03 07:22:04,969 judge_list Queued submission: 97
+INFO 2025-08-03 07:22:05,024 judge_handler judge: Submission generated compiler messages: 96
+INFO 2025-08-03 07:22:05,026 judge_handler judge: Grading has begun on: 96
+INFO 2025-08-03 07:22:05,039 judge_handler judge: 2 test case(s) completed on: 96
+INFO 2025-08-03 07:22:05,044 judge_handler judge: Grading has ended on: 96
+INFO 2025-08-03 07:22:05,044 judge_list Judge available after grading 96: judge
+INFO 2025-08-03 07:22:05,065 judge_list Dispatched queued submission 97: judge
+INFO 2025-08-03 07:22:05,075 judge_handler Submission acknowledged: 97
+INFO 2025-08-03 07:22:05,082 judge_list Free judges: 0
+INFO 2025-08-03 07:22:05,082 judge_list Queued submission: 98
+INFO 2025-08-03 07:22:05,144 judge_handler judge: Submission generated compiler messages: 97
+INFO 2025-08-03 07:22:05,148 judge_handler judge: Grading has begun on: 97
+INFO 2025-08-03 07:22:05,164 judge_handler judge: 2 test case(s) completed on: 97
+INFO 2025-08-03 07:22:05,169 judge_handler judge: Grading has ended on: 97
+INFO 2025-08-03 07:22:05,169 judge_list Judge available after grading 97: judge
+INFO 2025-08-03 07:22:05,189 judge_list Dispatched queued submission 98: judge
+INFO 2025-08-03 07:22:05,202 judge_handler Submission acknowledged: 98
+INFO 2025-08-03 07:22:05,269 judge_handler judge: Submission generated compiler messages: 98
+INFO 2025-08-03 07:22:05,272 judge_handler judge: Grading has begun on: 98
+INFO 2025-08-03 07:22:05,283 judge_handler judge: 2 test case(s) completed on: 98
+INFO 2025-08-03 07:22:05,288 judge_handler judge: Grading has ended on: 98
+INFO 2025-08-03 07:22:05,288 judge_list Judge available after grading 98: judge
+INFO 2025-08-03 07:22:05,858 judge_list Free judges: 1
+INFO 2025-08-03 07:22:05,859 judge_list Dispatched submission 99 to: judge
+INFO 2025-08-03 07:22:05,880 judge_handler Submission acknowledged: 99
+INFO 2025-08-03 07:22:05,913 judge_list Free judges: 0
+INFO 2025-08-03 07:22:05,913 judge_list Queued submission: 100
+INFO 2025-08-03 07:22:05,960 judge_handler judge: Submission generated compiler messages: 99
+INFO 2025-08-03 07:22:05,962 judge_handler judge: Grading has begun on: 99
+INFO 2025-08-03 07:22:05,974 judge_handler judge: 2 test case(s) completed on: 99
+INFO 2025-08-03 07:22:05,979 judge_handler judge: Grading has ended on: 99
+INFO 2025-08-03 07:22:05,979 judge_list Judge available after grading 99: judge
+INFO 2025-08-03 07:22:06,000 judge_list Dispatched queued submission 100: judge
+INFO 2025-08-03 07:22:06,010 judge_handler Submission acknowledged: 100
+INFO 2025-08-03 07:22:06,031 judge_list Free judges: 0
+INFO 2025-08-03 07:22:06,031 judge_list Queued submission: 101
+INFO 2025-08-03 07:22:06,083 judge_handler judge: Submission generated compiler messages: 100
+INFO 2025-08-03 07:22:06,085 judge_handler judge: Grading has begun on: 100
+INFO 2025-08-03 07:22:06,098 judge_handler judge: 2 test case(s) completed on: 100
+INFO 2025-08-03 07:22:06,103 judge_handler judge: Grading has ended on: 100
+INFO 2025-08-03 07:22:06,103 judge_list Judge available after grading 100: judge
+INFO 2025-08-03 07:22:06,123 judge_list Dispatched queued submission 101: judge
+INFO 2025-08-03 07:22:06,135 judge_handler Submission acknowledged: 101
+INFO 2025-08-03 07:22:06,183 judge_list Free judges: 0
+INFO 2025-08-03 07:22:06,183 judge_list Queued submission: 102
+INFO 2025-08-03 07:22:06,207 judge_handler judge: Submission generated compiler messages: 101
+INFO 2025-08-03 07:22:06,209 judge_handler judge: Grading has begun on: 101
+INFO 2025-08-03 07:22:06,222 judge_handler judge: 2 test case(s) completed on: 101
+INFO 2025-08-03 07:22:06,227 judge_handler judge: Grading has ended on: 101
+INFO 2025-08-03 07:22:06,227 judge_list Judge available after grading 101: judge
+INFO 2025-08-03 07:22:06,248 judge_list Dispatched queued submission 102: judge
+INFO 2025-08-03 07:22:06,258 judge_handler Submission acknowledged: 102
+INFO 2025-08-03 07:22:06,331 judge_handler judge: Submission generated compiler messages: 102
+INFO 2025-08-03 07:22:06,333 judge_handler judge: Grading has begun on: 102
+INFO 2025-08-03 07:22:06,345 judge_handler judge: 2 test case(s) completed on: 102
+INFO 2025-08-03 07:22:06,349 judge_handler judge: Grading has ended on: 102
+INFO 2025-08-03 07:22:06,349 judge_list Judge available after grading 102: judge
+INFO 2025-08-03 07:23:57,762 judge_list Free judges: 1
+INFO 2025-08-03 07:23:57,762 judge_list Dispatched submission 103 to: judge
+INFO 2025-08-03 07:23:57,783 judge_handler Submission acknowledged: 103
+INFO 2025-08-03 07:23:57,931 judge_handler judge: Submission generated compiler messages: 103
+INFO 2025-08-03 07:23:57,934 judge_handler judge: Grading has begun on: 103
+INFO 2025-08-03 07:23:57,948 judge_handler judge: 2 test case(s) completed on: 103
+INFO 2025-08-03 07:23:57,954 judge_handler judge: Grading has ended on: 103
+INFO 2025-08-03 07:23:57,954 judge_list Judge available after grading 103: judge
+INFO 2025-08-03 07:23:58,218 judge_list Free judges: 1
+INFO 2025-08-03 07:23:58,218 judge_list Dispatched submission 104 to: judge
+INFO 2025-08-03 07:23:58,239 judge_handler Submission acknowledged: 104
+INFO 2025-08-03 07:23:58,317 judge_handler judge: Submission generated compiler messages: 104
+INFO 2025-08-03 07:23:58,319 judge_handler judge: Grading has begun on: 104
+INFO 2025-08-03 07:23:58,332 judge_handler judge: 2 test case(s) completed on: 104
+INFO 2025-08-03 07:23:58,337 judge_handler judge: Grading has ended on: 104
+INFO 2025-08-03 07:23:58,337 judge_list Judge available after grading 104: judge
+INFO 2025-08-03 07:23:58,496 judge_list Free judges: 1
+INFO 2025-08-03 07:23:58,496 judge_list Dispatched submission 105 to: judge
+INFO 2025-08-03 07:23:58,517 judge_handler Submission acknowledged: 105
+INFO 2025-08-03 07:23:58,555 judge_list Free judges: 0
+INFO 2025-08-03 07:23:58,555 judge_list Queued submission: 106
+INFO 2025-08-03 07:23:58,598 judge_handler judge: Submission generated compiler messages: 105
+INFO 2025-08-03 07:23:58,601 judge_handler judge: Grading has begun on: 105
+INFO 2025-08-03 07:23:58,618 judge_handler judge: 2 test case(s) completed on: 105
+INFO 2025-08-03 07:23:58,623 judge_handler judge: Grading has ended on: 105
+INFO 2025-08-03 07:23:58,623 judge_list Judge available after grading 105: judge
+INFO 2025-08-03 07:23:58,644 judge_list Dispatched queued submission 106: judge
+INFO 2025-08-03 07:23:58,654 judge_handler Submission acknowledged: 106
+INFO 2025-08-03 07:23:58,673 judge_list Free judges: 0
+INFO 2025-08-03 07:23:58,673 judge_list Queued submission: 107
+INFO 2025-08-03 07:23:58,724 judge_handler judge: Submission generated compiler messages: 106
+INFO 2025-08-03 07:23:58,727 judge_handler judge: Grading has begun on: 106
+INFO 2025-08-03 07:23:58,740 judge_handler judge: 2 test case(s) completed on: 106
+INFO 2025-08-03 07:23:58,745 judge_handler judge: Grading has ended on: 106
+INFO 2025-08-03 07:23:58,745 judge_list Judge available after grading 106: judge
+INFO 2025-08-03 07:23:58,767 judge_list Dispatched queued submission 107: judge
+INFO 2025-08-03 07:23:58,776 judge_handler Submission acknowledged: 107
+INFO 2025-08-03 07:23:58,845 judge_handler judge: Submission generated compiler messages: 107
+INFO 2025-08-03 07:23:58,847 judge_handler judge: Grading has begun on: 107
+INFO 2025-08-03 07:23:58,874 judge_handler judge: 1 test case(s) completed on: 107
+INFO 2025-08-03 07:23:58,878 judge_handler judge: 1 test case(s) completed on: 107
+INFO 2025-08-03 07:23:58,883 judge_handler judge: Grading has ended on: 107
+INFO 2025-08-03 07:23:58,883 judge_list Judge available after grading 107: judge
+INFO 2025-08-03 07:23:59,768 judge_list Free judges: 1
+INFO 2025-08-03 07:23:59,768 judge_list Dispatched submission 108 to: judge
+INFO 2025-08-03 07:23:59,789 judge_handler Submission acknowledged: 108
+INFO 2025-08-03 07:23:59,823 judge_list Free judges: 0
+INFO 2025-08-03 07:23:59,823 judge_list Queued submission: 109
+INFO 2025-08-03 07:23:59,870 judge_handler judge: Submission generated compiler messages: 108
+INFO 2025-08-03 07:23:59,872 judge_handler judge: Grading has begun on: 108
+INFO 2025-08-03 07:23:59,885 judge_handler judge: 2 test case(s) completed on: 108
+INFO 2025-08-03 07:23:59,890 judge_handler judge: Grading has ended on: 108
+INFO 2025-08-03 07:23:59,890 judge_list Judge available after grading 108: judge
+INFO 2025-08-03 07:23:59,910 judge_list Dispatched queued submission 109: judge
+INFO 2025-08-03 07:23:59,920 judge_handler Submission acknowledged: 109
+INFO 2025-08-03 07:23:59,987 judge_handler judge: Submission generated compiler messages: 109
+INFO 2025-08-03 07:23:59,989 judge_handler judge: Grading has begun on: 109
+INFO 2025-08-03 07:24:00,007 judge_handler judge: 2 test case(s) completed on: 109
+INFO 2025-08-03 07:24:00,013 judge_handler judge: Grading has ended on: 109
+INFO 2025-08-03 07:24:00,013 judge_list Judge available after grading 109: judge
+INFO 2025-08-03 07:24:00,040 judge_list Free judges: 1
+INFO 2025-08-03 07:24:00,041 judge_list Dispatched submission 110 to: judge
+INFO 2025-08-03 07:24:00,061 judge_handler Submission acknowledged: 110
+INFO 2025-08-03 07:24:00,097 judge_list Free judges: 0
+INFO 2025-08-03 07:24:00,098 judge_list Queued submission: 111
+INFO 2025-08-03 07:24:00,141 judge_handler judge: Submission generated compiler messages: 110
+INFO 2025-08-03 07:24:00,144 judge_handler judge: Grading has begun on: 110
+INFO 2025-08-03 07:24:00,158 judge_handler judge: 2 test case(s) completed on: 110
+INFO 2025-08-03 07:24:00,163 judge_handler judge: Grading has ended on: 110
+INFO 2025-08-03 07:24:00,163 judge_list Judge available after grading 110: judge
+INFO 2025-08-03 07:24:00,184 judge_list Dispatched queued submission 111: judge
+INFO 2025-08-03 07:24:00,194 judge_handler Submission acknowledged: 111
+INFO 2025-08-03 07:24:00,215 judge_list Free judges: 0
+INFO 2025-08-03 07:24:00,215 judge_list Queued submission: 112
+INFO 2025-08-03 07:24:00,263 judge_handler judge: Submission generated compiler messages: 111
+INFO 2025-08-03 07:24:00,265 judge_handler judge: Grading has begun on: 111
+INFO 2025-08-03 07:24:00,278 judge_handler judge: 2 test case(s) completed on: 111
+INFO 2025-08-03 07:24:00,283 judge_handler judge: Grading has ended on: 111
+INFO 2025-08-03 07:24:00,283 judge_list Judge available after grading 111: judge
+INFO 2025-08-03 07:24:00,304 judge_list Dispatched queued submission 112: judge
+INFO 2025-08-03 07:24:00,313 judge_handler Submission acknowledged: 112
+INFO 2025-08-03 07:24:00,380 judge_handler judge: Submission generated compiler messages: 112
+INFO 2025-08-03 07:24:00,382 judge_handler judge: Grading has begun on: 112
+INFO 2025-08-03 07:24:00,398 judge_handler judge: 2 test case(s) completed on: 112
+INFO 2025-08-03 07:24:00,403 judge_handler judge: Grading has ended on: 112
+INFO 2025-08-03 07:24:00,403 judge_list Judge available after grading 112: judge
+INFO 2025-08-03 07:24:01,293 judge_list Free judges: 1
+INFO 2025-08-03 07:24:01,293 judge_list Dispatched submission 113 to: judge
+INFO 2025-08-03 07:24:01,315 judge_handler Submission acknowledged: 113
+INFO 2025-08-03 07:24:01,350 judge_list Free judges: 0
+INFO 2025-08-03 07:24:01,351 judge_list Queued submission: 114
+INFO 2025-08-03 07:24:01,398 judge_handler judge: Submission generated compiler messages: 113
+INFO 2025-08-03 07:24:01,401 judge_handler judge: Grading has begun on: 113
+INFO 2025-08-03 07:24:01,435 judge_handler judge: 2 test case(s) completed on: 113
+INFO 2025-08-03 07:24:01,441 judge_handler judge: Grading has ended on: 113
+INFO 2025-08-03 07:24:01,441 judge_list Judge available after grading 113: judge
+INFO 2025-08-03 07:24:01,462 judge_list Dispatched queued submission 114: judge
+INFO 2025-08-03 07:24:01,472 judge_handler Submission acknowledged: 114
+INFO 2025-08-03 07:24:01,548 judge_handler judge: Submission generated compiler messages: 114
+INFO 2025-08-03 07:24:01,551 judge_handler judge: Grading has begun on: 114
+INFO 2025-08-03 07:24:01,566 judge_list Free judges: 0
+INFO 2025-08-03 07:24:01,566 judge_list Queued submission: 115
+INFO 2025-08-03 07:24:01,584 judge_handler judge: 2 test case(s) completed on: 114
+INFO 2025-08-03 07:24:01,589 judge_handler judge: Grading has ended on: 114
+INFO 2025-08-03 07:24:01,589 judge_list Judge available after grading 114: judge
+INFO 2025-08-03 07:24:01,612 judge_list Dispatched queued submission 115: judge
+INFO 2025-08-03 07:24:01,623 judge_handler Submission acknowledged: 115
+INFO 2025-08-03 07:24:01,628 judge_list Free judges: 0
+INFO 2025-08-03 07:24:01,628 judge_list Queued submission: 116
+INFO 2025-08-03 07:24:01,697 judge_handler judge: Submission generated compiler messages: 115
+INFO 2025-08-03 07:24:01,702 judge_handler judge: Grading has begun on: 115
+INFO 2025-08-03 07:24:01,732 judge_handler judge: 2 test case(s) completed on: 115
+INFO 2025-08-03 07:24:01,743 judge_handler judge: Grading has ended on: 115
+INFO 2025-08-03 07:24:01,743 judge_list Judge available after grading 115: judge
+INFO 2025-08-03 07:24:01,765 judge_list Dispatched queued submission 116: judge
+INFO 2025-08-03 07:24:01,775 judge_handler Submission acknowledged: 116
+INFO 2025-08-03 07:24:01,851 judge_handler judge: Submission generated compiler messages: 116
+INFO 2025-08-03 07:24:01,854 judge_handler judge: Grading has begun on: 116
+INFO 2025-08-03 07:24:01,875 judge_handler judge: 1 test case(s) completed on: 116
+INFO 2025-08-03 07:24:01,887 judge_handler judge: 1 test case(s) completed on: 116
+INFO 2025-08-03 07:24:01,892 judge_handler judge: Grading has ended on: 116
+INFO 2025-08-03 07:24:01,892 judge_list Judge available after grading 116: judge
+INFO 2025-08-03 07:24:02,461 judge_list Free judges: 1
+INFO 2025-08-03 07:24:02,461 judge_list Dispatched submission 117 to: judge
+INFO 2025-08-03 07:24:02,482 judge_handler Submission acknowledged: 117
+INFO 2025-08-03 07:24:02,520 judge_list Free judges: 0
+INFO 2025-08-03 07:24:02,520 judge_list Queued submission: 118
+INFO 2025-08-03 07:24:02,570 judge_handler judge: Submission generated compiler messages: 117
+INFO 2025-08-03 07:24:02,576 judge_handler judge: Grading has begun on: 117
+INFO 2025-08-03 07:24:02,604 judge_handler judge: 2 test case(s) completed on: 117
+INFO 2025-08-03 07:24:02,610 judge_handler judge: Grading has ended on: 117
+INFO 2025-08-03 07:24:02,611 judge_list Judge available after grading 117: judge
+INFO 2025-08-03 07:24:02,632 judge_list Dispatched queued submission 118: judge
+INFO 2025-08-03 07:24:02,642 judge_handler Submission acknowledged: 118
+INFO 2025-08-03 07:24:02,666 judge_list Free judges: 0
+INFO 2025-08-03 07:24:02,666 judge_list Queued submission: 119
+INFO 2025-08-03 07:24:02,711 judge_handler judge: Submission generated compiler messages: 118
+INFO 2025-08-03 07:24:02,714 judge_handler judge: Grading has begun on: 118
+INFO 2025-08-03 07:24:02,747 judge_handler judge: 2 test case(s) completed on: 118
+INFO 2025-08-03 07:24:02,753 judge_handler judge: Grading has ended on: 118
+INFO 2025-08-03 07:24:02,753 judge_list Judge available after grading 118: judge
+INFO 2025-08-03 07:24:02,774 judge_list Dispatched queued submission 119: judge
+INFO 2025-08-03 07:24:02,787 judge_handler Submission acknowledged: 119
+INFO 2025-08-03 07:24:02,790 judge_list Free judges: 0
+INFO 2025-08-03 07:24:02,790 judge_list Queued submission: 120
+INFO 2025-08-03 07:24:02,857 judge_handler judge: Submission generated compiler messages: 119
+INFO 2025-08-03 07:24:02,860 judge_handler judge: Grading has begun on: 119
+INFO 2025-08-03 07:24:02,876 judge_handler judge: 1 test case(s) completed on: 119
+INFO 2025-08-03 07:24:02,887 judge_handler judge: 1 test case(s) completed on: 119
+INFO 2025-08-03 07:24:02,892 judge_handler judge: Grading has ended on: 119
+INFO 2025-08-03 07:24:02,892 judge_list Judge available after grading 119: judge
+INFO 2025-08-03 07:24:02,913 judge_list Dispatched queued submission 120: judge
+INFO 2025-08-03 07:24:02,924 judge_handler Submission acknowledged: 120
+INFO 2025-08-03 07:24:02,994 judge_handler judge: Submission generated compiler messages: 120
+INFO 2025-08-03 07:24:02,996 judge_handler judge: Grading has begun on: 120
+INFO 2025-08-03 07:24:03,023 judge_handler judge: 2 test case(s) completed on: 120
+INFO 2025-08-03 07:24:03,028 judge_handler judge: Grading has ended on: 120
+INFO 2025-08-03 07:24:03,028 judge_list Judge available after grading 120: judge
+INFO 2025-08-03 07:24:03,710 judge_list Free judges: 1
+INFO 2025-08-03 07:24:03,710 judge_list Dispatched submission 121 to: judge
+INFO 2025-08-03 07:24:03,732 judge_handler Submission acknowledged: 121
+INFO 2025-08-03 07:24:03,768 judge_list Free judges: 0
+INFO 2025-08-03 07:24:03,768 judge_list Queued submission: 122
+INFO 2025-08-03 07:24:03,819 judge_handler judge: Submission generated compiler messages: 121
+INFO 2025-08-03 07:24:03,822 judge_handler judge: Grading has begun on: 121
+INFO 2025-08-03 07:24:03,838 judge_handler judge: 2 test case(s) completed on: 121
+INFO 2025-08-03 07:24:03,843 judge_handler judge: Grading has ended on: 121
+INFO 2025-08-03 07:24:03,843 judge_list Judge available after grading 121: judge
+INFO 2025-08-03 07:24:03,864 judge_list Dispatched queued submission 122: judge
+INFO 2025-08-03 07:24:03,875 judge_handler Submission acknowledged: 122
+INFO 2025-08-03 07:24:03,887 judge_list Free judges: 0
+INFO 2025-08-03 07:24:03,887 judge_list Queued submission: 123
+INFO 2025-08-03 07:24:03,953 judge_handler judge: Submission generated compiler messages: 122
+INFO 2025-08-03 07:24:03,955 judge_handler judge: Grading has begun on: 122
+INFO 2025-08-03 07:24:03,988 judge_handler judge: 2 test case(s) completed on: 122
+INFO 2025-08-03 07:24:03,995 judge_handler judge: Grading has ended on: 122
+INFO 2025-08-03 07:24:03,995 judge_list Judge available after grading 122: judge
+INFO 2025-08-03 07:24:04,017 judge_list Dispatched queued submission 123: judge
+INFO 2025-08-03 07:24:04,028 judge_handler Submission acknowledged: 123
+INFO 2025-08-03 07:24:04,036 judge_list Free judges: 0
+INFO 2025-08-03 07:24:04,036 judge_list Queued submission: 124
+INFO 2025-08-03 07:24:04,096 judge_handler judge: Submission generated compiler messages: 123
+INFO 2025-08-03 07:24:04,098 judge_handler judge: Grading has begun on: 123
+INFO 2025-08-03 07:24:04,125 judge_handler judge: 2 test case(s) completed on: 123
+INFO 2025-08-03 07:24:04,132 judge_handler judge: Grading has ended on: 123
+INFO 2025-08-03 07:24:04,133 judge_list Judge available after grading 123: judge
+INFO 2025-08-03 07:24:04,155 judge_list Dispatched queued submission 124: judge
+INFO 2025-08-03 07:24:04,167 judge_handler Submission acknowledged: 124
+INFO 2025-08-03 07:24:04,237 judge_handler judge: Submission generated compiler messages: 124
+INFO 2025-08-03 07:24:04,241 judge_handler judge: Grading has begun on: 124
+INFO 2025-08-03 07:24:04,255 judge_handler judge: 2 test case(s) completed on: 124
+INFO 2025-08-03 07:24:04,261 judge_handler judge: Grading has ended on: 124
+INFO 2025-08-03 07:24:04,261 judge_list Judge available after grading 124: judge
+INFO 2025-08-03 07:24:04,810 judge_list Free judges: 1
+INFO 2025-08-03 07:24:04,810 judge_list Dispatched submission 125 to: judge
+INFO 2025-08-03 07:24:04,831 judge_handler Submission acknowledged: 125
+INFO 2025-08-03 07:24:04,863 judge_list Free judges: 0
+INFO 2025-08-03 07:24:04,863 judge_list Queued submission: 126
+INFO 2025-08-03 07:24:04,911 judge_handler judge: Submission generated compiler messages: 125
+INFO 2025-08-03 07:24:04,914 judge_handler judge: Grading has begun on: 125
+INFO 2025-08-03 07:24:04,939 judge_handler judge: 2 test case(s) completed on: 125
+INFO 2025-08-03 07:24:04,944 judge_handler judge: Grading has ended on: 125
+INFO 2025-08-03 07:24:04,944 judge_list Judge available after grading 125: judge
+INFO 2025-08-03 07:24:04,965 judge_list Dispatched queued submission 126: judge
+INFO 2025-08-03 07:24:04,978 judge_list Free judges: 0
+INFO 2025-08-03 07:24:04,978 judge_list Queued submission: 127
+INFO 2025-08-03 07:24:04,979 judge_handler Submission acknowledged: 126
+INFO 2025-08-03 07:24:05,053 judge_handler judge: Submission generated compiler messages: 126
+INFO 2025-08-03 07:24:05,056 judge_handler judge: Grading has begun on: 126
+INFO 2025-08-03 07:24:05,068 judge_handler judge: 2 test case(s) completed on: 126
+INFO 2025-08-03 07:24:05,075 judge_handler judge: Grading has ended on: 126
+INFO 2025-08-03 07:24:05,075 judge_list Judge available after grading 126: judge
+INFO 2025-08-03 07:24:05,096 judge_list Dispatched queued submission 127: judge
+INFO 2025-08-03 07:24:05,106 judge_handler Submission acknowledged: 127
+INFO 2025-08-03 07:24:05,179 judge_handler judge: Submission generated compiler messages: 127
+INFO 2025-08-03 07:24:05,181 judge_handler judge: Grading has begun on: 127
+INFO 2025-08-03 07:24:05,193 judge_handler judge: 2 test case(s) completed on: 127
+INFO 2025-08-03 07:24:05,198 judge_handler judge: Grading has ended on: 127
+INFO 2025-08-03 07:24:05,198 judge_list Judge available after grading 127: judge
+INFO 2025-08-03 07:24:05,932 judge_list Free judges: 1
+INFO 2025-08-03 07:24:05,932 judge_list Dispatched submission 128 to: judge
+INFO 2025-08-03 07:24:05,953 judge_handler Submission acknowledged: 128
+INFO 2025-08-03 07:24:05,989 judge_list Free judges: 0
+INFO 2025-08-03 07:24:05,989 judge_list Queued submission: 129
+INFO 2025-08-03 07:24:06,034 judge_handler judge: Submission generated compiler messages: 128
+INFO 2025-08-03 07:24:06,038 judge_handler judge: Grading has begun on: 128
+INFO 2025-08-03 07:24:06,051 judge_handler judge: 2 test case(s) completed on: 128
+INFO 2025-08-03 07:24:06,055 judge_handler judge: Grading has ended on: 128
+INFO 2025-08-03 07:24:06,056 judge_list Judge available after grading 128: judge
+INFO 2025-08-03 07:24:06,076 judge_list Dispatched queued submission 129: judge
+INFO 2025-08-03 07:24:06,090 judge_handler Submission acknowledged: 129
+INFO 2025-08-03 07:24:06,102 judge_list Free judges: 0
+INFO 2025-08-03 07:24:06,102 judge_list Queued submission: 130
+INFO 2025-08-03 07:24:06,159 judge_handler judge: Submission generated compiler messages: 129
+INFO 2025-08-03 07:24:06,162 judge_handler judge: Grading has begun on: 129
+INFO 2025-08-03 07:24:06,177 judge_handler judge: 2 test case(s) completed on: 129
+INFO 2025-08-03 07:24:06,182 judge_handler judge: Grading has ended on: 129
+INFO 2025-08-03 07:24:06,182 judge_list Judge available after grading 129: judge
+INFO 2025-08-03 07:24:06,203 judge_list Dispatched queued submission 130: judge
+INFO 2025-08-03 07:24:06,217 judge_handler Submission acknowledged: 130
+INFO 2025-08-03 07:24:06,217 judge_list Free judges: 0
+INFO 2025-08-03 07:24:06,217 judge_list Queued submission: 131
+INFO 2025-08-03 07:24:06,280 judge_handler judge: Submission generated compiler messages: 130
+INFO 2025-08-03 07:24:06,283 judge_handler judge: Grading has begun on: 130
+INFO 2025-08-03 07:24:06,295 judge_handler judge: 2 test case(s) completed on: 130
+INFO 2025-08-03 07:24:06,300 judge_handler judge: Grading has ended on: 130
+INFO 2025-08-03 07:24:06,300 judge_list Judge available after grading 130: judge
+INFO 2025-08-03 07:24:06,321 judge_list Dispatched queued submission 131: judge
+INFO 2025-08-03 07:24:06,334 judge_handler Submission acknowledged: 131
+INFO 2025-08-03 07:24:06,401 judge_handler judge: Submission generated compiler messages: 131
+INFO 2025-08-03 07:24:06,404 judge_handler judge: Grading has begun on: 131
+INFO 2025-08-03 07:24:06,417 judge_handler judge: 2 test case(s) completed on: 131
+INFO 2025-08-03 07:24:06,422 judge_handler judge: Grading has ended on: 131
+INFO 2025-08-03 07:24:06,423 judge_list Judge available after grading 131: judge
+INFO 2025-08-03 07:24:07,001 judge_list Free judges: 1
+INFO 2025-08-03 07:24:07,001 judge_list Dispatched submission 132 to: judge
+INFO 2025-08-03 07:24:07,021 judge_handler Submission acknowledged: 132
+INFO 2025-08-03 07:24:07,055 judge_list Free judges: 0
+INFO 2025-08-03 07:24:07,055 judge_list Queued submission: 133
+INFO 2025-08-03 07:24:07,109 judge_handler judge: Submission generated compiler messages: 132
+INFO 2025-08-03 07:24:07,111 judge_handler judge: Grading has begun on: 132
+INFO 2025-08-03 07:24:07,126 judge_handler judge: 2 test case(s) completed on: 132
+INFO 2025-08-03 07:24:07,131 judge_handler judge: Grading has ended on: 132
+INFO 2025-08-03 07:24:07,131 judge_list Judge available after grading 132: judge
+INFO 2025-08-03 07:24:07,153 judge_list Dispatched queued submission 133: judge
+INFO 2025-08-03 07:24:07,164 judge_handler Submission acknowledged: 133
+INFO 2025-08-03 07:24:07,177 judge_list Free judges: 0
+INFO 2025-08-03 07:24:07,177 judge_list Queued submission: 134
+INFO 2025-08-03 07:24:07,239 judge_handler judge: Submission generated compiler messages: 133
+INFO 2025-08-03 07:24:07,242 judge_handler judge: Grading has begun on: 133
+INFO 2025-08-03 07:24:07,255 judge_handler judge: 2 test case(s) completed on: 133
+INFO 2025-08-03 07:24:07,261 judge_handler judge: Grading has ended on: 133
+INFO 2025-08-03 07:24:07,261 judge_list Judge available after grading 133: judge
+INFO 2025-08-03 07:24:07,283 judge_list Dispatched queued submission 134: judge
+INFO 2025-08-03 07:24:07,297 judge_list Free judges: 0
+INFO 2025-08-03 07:24:07,297 judge_handler Submission acknowledged: 134
+INFO 2025-08-03 07:24:07,297 judge_list Queued submission: 135
+INFO 2025-08-03 07:24:07,368 judge_handler judge: Submission generated compiler messages: 134
+INFO 2025-08-03 07:24:07,370 judge_handler judge: Grading has begun on: 134
+INFO 2025-08-03 07:24:07,378 judge_handler judge: 1 test case(s) completed on: 134
+INFO 2025-08-03 07:24:07,385 judge_handler judge: 1 test case(s) completed on: 134
+INFO 2025-08-03 07:24:07,390 judge_handler judge: Grading has ended on: 134
+INFO 2025-08-03 07:24:07,390 judge_list Judge available after grading 134: judge
+INFO 2025-08-03 07:24:07,412 judge_list Dispatched queued submission 135: judge
+INFO 2025-08-03 07:24:07,426 judge_handler Submission acknowledged: 135
+INFO 2025-08-03 07:24:07,497 judge_handler judge: Submission generated compiler messages: 135
+INFO 2025-08-03 07:24:07,500 judge_handler judge: Grading has begun on: 135
+INFO 2025-08-03 07:24:07,513 judge_handler judge: 2 test case(s) completed on: 135
+INFO 2025-08-03 07:24:07,518 judge_handler judge: Grading has ended on: 135
+INFO 2025-08-03 07:24:07,518 judge_list Judge available after grading 135: judge
+INFO 2025-08-03 07:24:08,087 judge_list Free judges: 1
+INFO 2025-08-03 07:24:08,087 judge_list Dispatched submission 136 to: judge
+INFO 2025-08-03 07:24:08,108 judge_handler Submission acknowledged: 136
+INFO 2025-08-03 07:24:08,142 judge_list Free judges: 0
+INFO 2025-08-03 07:24:08,143 judge_list Queued submission: 137
+INFO 2025-08-03 07:24:08,195 judge_handler judge: Submission generated compiler messages: 136
+INFO 2025-08-03 07:24:08,199 judge_handler judge: Grading has begun on: 136
+INFO 2025-08-03 07:24:08,211 judge_handler judge: 2 test case(s) completed on: 136
+INFO 2025-08-03 07:24:08,218 judge_handler judge: Grading has ended on: 136
+INFO 2025-08-03 07:24:08,219 judge_list Judge available after grading 136: judge
+INFO 2025-08-03 07:24:08,241 judge_list Dispatched queued submission 137: judge
+INFO 2025-08-03 07:24:08,251 judge_handler Submission acknowledged: 137
+INFO 2025-08-03 07:24:08,260 judge_list Free judges: 0
+INFO 2025-08-03 07:24:08,260 judge_list Queued submission: 138
+INFO 2025-08-03 07:24:08,329 judge_handler judge: Submission generated compiler messages: 137
+INFO 2025-08-03 07:24:08,331 judge_handler judge: Grading has begun on: 137
+INFO 2025-08-03 07:24:08,346 judge_handler judge: 2 test case(s) completed on: 137
+INFO 2025-08-03 07:24:08,351 judge_handler judge: Grading has ended on: 137
+INFO 2025-08-03 07:24:08,352 judge_list Judge available after grading 137: judge
+INFO 2025-08-03 07:24:08,373 judge_list Dispatched queued submission 138: judge
+INFO 2025-08-03 07:24:08,383 judge_handler Submission acknowledged: 138
+INFO 2025-08-03 07:24:08,454 judge_handler judge: Submission generated compiler messages: 138
+INFO 2025-08-03 07:24:08,457 judge_handler judge: Grading has begun on: 138
+INFO 2025-08-03 07:24:08,469 judge_handler judge: 2 test case(s) completed on: 138
+INFO 2025-08-03 07:24:08,474 judge_handler judge: Grading has ended on: 138
+INFO 2025-08-03 07:24:08,474 judge_list Judge available after grading 138: judge
+INFO 2025-08-03 07:24:09,052 judge_list Free judges: 1
+INFO 2025-08-03 07:24:09,052 judge_list Dispatched submission 139 to: judge
+INFO 2025-08-03 07:24:09,073 judge_handler Submission acknowledged: 139
+INFO 2025-08-03 07:24:09,110 judge_list Free judges: 0
+INFO 2025-08-03 07:24:09,111 judge_list Queued submission: 140
+INFO 2025-08-03 07:24:09,155 judge_handler judge: Submission generated compiler messages: 139
+INFO 2025-08-03 07:24:09,157 judge_handler judge: Grading has begun on: 139
+INFO 2025-08-03 07:24:09,173 judge_handler judge: 2 test case(s) completed on: 139
+INFO 2025-08-03 07:24:09,180 judge_handler judge: Grading has ended on: 139
+INFO 2025-08-03 07:24:09,180 judge_list Judge available after grading 139: judge
+INFO 2025-08-03 07:24:09,201 judge_list Dispatched queued submission 140: judge
+INFO 2025-08-03 07:24:09,214 judge_handler Submission acknowledged: 140
+INFO 2025-08-03 07:24:09,226 judge_list Free judges: 0
+INFO 2025-08-03 07:24:09,226 judge_list Queued submission: 141
+INFO 2025-08-03 07:24:09,282 judge_handler judge: Submission generated compiler messages: 140
+INFO 2025-08-03 07:24:09,285 judge_handler judge: Grading has begun on: 140
+INFO 2025-08-03 07:24:09,297 judge_handler judge: 2 test case(s) completed on: 140
+INFO 2025-08-03 07:24:09,303 judge_handler judge: Grading has ended on: 140
+INFO 2025-08-03 07:24:09,303 judge_list Judge available after grading 140: judge
+INFO 2025-08-03 07:24:09,324 judge_list Dispatched queued submission 141: judge
+INFO 2025-08-03 07:24:09,335 judge_handler Submission acknowledged: 141
+INFO 2025-08-03 07:24:09,340 judge_list Free judges: 0
+INFO 2025-08-03 07:24:09,340 judge_list Queued submission: 142
+INFO 2025-08-03 07:24:09,413 judge_handler judge: Submission generated compiler messages: 141
+INFO 2025-08-03 07:24:09,418 judge_handler judge: Grading has begun on: 141
+INFO 2025-08-03 07:24:09,436 judge_handler judge: 2 test case(s) completed on: 141
+INFO 2025-08-03 07:24:09,441 judge_handler judge: Grading has ended on: 141
+INFO 2025-08-03 07:24:09,441 judge_list Judge available after grading 141: judge
+INFO 2025-08-03 07:24:09,462 judge_list Dispatched queued submission 142: judge
+INFO 2025-08-03 07:24:09,473 judge_handler Submission acknowledged: 142
+INFO 2025-08-03 07:24:09,540 judge_handler judge: Submission generated compiler messages: 142
+INFO 2025-08-03 07:24:09,543 judge_handler judge: Grading has begun on: 142
+INFO 2025-08-03 07:24:09,556 judge_handler judge: 2 test case(s) completed on: 142
+INFO 2025-08-03 07:24:09,563 judge_handler judge: Grading has ended on: 142
+INFO 2025-08-03 07:24:09,563 judge_list Judge available after grading 142: judge
+INFO 2025-08-03 07:28:14,401 judge_list Free judges: 1
+INFO 2025-08-03 07:28:14,401 judge_list Dispatched submission 143 to: judge
+INFO 2025-08-03 07:28:14,423 judge_handler Submission acknowledged: 143
+INFO 2025-08-03 07:28:14,582 judge_handler judge: Submission generated compiler messages: 143
+INFO 2025-08-03 07:28:14,584 judge_handler judge: Grading has begun on: 143
+INFO 2025-08-03 07:28:14,610 judge_handler judge: 2 test case(s) completed on: 143
+INFO 2025-08-03 07:28:14,615 judge_handler judge: Grading has ended on: 143
+INFO 2025-08-03 07:28:14,615 judge_list Judge available after grading 143: judge
+INFO 2025-08-03 07:28:15,398 judge_list Free judges: 1
+INFO 2025-08-03 07:28:15,398 judge_list Dispatched submission 144 to: judge
+INFO 2025-08-03 07:28:15,419 judge_handler Submission acknowledged: 144
+INFO 2025-08-03 07:28:15,507 judge_handler judge: Submission generated compiler messages: 144
+INFO 2025-08-03 07:28:15,510 judge_handler judge: Grading has begun on: 144
+INFO 2025-08-03 07:28:15,543 judge_handler judge: 2 test case(s) completed on: 144
+INFO 2025-08-03 07:28:15,548 judge_handler judge: Grading has ended on: 144
+INFO 2025-08-03 07:28:15,549 judge_list Judge available after grading 144: judge
+INFO 2025-08-03 07:28:16,777 judge_list Free judges: 1
+INFO 2025-08-03 07:28:16,777 judge_list Dispatched submission 145 to: judge
+INFO 2025-08-03 07:28:16,799 judge_handler Submission acknowledged: 145
+INFO 2025-08-03 07:28:16,884 judge_handler judge: Submission generated compiler messages: 145
+INFO 2025-08-03 07:28:16,887 judge_handler judge: Grading has begun on: 145
+INFO 2025-08-03 07:28:16,922 judge_handler judge: 2 test case(s) completed on: 145
+INFO 2025-08-03 07:28:16,927 judge_handler judge: Grading has ended on: 145
+INFO 2025-08-03 07:28:16,927 judge_list Judge available after grading 145: judge
+INFO 2025-08-03 07:28:18,342 judge_list Free judges: 1
+INFO 2025-08-03 07:28:18,342 judge_list Dispatched submission 146 to: judge
+INFO 2025-08-03 07:28:18,366 judge_handler Submission acknowledged: 146
+INFO 2025-08-03 07:28:18,403 judge_list Free judges: 0
+INFO 2025-08-03 07:28:18,403 judge_list Queued submission: 147
+INFO 2025-08-03 07:28:18,446 judge_handler judge: Submission generated compiler messages: 146
+INFO 2025-08-03 07:28:18,449 judge_handler judge: Grading has begun on: 146
+INFO 2025-08-03 07:28:18,462 judge_handler judge: 2 test case(s) completed on: 146
+INFO 2025-08-03 07:28:18,466 judge_handler judge: Grading has ended on: 146
+INFO 2025-08-03 07:28:18,466 judge_list Judge available after grading 146: judge
+INFO 2025-08-03 07:28:18,488 judge_list Dispatched queued submission 147: judge
+INFO 2025-08-03 07:28:18,498 judge_handler Submission acknowledged: 147
+INFO 2025-08-03 07:28:18,564 judge_handler judge: Submission generated compiler messages: 147
+INFO 2025-08-03 07:28:18,567 judge_handler judge: Grading has begun on: 147
+INFO 2025-08-03 07:28:18,579 judge_handler judge: 2 test case(s) completed on: 147
+INFO 2025-08-03 07:28:18,584 judge_handler judge: Grading has ended on: 147
+INFO 2025-08-03 07:28:18,584 judge_list Judge available after grading 147: judge
+INFO 2025-08-03 07:28:19,409 judge_list Free judges: 1
+INFO 2025-08-03 07:28:19,409 judge_list Dispatched submission 148 to: judge
+INFO 2025-08-03 07:28:19,430 judge_handler Submission acknowledged: 148
+INFO 2025-08-03 07:28:19,507 judge_handler judge: Submission generated compiler messages: 148
+INFO 2025-08-03 07:28:19,509 judge_handler judge: Grading has begun on: 148
+INFO 2025-08-03 07:28:19,519 judge_handler judge: 1 test case(s) completed on: 148
+INFO 2025-08-03 07:28:19,526 judge_handler judge: 1 test case(s) completed on: 148
+INFO 2025-08-03 07:28:19,531 judge_handler judge: Grading has ended on: 148
+INFO 2025-08-03 07:28:19,531 judge_list Judge available after grading 148: judge
+INFO 2025-08-03 07:28:20,411 judge_list Free judges: 1
+INFO 2025-08-03 07:28:20,411 judge_list Dispatched submission 149 to: judge
+INFO 2025-08-03 07:28:20,432 judge_handler Submission acknowledged: 149
+INFO 2025-08-03 07:28:20,512 judge_handler judge: Submission generated compiler messages: 149
+INFO 2025-08-03 07:28:20,515 judge_handler judge: Grading has begun on: 149
+INFO 2025-08-03 07:28:20,529 judge_handler judge: 2 test case(s) completed on: 149
+INFO 2025-08-03 07:28:20,534 judge_handler judge: Grading has ended on: 149
+INFO 2025-08-03 07:28:20,534 judge_list Judge available after grading 149: judge
+INFO 2025-08-03 07:28:21,412 judge_list Free judges: 1
+INFO 2025-08-03 07:28:21,412 judge_list Dispatched submission 150 to: judge
+INFO 2025-08-03 07:28:21,432 judge_handler Submission acknowledged: 150
+INFO 2025-08-03 07:28:21,514 judge_handler judge: Submission generated compiler messages: 150
+INFO 2025-08-03 07:28:21,517 judge_handler judge: Grading has begun on: 150
+INFO 2025-08-03 07:28:21,528 judge_handler judge: 2 test case(s) completed on: 150
+INFO 2025-08-03 07:28:21,534 judge_handler judge: Grading has ended on: 150
+INFO 2025-08-03 07:28:21,534 judge_list Judge available after grading 150: judge
+INFO 2025-08-03 07:28:22,423 judge_list Free judges: 1
+INFO 2025-08-03 07:28:22,423 judge_list Dispatched submission 151 to: judge
+INFO 2025-08-03 07:28:22,443 judge_handler Submission acknowledged: 151
+INFO 2025-08-03 07:28:22,521 judge_handler judge: Submission generated compiler messages: 151
+INFO 2025-08-03 07:28:22,526 judge_handler judge: Grading has begun on: 151
+INFO 2025-08-03 07:28:22,536 judge_handler judge: 2 test case(s) completed on: 151
+INFO 2025-08-03 07:28:22,541 judge_handler judge: Grading has ended on: 151
+INFO 2025-08-03 07:28:22,541 judge_list Judge available after grading 151: judge
+INFO 2025-08-03 07:28:23,438 judge_list Free judges: 1
+INFO 2025-08-03 07:28:23,438 judge_list Dispatched submission 152 to: judge
+INFO 2025-08-03 07:28:23,458 judge_handler Submission acknowledged: 152
+INFO 2025-08-03 07:28:23,538 judge_handler judge: Submission generated compiler messages: 152
+INFO 2025-08-03 07:28:23,541 judge_handler judge: Grading has begun on: 152
+INFO 2025-08-03 07:28:23,556 judge_handler judge: 2 test case(s) completed on: 152
+INFO 2025-08-03 07:28:23,566 judge_handler judge: Grading has ended on: 152
+INFO 2025-08-03 07:28:23,566 judge_list Judge available after grading 152: judge
+INFO 2025-08-03 07:28:24,450 judge_list Free judges: 1
+INFO 2025-08-03 07:28:24,450 judge_list Dispatched submission 153 to: judge
+INFO 2025-08-03 07:28:24,470 judge_handler Submission acknowledged: 153
+INFO 2025-08-03 07:28:24,555 judge_handler judge: Submission generated compiler messages: 153
+INFO 2025-08-03 07:28:24,557 judge_handler judge: Grading has begun on: 153
+INFO 2025-08-03 07:28:24,569 judge_handler judge: 2 test case(s) completed on: 153
+INFO 2025-08-03 07:28:24,576 judge_handler judge: Grading has ended on: 153
+INFO 2025-08-03 07:28:24,576 judge_list Judge available after grading 153: judge
+INFO 2025-08-03 07:28:25,455 judge_list Free judges: 1
+INFO 2025-08-03 07:28:25,455 judge_list Dispatched submission 154 to: judge
+INFO 2025-08-03 07:28:25,476 judge_handler Submission acknowledged: 154
+INFO 2025-08-03 07:28:25,554 judge_handler judge: Submission generated compiler messages: 154
+INFO 2025-08-03 07:28:25,557 judge_handler judge: Grading has begun on: 154
+INFO 2025-08-03 07:28:25,571 judge_handler judge: 2 test case(s) completed on: 154
+INFO 2025-08-03 07:28:25,576 judge_handler judge: Grading has ended on: 154
+INFO 2025-08-03 07:28:25,576 judge_list Judge available after grading 154: judge
+INFO 2025-08-03 07:28:26,461 judge_list Free judges: 1
+INFO 2025-08-03 07:28:26,461 judge_list Dispatched submission 155 to: judge
+INFO 2025-08-03 07:28:26,482 judge_handler Submission acknowledged: 155
+INFO 2025-08-03 07:28:26,561 judge_handler judge: Submission generated compiler messages: 155
+INFO 2025-08-03 07:28:26,564 judge_handler judge: Grading has begun on: 155
+INFO 2025-08-03 07:28:26,591 judge_handler judge: 2 test case(s) completed on: 155
+INFO 2025-08-03 07:28:26,596 judge_handler judge: Grading has ended on: 155
+INFO 2025-08-03 07:28:26,596 judge_list Judge available after grading 155: judge
+INFO 2025-08-03 07:28:27,464 judge_list Free judges: 1
+INFO 2025-08-03 07:28:27,464 judge_list Dispatched submission 156 to: judge
+INFO 2025-08-03 07:28:27,485 judge_handler Submission acknowledged: 156
+INFO 2025-08-03 07:28:27,564 judge_handler judge: Submission generated compiler messages: 156
+INFO 2025-08-03 07:28:27,567 judge_handler judge: Grading has begun on: 156
+INFO 2025-08-03 07:28:27,584 judge_handler judge: 2 test case(s) completed on: 156
+INFO 2025-08-03 07:28:27,589 judge_handler judge: Grading has ended on: 156
+INFO 2025-08-03 07:28:27,589 judge_list Judge available after grading 156: judge
+INFO 2025-08-03 07:28:28,475 judge_list Free judges: 1
+INFO 2025-08-03 07:28:28,475 judge_list Dispatched submission 157 to: judge
+INFO 2025-08-03 07:28:28,496 judge_handler Submission acknowledged: 157
+INFO 2025-08-03 07:28:28,576 judge_handler judge: Submission generated compiler messages: 157
+INFO 2025-08-03 07:28:28,578 judge_handler judge: Grading has begun on: 157
+INFO 2025-08-03 07:28:28,593 judge_handler judge: 2 test case(s) completed on: 157
+INFO 2025-08-03 07:28:28,597 judge_handler judge: Grading has ended on: 157
+INFO 2025-08-03 07:28:28,597 judge_list Judge available after grading 157: judge
+INFO 2025-08-03 07:28:29,489 judge_list Free judges: 1
+INFO 2025-08-03 07:28:29,489 judge_list Dispatched submission 158 to: judge
+INFO 2025-08-03 07:28:29,511 judge_handler Submission acknowledged: 158
+INFO 2025-08-03 07:28:29,588 judge_handler judge: Submission generated compiler messages: 158
+INFO 2025-08-03 07:28:29,591 judge_handler judge: Grading has begun on: 158
+INFO 2025-08-03 07:28:29,609 judge_handler judge: 2 test case(s) completed on: 158
+INFO 2025-08-03 07:28:29,613 judge_handler judge: Grading has ended on: 158
+INFO 2025-08-03 07:28:29,614 judge_list Judge available after grading 158: judge
+INFO 2025-08-03 07:28:30,509 judge_list Free judges: 1
+INFO 2025-08-03 07:28:30,509 judge_list Dispatched submission 159 to: judge
+INFO 2025-08-03 07:28:30,530 judge_handler Submission acknowledged: 159
+INFO 2025-08-03 07:28:30,610 judge_handler judge: Submission generated compiler messages: 159
+INFO 2025-08-03 07:28:30,613 judge_handler judge: Grading has begun on: 159
+INFO 2025-08-03 07:28:30,629 judge_handler judge: 2 test case(s) completed on: 159
+INFO 2025-08-03 07:28:30,634 judge_handler judge: Grading has ended on: 159
+INFO 2025-08-03 07:28:30,634 judge_list Judge available after grading 159: judge
+INFO 2025-08-03 07:28:31,520 judge_list Free judges: 1
+INFO 2025-08-03 07:28:31,520 judge_list Dispatched submission 160 to: judge
+INFO 2025-08-03 07:28:31,542 judge_handler Submission acknowledged: 160
+INFO 2025-08-03 07:28:31,618 judge_handler judge: Submission generated compiler messages: 160
+INFO 2025-08-03 07:28:31,621 judge_handler judge: Grading has begun on: 160
+INFO 2025-08-03 07:28:31,635 judge_handler judge: 2 test case(s) completed on: 160
+INFO 2025-08-03 07:28:31,642 judge_handler judge: Grading has ended on: 160
+INFO 2025-08-03 07:28:31,642 judge_list Judge available after grading 160: judge
+INFO 2025-08-03 07:28:32,536 judge_list Free judges: 1
+INFO 2025-08-03 07:28:32,536 judge_list Dispatched submission 161 to: judge
+INFO 2025-08-03 07:28:32,557 judge_handler Submission acknowledged: 161
+INFO 2025-08-03 07:28:32,635 judge_handler judge: Submission generated compiler messages: 161
+INFO 2025-08-03 07:28:32,638 judge_handler judge: Grading has begun on: 161
+INFO 2025-08-03 07:28:32,652 judge_handler judge: 2 test case(s) completed on: 161
+INFO 2025-08-03 07:28:32,657 judge_handler judge: Grading has ended on: 161
+INFO 2025-08-03 07:28:32,657 judge_list Judge available after grading 161: judge
+INFO 2025-08-03 07:28:33,544 judge_list Free judges: 1
+INFO 2025-08-03 07:28:33,544 judge_list Dispatched submission 162 to: judge
+INFO 2025-08-03 07:28:33,565 judge_handler Submission acknowledged: 162
+INFO 2025-08-03 07:28:33,648 judge_handler judge: Submission generated compiler messages: 162
+INFO 2025-08-03 07:28:33,651 judge_handler judge: Grading has begun on: 162
+INFO 2025-08-03 07:28:33,668 judge_handler judge: 2 test case(s) completed on: 162
+INFO 2025-08-03 07:28:33,673 judge_handler judge: Grading has ended on: 162
+INFO 2025-08-03 07:28:33,673 judge_list Judge available after grading 162: judge
+INFO 2025-08-03 07:28:34,556 judge_list Free judges: 1
+INFO 2025-08-03 07:28:34,556 judge_list Dispatched submission 163 to: judge
+INFO 2025-08-03 07:28:34,577 judge_handler Submission acknowledged: 163
+INFO 2025-08-03 07:28:34,655 judge_handler judge: Submission generated compiler messages: 163
+INFO 2025-08-03 07:28:34,658 judge_handler judge: Grading has begun on: 163
+INFO 2025-08-03 07:28:34,670 judge_handler judge: 2 test case(s) completed on: 163
+INFO 2025-08-03 07:28:34,674 judge_handler judge: Grading has ended on: 163
+INFO 2025-08-03 07:28:34,674 judge_list Judge available after grading 163: judge
+INFO 2025-08-03 07:28:35,569 judge_list Free judges: 1
+INFO 2025-08-03 07:28:35,569 judge_list Dispatched submission 164 to: judge
+INFO 2025-08-03 07:28:35,590 judge_handler Submission acknowledged: 164
+INFO 2025-08-03 07:28:35,667 judge_handler judge: Submission generated compiler messages: 164
+INFO 2025-08-03 07:28:35,670 judge_handler judge: Grading has begun on: 164
+INFO 2025-08-03 07:28:35,685 judge_handler judge: 2 test case(s) completed on: 164
+INFO 2025-08-03 07:28:35,690 judge_handler judge: Grading has ended on: 164
+INFO 2025-08-03 07:28:35,690 judge_list Judge available after grading 164: judge
+INFO 2025-08-03 07:28:36,580 judge_list Free judges: 1
+INFO 2025-08-03 07:28:36,580 judge_list Dispatched submission 165 to: judge
+INFO 2025-08-03 07:28:36,601 judge_handler Submission acknowledged: 165
+INFO 2025-08-03 07:28:36,678 judge_handler judge: Submission generated compiler messages: 165
+INFO 2025-08-03 07:28:36,681 judge_handler judge: Grading has begun on: 165
+INFO 2025-08-03 07:28:36,693 judge_handler judge: 2 test case(s) completed on: 165
+INFO 2025-08-03 07:28:36,701 judge_handler judge: Grading has ended on: 165
+INFO 2025-08-03 07:28:36,701 judge_list Judge available after grading 165: judge
+INFO 2025-08-03 07:28:37,603 judge_list Free judges: 1
+INFO 2025-08-03 07:28:37,603 judge_list Dispatched submission 166 to: judge
+INFO 2025-08-03 07:28:37,624 judge_handler Submission acknowledged: 166
+INFO 2025-08-03 07:28:37,704 judge_handler judge: Submission generated compiler messages: 166
+INFO 2025-08-03 07:28:37,707 judge_handler judge: Grading has begun on: 166
+INFO 2025-08-03 07:28:37,718 judge_handler judge: 2 test case(s) completed on: 166
+INFO 2025-08-03 07:28:37,723 judge_handler judge: Grading has ended on: 166
+INFO 2025-08-03 07:28:37,723 judge_list Judge available after grading 166: judge
+INFO 2025-08-03 07:28:38,608 judge_list Free judges: 1
+INFO 2025-08-03 07:28:38,608 judge_list Dispatched submission 167 to: judge
+INFO 2025-08-03 07:28:38,630 judge_handler Submission acknowledged: 167
+INFO 2025-08-03 07:28:38,711 judge_handler judge: Submission generated compiler messages: 167
+INFO 2025-08-03 07:28:38,714 judge_handler judge: Grading has begun on: 167
+INFO 2025-08-03 07:28:38,726 judge_handler judge: 2 test case(s) completed on: 167
+INFO 2025-08-03 07:28:38,731 judge_handler judge: Grading has ended on: 167
+INFO 2025-08-03 07:28:38,731 judge_list Judge available after grading 167: judge
+INFO 2025-08-03 07:28:39,616 judge_list Free judges: 1
+INFO 2025-08-03 07:28:39,616 judge_list Dispatched submission 168 to: judge
+INFO 2025-08-03 07:28:39,636 judge_handler Submission acknowledged: 168
+INFO 2025-08-03 07:28:39,717 judge_handler judge: Submission generated compiler messages: 168
+INFO 2025-08-03 07:28:39,720 judge_handler judge: Grading has begun on: 168
+INFO 2025-08-03 07:28:39,732 judge_handler judge: 2 test case(s) completed on: 168
+INFO 2025-08-03 07:28:39,741 judge_handler judge: Grading has ended on: 168
+INFO 2025-08-03 07:28:39,741 judge_list Judge available after grading 168: judge
+INFO 2025-08-03 07:28:40,599 judge_list Free judges: 1
+INFO 2025-08-03 07:28:40,599 judge_list Dispatched submission 169 to: judge
+INFO 2025-08-03 07:28:40,620 judge_handler Submission acknowledged: 169
+INFO 2025-08-03 07:28:40,699 judge_handler judge: Submission generated compiler messages: 169
+INFO 2025-08-03 07:28:40,702 judge_handler judge: Grading has begun on: 169
+INFO 2025-08-03 07:28:40,715 judge_handler judge: 2 test case(s) completed on: 169
+INFO 2025-08-03 07:28:40,720 judge_handler judge: Grading has ended on: 169
+INFO 2025-08-03 07:28:40,720 judge_list Judge available after grading 169: judge
+INFO 2025-08-03 07:28:41,566 judge_list Free judges: 1
+INFO 2025-08-03 07:28:41,567 judge_list Dispatched submission 170 to: judge
+INFO 2025-08-03 07:28:41,587 judge_handler Submission acknowledged: 170
+INFO 2025-08-03 07:28:41,670 judge_handler judge: Submission generated compiler messages: 170
+INFO 2025-08-03 07:28:41,672 judge_handler judge: Grading has begun on: 170
+INFO 2025-08-03 07:28:41,685 judge_handler judge: 2 test case(s) completed on: 170
+INFO 2025-08-03 07:28:41,690 judge_handler judge: Grading has ended on: 170
+INFO 2025-08-03 07:28:41,690 judge_list Judge available after grading 170: judge
+INFO 2025-08-03 07:28:42,546 judge_list Free judges: 1
+INFO 2025-08-03 07:28:42,546 judge_list Dispatched submission 171 to: judge
+INFO 2025-08-03 07:28:42,568 judge_handler Submission acknowledged: 171
+INFO 2025-08-03 07:28:42,650 judge_handler judge: Submission generated compiler messages: 171
+INFO 2025-08-03 07:28:42,653 judge_handler judge: Grading has begun on: 171
+INFO 2025-08-03 07:28:42,666 judge_handler judge: 2 test case(s) completed on: 171
+INFO 2025-08-03 07:28:42,671 judge_handler judge: Grading has ended on: 171
+INFO 2025-08-03 07:28:42,671 judge_list Judge available after grading 171: judge
+INFO 2025-08-03 07:28:43,525 judge_list Free judges: 1
+INFO 2025-08-03 07:28:43,525 judge_list Dispatched submission 172 to: judge
+INFO 2025-08-03 07:28:43,545 judge_handler Submission acknowledged: 172
+INFO 2025-08-03 07:28:43,632 judge_handler judge: Submission generated compiler messages: 172
+INFO 2025-08-03 07:28:43,635 judge_handler judge: Grading has begun on: 172
+INFO 2025-08-03 07:28:43,648 judge_handler judge: 2 test case(s) completed on: 172
+INFO 2025-08-03 07:28:43,653 judge_handler judge: Grading has ended on: 172
+INFO 2025-08-03 07:28:43,653 judge_list Judge available after grading 172: judge
+INFO 2025-08-03 07:28:44,523 judge_list Free judges: 1
+INFO 2025-08-03 07:28:44,524 judge_list Dispatched submission 173 to: judge
+INFO 2025-08-03 07:28:44,545 judge_handler Submission acknowledged: 173
+INFO 2025-08-03 07:28:44,625 judge_handler judge: Submission generated compiler messages: 173
+INFO 2025-08-03 07:28:44,628 judge_handler judge: Grading has begun on: 173
+INFO 2025-08-03 07:28:44,646 judge_handler judge: 2 test case(s) completed on: 173
+INFO 2025-08-03 07:28:44,651 judge_handler judge: Grading has ended on: 173
+INFO 2025-08-03 07:28:44,652 judge_list Judge available after grading 173: judge
+INFO 2025-08-03 07:28:45,510 judge_list Free judges: 1
+INFO 2025-08-03 07:28:45,510 judge_list Dispatched submission 174 to: judge
+INFO 2025-08-03 07:28:45,530 judge_handler Submission acknowledged: 174
+INFO 2025-08-03 07:28:45,610 judge_handler judge: Submission generated compiler messages: 174
+INFO 2025-08-03 07:28:45,612 judge_handler judge: Grading has begun on: 174
+INFO 2025-08-03 07:28:45,625 judge_handler judge: 2 test case(s) completed on: 174
+INFO 2025-08-03 07:28:45,631 judge_handler judge: Grading has ended on: 174
+INFO 2025-08-03 07:28:45,631 judge_list Judge available after grading 174: judge
+INFO 2025-08-03 07:28:46,502 judge_list Free judges: 1
+INFO 2025-08-03 07:28:46,502 judge_list Dispatched submission 175 to: judge
+INFO 2025-08-03 07:28:46,522 judge_handler Submission acknowledged: 175
+INFO 2025-08-03 07:28:46,607 judge_handler judge: Submission generated compiler messages: 175
+INFO 2025-08-03 07:28:46,610 judge_handler judge: Grading has begun on: 175
+INFO 2025-08-03 07:28:46,622 judge_handler judge: 2 test case(s) completed on: 175
+INFO 2025-08-03 07:28:46,627 judge_handler judge: Grading has ended on: 175
+INFO 2025-08-03 07:28:46,627 judge_list Judge available after grading 175: judge
+INFO 2025-08-03 07:28:47,492 judge_list Free judges: 1
+INFO 2025-08-03 07:28:47,492 judge_list Dispatched submission 176 to: judge
+INFO 2025-08-03 07:28:47,513 judge_handler Submission acknowledged: 176
+INFO 2025-08-03 07:28:47,591 judge_handler judge: Submission generated compiler messages: 176
+INFO 2025-08-03 07:28:47,594 judge_handler judge: Grading has begun on: 176
+INFO 2025-08-03 07:28:47,624 judge_handler judge: 2 test case(s) completed on: 176
+INFO 2025-08-03 07:28:47,631 judge_handler judge: Grading has ended on: 176
+INFO 2025-08-03 07:28:47,631 judge_list Judge available after grading 176: judge
+INFO 2025-08-03 07:28:48,485 judge_list Free judges: 1
+INFO 2025-08-03 07:28:48,485 judge_list Dispatched submission 177 to: judge
+INFO 2025-08-03 07:28:48,507 judge_handler Submission acknowledged: 177
+INFO 2025-08-03 07:28:48,587 judge_handler judge: Submission generated compiler messages: 177
+INFO 2025-08-03 07:28:48,590 judge_handler judge: Grading has begun on: 177
+INFO 2025-08-03 07:28:48,602 judge_handler judge: 2 test case(s) completed on: 177
+INFO 2025-08-03 07:28:48,607 judge_handler judge: Grading has ended on: 177
+INFO 2025-08-03 07:28:48,607 judge_list Judge available after grading 177: judge
+INFO 2025-08-03 07:28:49,494 judge_list Free judges: 1
+INFO 2025-08-03 07:28:49,494 judge_list Dispatched submission 178 to: judge
+INFO 2025-08-03 07:28:49,515 judge_handler Submission acknowledged: 178
+INFO 2025-08-03 07:28:49,596 judge_handler judge: Submission generated compiler messages: 178
+INFO 2025-08-03 07:28:49,599 judge_handler judge: Grading has begun on: 178
+INFO 2025-08-03 07:28:49,611 judge_handler judge: 2 test case(s) completed on: 178
+INFO 2025-08-03 07:28:49,616 judge_handler judge: Grading has ended on: 178
+INFO 2025-08-03 07:28:49,617 judge_list Judge available after grading 178: judge
+INFO 2025-08-03 07:28:50,493 judge_list Free judges: 1
+INFO 2025-08-03 07:28:50,493 judge_list Dispatched submission 179 to: judge
+INFO 2025-08-03 07:28:50,515 judge_handler Submission acknowledged: 179
+INFO 2025-08-03 07:28:50,597 judge_handler judge: Submission generated compiler messages: 179
+INFO 2025-08-03 07:28:50,599 judge_handler judge: Grading has begun on: 179
+INFO 2025-08-03 07:28:50,611 judge_handler judge: 2 test case(s) completed on: 179
+INFO 2025-08-03 07:28:50,616 judge_handler judge: Grading has ended on: 179
+INFO 2025-08-03 07:28:50,616 judge_list Judge available after grading 179: judge
+INFO 2025-08-03 07:28:51,501 judge_list Free judges: 1
+INFO 2025-08-03 07:28:51,501 judge_list Dispatched submission 180 to: judge
+INFO 2025-08-03 07:28:51,522 judge_handler Submission acknowledged: 180
+INFO 2025-08-03 07:28:51,602 judge_handler judge: Submission generated compiler messages: 180
+INFO 2025-08-03 07:28:51,605 judge_handler judge: Grading has begun on: 180
+INFO 2025-08-03 07:28:51,617 judge_handler judge: 2 test case(s) completed on: 180
+INFO 2025-08-03 07:28:51,621 judge_handler judge: Grading has ended on: 180
+INFO 2025-08-03 07:28:51,622 judge_list Judge available after grading 180: judge
+INFO 2025-08-03 07:28:52,503 judge_list Free judges: 1
+INFO 2025-08-03 07:28:52,503 judge_list Dispatched submission 181 to: judge
+INFO 2025-08-03 07:28:52,524 judge_handler Submission acknowledged: 181
+INFO 2025-08-03 07:28:52,605 judge_handler judge: Submission generated compiler messages: 181
+INFO 2025-08-03 07:28:52,608 judge_handler judge: Grading has begun on: 181
+INFO 2025-08-03 07:28:52,620 judge_handler judge: 2 test case(s) completed on: 181
+INFO 2025-08-03 07:28:52,625 judge_handler judge: Grading has ended on: 181
+INFO 2025-08-03 07:28:52,625 judge_list Judge available after grading 181: judge
+INFO 2025-08-03 07:28:53,503 judge_list Free judges: 1
+INFO 2025-08-03 07:28:53,503 judge_list Dispatched submission 182 to: judge
+INFO 2025-08-03 07:28:53,525 judge_handler Submission acknowledged: 182
+INFO 2025-08-03 07:28:53,616 judge_handler judge: Submission generated compiler messages: 182
+INFO 2025-08-03 07:28:53,621 judge_handler judge: Grading has begun on: 182
+INFO 2025-08-03 07:28:53,633 judge_handler judge: 2 test case(s) completed on: 182
+INFO 2025-08-03 07:28:53,639 judge_handler judge: Grading has ended on: 182
+INFO 2025-08-03 07:28:53,639 judge_list Judge available after grading 182: judge
+INFO 2025-08-03 07:28:54,514 judge_list Free judges: 1
+INFO 2025-08-03 07:28:54,514 judge_list Dispatched submission 183 to: judge
+INFO 2025-08-03 07:28:54,539 judge_handler Submission acknowledged: 183
+INFO 2025-08-03 07:28:54,620 judge_handler judge: Submission generated compiler messages: 183
+INFO 2025-08-03 07:28:54,622 judge_handler judge: Grading has begun on: 183
+INFO 2025-08-03 07:28:54,636 judge_handler judge: 2 test case(s) completed on: 183
+INFO 2025-08-03 07:28:54,641 judge_handler judge: Grading has ended on: 183
+INFO 2025-08-03 07:28:54,641 judge_list Judge available after grading 183: judge
+INFO 2025-08-03 07:28:55,515 judge_list Free judges: 1
+INFO 2025-08-03 07:28:55,515 judge_list Dispatched submission 184 to: judge
+INFO 2025-08-03 07:28:55,536 judge_handler Submission acknowledged: 184
+INFO 2025-08-03 07:28:55,615 judge_handler judge: Submission generated compiler messages: 184
+INFO 2025-08-03 07:28:55,618 judge_handler judge: Grading has begun on: 184
+INFO 2025-08-03 07:28:55,638 judge_handler judge: 2 test case(s) completed on: 184
+INFO 2025-08-03 07:28:55,648 judge_handler judge: Grading has ended on: 184
+INFO 2025-08-03 07:28:55,648 judge_list Judge available after grading 184: judge
+INFO 2025-08-03 07:28:56,522 judge_list Free judges: 1
+INFO 2025-08-03 07:28:56,522 judge_list Dispatched submission 185 to: judge
+INFO 2025-08-03 07:28:56,543 judge_handler Submission acknowledged: 185
+INFO 2025-08-03 07:28:56,624 judge_handler judge: Submission generated compiler messages: 185
+INFO 2025-08-03 07:28:56,627 judge_handler judge: Grading has begun on: 185
+INFO 2025-08-03 07:28:56,639 judge_handler judge: 2 test case(s) completed on: 185
+INFO 2025-08-03 07:28:56,644 judge_handler judge: Grading has ended on: 185
+INFO 2025-08-03 07:28:56,644 judge_list Judge available after grading 185: judge
+INFO 2025-08-03 07:28:57,533 judge_list Free judges: 1
+INFO 2025-08-03 07:28:57,533 judge_list Dispatched submission 186 to: judge
+INFO 2025-08-03 07:28:57,554 judge_handler Submission acknowledged: 186
+INFO 2025-08-03 07:28:57,634 judge_handler judge: Submission generated compiler messages: 186
+INFO 2025-08-03 07:28:57,636 judge_handler judge: Grading has begun on: 186
+INFO 2025-08-03 07:28:57,650 judge_handler judge: 2 test case(s) completed on: 186
+INFO 2025-08-03 07:28:57,654 judge_handler judge: Grading has ended on: 186
+INFO 2025-08-03 07:28:57,654 judge_list Judge available after grading 186: judge
+INFO 2025-08-03 07:28:58,537 judge_list Free judges: 1
+INFO 2025-08-03 07:28:58,538 judge_list Dispatched submission 187 to: judge
+INFO 2025-08-03 07:28:58,560 judge_handler Submission acknowledged: 187
+INFO 2025-08-03 07:28:58,653 judge_handler judge: Submission generated compiler messages: 187
+INFO 2025-08-03 07:28:58,655 judge_handler judge: Grading has begun on: 187
+INFO 2025-08-03 07:28:58,674 judge_handler judge: 2 test case(s) completed on: 187
+INFO 2025-08-03 07:28:58,679 judge_handler judge: Grading has ended on: 187
+INFO 2025-08-03 07:28:58,679 judge_list Judge available after grading 187: judge
+INFO 2025-08-03 07:28:59,549 judge_list Free judges: 1
+INFO 2025-08-03 07:28:59,549 judge_list Dispatched submission 188 to: judge
+INFO 2025-08-03 07:28:59,571 judge_handler Submission acknowledged: 188
+INFO 2025-08-03 07:28:59,660 judge_handler judge: Submission generated compiler messages: 188
+INFO 2025-08-03 07:28:59,662 judge_handler judge: Grading has begun on: 188
+INFO 2025-08-03 07:28:59,676 judge_handler judge: 2 test case(s) completed on: 188
+INFO 2025-08-03 07:28:59,680 judge_handler judge: Grading has ended on: 188
+INFO 2025-08-03 07:28:59,680 judge_list Judge available after grading 188: judge
+INFO 2025-08-03 07:29:00,569 judge_list Free judges: 1
+INFO 2025-08-03 07:29:00,569 judge_list Dispatched submission 189 to: judge
+INFO 2025-08-03 07:29:00,590 judge_handler Submission acknowledged: 189
+INFO 2025-08-03 07:29:00,673 judge_handler judge: Submission generated compiler messages: 189
+INFO 2025-08-03 07:29:00,675 judge_handler judge: Grading has begun on: 189
+INFO 2025-08-03 07:29:00,688 judge_handler judge: 2 test case(s) completed on: 189
+INFO 2025-08-03 07:29:00,692 judge_handler judge: Grading has ended on: 189
+INFO 2025-08-03 07:29:00,692 judge_list Judge available after grading 189: judge
+INFO 2025-08-03 07:29:01,581 judge_list Free judges: 1
+INFO 2025-08-03 07:29:01,581 judge_list Dispatched submission 190 to: judge
+INFO 2025-08-03 07:29:01,602 judge_handler Submission acknowledged: 190
+INFO 2025-08-03 07:29:01,683 judge_handler judge: Submission generated compiler messages: 190
+INFO 2025-08-03 07:29:01,685 judge_handler judge: Grading has begun on: 190
+INFO 2025-08-03 07:29:01,697 judge_handler judge: 2 test case(s) completed on: 190
+INFO 2025-08-03 07:29:01,701 judge_handler judge: Grading has ended on: 190
+INFO 2025-08-03 07:29:01,701 judge_list Judge available after grading 190: judge
+INFO 2025-08-03 07:29:02,593 judge_list Free judges: 1
+INFO 2025-08-03 07:29:02,593 judge_list Dispatched submission 191 to: judge
+INFO 2025-08-03 07:29:02,614 judge_handler Submission acknowledged: 191
+INFO 2025-08-03 07:29:02,696 judge_handler judge: Submission generated compiler messages: 191
+INFO 2025-08-03 07:29:02,698 judge_handler judge: Grading has begun on: 191
+INFO 2025-08-03 07:29:02,711 judge_handler judge: 2 test case(s) completed on: 191
+INFO 2025-08-03 07:29:02,715 judge_handler judge: Grading has ended on: 191
+INFO 2025-08-03 07:29:02,715 judge_list Judge available after grading 191: judge
+INFO 2025-08-03 07:29:03,611 judge_list Free judges: 1
+INFO 2025-08-03 07:29:03,611 judge_list Dispatched submission 192 to: judge
+INFO 2025-08-03 07:29:03,632 judge_handler Submission acknowledged: 192
+INFO 2025-08-03 07:29:03,712 judge_handler judge: Submission generated compiler messages: 192
+INFO 2025-08-03 07:29:03,715 judge_handler judge: Grading has begun on: 192
+INFO 2025-08-03 07:29:03,729 judge_handler judge: 2 test case(s) completed on: 192
+INFO 2025-08-03 07:29:03,734 judge_handler judge: Grading has ended on: 192
+INFO 2025-08-03 07:29:03,734 judge_list Judge available after grading 192: judge
+INFO 2025-08-03 07:29:04,623 judge_list Free judges: 1
+INFO 2025-08-03 07:29:04,623 judge_list Dispatched submission 193 to: judge
+INFO 2025-08-03 07:29:04,645 judge_handler Submission acknowledged: 193
+INFO 2025-08-03 07:29:04,725 judge_handler judge: Submission generated compiler messages: 193
+INFO 2025-08-03 07:29:04,727 judge_handler judge: Grading has begun on: 193
+INFO 2025-08-03 07:29:04,739 judge_handler judge: 2 test case(s) completed on: 193
+INFO 2025-08-03 07:29:04,745 judge_handler judge: Grading has ended on: 193
+INFO 2025-08-03 07:29:04,745 judge_list Judge available after grading 193: judge
+INFO 2025-08-03 07:29:05,634 judge_list Free judges: 1
+INFO 2025-08-03 07:29:05,634 judge_list Dispatched submission 194 to: judge
+INFO 2025-08-03 07:29:05,655 judge_handler Submission acknowledged: 194
+INFO 2025-08-03 07:29:05,733 judge_handler judge: Submission generated compiler messages: 194
+INFO 2025-08-03 07:29:05,735 judge_handler judge: Grading has begun on: 194
+INFO 2025-08-03 07:29:05,750 judge_handler judge: 2 test case(s) completed on: 194
+INFO 2025-08-03 07:29:05,755 judge_handler judge: Grading has ended on: 194
+INFO 2025-08-03 07:29:05,755 judge_list Judge available after grading 194: judge
+INFO 2025-08-03 07:29:06,650 judge_list Free judges: 1
+INFO 2025-08-03 07:29:06,650 judge_list Dispatched submission 195 to: judge
+INFO 2025-08-03 07:29:06,671 judge_handler Submission acknowledged: 195
+INFO 2025-08-03 07:29:06,749 judge_handler judge: Submission generated compiler messages: 195
+INFO 2025-08-03 07:29:06,751 judge_handler judge: Grading has begun on: 195
+INFO 2025-08-03 07:29:06,764 judge_handler judge: 2 test case(s) completed on: 195
+INFO 2025-08-03 07:29:06,768 judge_handler judge: Grading has ended on: 195
+INFO 2025-08-03 07:29:06,768 judge_list Judge available after grading 195: judge
+INFO 2025-08-03 07:29:07,657 judge_list Free judges: 1
+INFO 2025-08-03 07:29:07,657 judge_list Dispatched submission 196 to: judge
+INFO 2025-08-03 07:29:07,678 judge_handler Submission acknowledged: 196
+INFO 2025-08-03 07:29:07,758 judge_handler judge: Submission generated compiler messages: 196
+INFO 2025-08-03 07:29:07,760 judge_handler judge: Grading has begun on: 196
+INFO 2025-08-03 07:29:07,774 judge_handler judge: 2 test case(s) completed on: 196
+INFO 2025-08-03 07:29:07,778 judge_handler judge: Grading has ended on: 196
+INFO 2025-08-03 07:29:07,779 judge_list Judge available after grading 196: judge
+INFO 2025-08-03 07:29:08,672 judge_list Free judges: 1
+INFO 2025-08-03 07:29:08,673 judge_list Dispatched submission 197 to: judge
+INFO 2025-08-03 07:29:08,693 judge_handler Submission acknowledged: 197
+INFO 2025-08-03 07:29:08,782 judge_handler judge: Submission generated compiler messages: 197
+INFO 2025-08-03 07:29:08,785 judge_handler judge: Grading has begun on: 197
+INFO 2025-08-03 07:29:08,794 judge_handler judge: 1 test case(s) completed on: 197
+INFO 2025-08-03 07:29:08,798 judge_handler judge: 1 test case(s) completed on: 197
+INFO 2025-08-03 07:29:08,802 judge_handler judge: Grading has ended on: 197
+INFO 2025-08-03 07:29:08,802 judge_list Judge available after grading 197: judge
+INFO 2025-08-03 07:29:09,680 judge_list Free judges: 1
+INFO 2025-08-03 07:29:09,680 judge_list Dispatched submission 198 to: judge
+INFO 2025-08-03 07:29:09,702 judge_handler Submission acknowledged: 198
+INFO 2025-08-03 07:29:09,780 judge_handler judge: Submission generated compiler messages: 198
+INFO 2025-08-03 07:29:09,782 judge_handler judge: Grading has begun on: 198
+INFO 2025-08-03 07:29:09,794 judge_handler judge: 2 test case(s) completed on: 198
+INFO 2025-08-03 07:29:09,799 judge_handler judge: Grading has ended on: 198
+INFO 2025-08-03 07:29:09,799 judge_list Judge available after grading 198: judge
+INFO 2025-08-03 07:29:10,702 judge_list Free judges: 1
+INFO 2025-08-03 07:29:10,702 judge_list Dispatched submission 199 to: judge
+INFO 2025-08-03 07:29:10,723 judge_handler Submission acknowledged: 199
+INFO 2025-08-03 07:29:10,807 judge_handler judge: Submission generated compiler messages: 199
+INFO 2025-08-03 07:29:10,809 judge_handler judge: Grading has begun on: 199
+INFO 2025-08-03 07:29:10,821 judge_handler judge: 2 test case(s) completed on: 199
+INFO 2025-08-03 07:29:10,825 judge_handler judge: Grading has ended on: 199
+INFO 2025-08-03 07:29:10,825 judge_list Judge available after grading 199: judge
+INFO 2025-08-03 07:29:11,720 judge_list Free judges: 1
+INFO 2025-08-03 07:29:11,720 judge_list Dispatched submission 200 to: judge
+INFO 2025-08-03 07:29:11,741 judge_handler Submission acknowledged: 200
+INFO 2025-08-03 07:29:11,817 judge_handler judge: Submission generated compiler messages: 200
+INFO 2025-08-03 07:29:11,820 judge_handler judge: Grading has begun on: 200
+INFO 2025-08-03 07:29:11,876 judge_handler judge: 2 test case(s) completed on: 200
+INFO 2025-08-03 07:29:11,880 judge_handler judge: Grading has ended on: 200
+INFO 2025-08-03 07:29:11,880 judge_list Judge available after grading 200: judge
+INFO 2025-08-03 07:29:12,736 judge_list Free judges: 1
+INFO 2025-08-03 07:29:12,736 judge_list Dispatched submission 201 to: judge
+INFO 2025-08-03 07:29:12,757 judge_handler Submission acknowledged: 201
+INFO 2025-08-03 07:29:12,832 judge_handler judge: Submission generated compiler messages: 201
+INFO 2025-08-03 07:29:12,834 judge_handler judge: Grading has begun on: 201
+INFO 2025-08-03 07:29:12,878 judge_handler judge: 2 test case(s) completed on: 201
+INFO 2025-08-03 07:29:12,882 judge_handler judge: Grading has ended on: 201
+INFO 2025-08-03 07:29:12,882 judge_list Judge available after grading 201: judge
+INFO 2025-08-03 07:29:13,746 judge_list Free judges: 1
+INFO 2025-08-03 07:29:13,746 judge_list Dispatched submission 202 to: judge
+INFO 2025-08-03 07:29:13,766 judge_handler Submission acknowledged: 202
+INFO 2025-08-03 07:29:13,844 judge_handler judge: Submission generated compiler messages: 202
+INFO 2025-08-03 07:29:13,846 judge_handler judge: Grading has begun on: 202
+INFO 2025-08-03 07:29:13,858 judge_handler judge: 2 test case(s) completed on: 202
+INFO 2025-08-03 07:29:13,862 judge_handler judge: Grading has ended on: 202
+INFO 2025-08-03 07:29:13,862 judge_list Judge available after grading 202: judge
+INFO 2025-08-03 07:29:14,765 judge_list Free judges: 1
+INFO 2025-08-03 07:29:14,765 judge_list Dispatched submission 203 to: judge
+INFO 2025-08-03 07:29:14,785 judge_handler Submission acknowledged: 203
+INFO 2025-08-03 07:29:14,862 judge_handler judge: Submission generated compiler messages: 203
+INFO 2025-08-03 07:29:14,864 judge_handler judge: Grading has begun on: 203
+INFO 2025-08-03 07:29:14,876 judge_handler judge: 2 test case(s) completed on: 203
+INFO 2025-08-03 07:29:14,882 judge_handler judge: Grading has ended on: 203
+INFO 2025-08-03 07:29:14,882 judge_list Judge available after grading 203: judge
+INFO 2025-08-03 07:29:15,762 judge_list Free judges: 1
+INFO 2025-08-03 07:29:15,763 judge_list Dispatched submission 204 to: judge
+INFO 2025-08-03 07:29:15,783 judge_handler Submission acknowledged: 204
+INFO 2025-08-03 07:29:15,859 judge_handler judge: Submission generated compiler messages: 204
+INFO 2025-08-03 07:29:15,861 judge_handler judge: Grading has begun on: 204
+INFO 2025-08-03 07:29:15,876 judge_handler judge: 2 test case(s) completed on: 204
+INFO 2025-08-03 07:29:15,880 judge_handler judge: Grading has ended on: 204
+INFO 2025-08-03 07:29:15,880 judge_list Judge available after grading 204: judge
+INFO 2025-08-03 07:29:16,786 judge_list Free judges: 1
+INFO 2025-08-03 07:29:16,786 judge_list Dispatched submission 205 to: judge
+INFO 2025-08-03 07:29:16,807 judge_handler Submission acknowledged: 205
+INFO 2025-08-03 07:29:16,885 judge_handler judge: Submission generated compiler messages: 205
+INFO 2025-08-03 07:29:16,887 judge_handler judge: Grading has begun on: 205
+INFO 2025-08-03 07:29:16,899 judge_handler judge: 2 test case(s) completed on: 205
+INFO 2025-08-03 07:29:16,903 judge_handler judge: Grading has ended on: 205
+INFO 2025-08-03 07:29:16,903 judge_list Judge available after grading 205: judge
+INFO 2025-08-03 07:29:17,799 judge_list Free judges: 1
+INFO 2025-08-03 07:29:17,799 judge_list Dispatched submission 206 to: judge
+INFO 2025-08-03 07:29:17,820 judge_handler Submission acknowledged: 206
+INFO 2025-08-03 07:29:17,898 judge_handler judge: Submission generated compiler messages: 206
+INFO 2025-08-03 07:29:17,901 judge_handler judge: Grading has begun on: 206
+INFO 2025-08-03 07:29:17,914 judge_handler judge: 2 test case(s) completed on: 206
+INFO 2025-08-03 07:29:17,918 judge_handler judge: Grading has ended on: 206
+INFO 2025-08-03 07:29:17,918 judge_list Judge available after grading 206: judge
+INFO 2025-08-03 07:29:18,804 judge_list Free judges: 1
+INFO 2025-08-03 07:29:18,804 judge_list Dispatched submission 207 to: judge
+INFO 2025-08-03 07:29:18,826 judge_handler Submission acknowledged: 207
+INFO 2025-08-03 07:29:18,917 judge_handler judge: Submission generated compiler messages: 207
+INFO 2025-08-03 07:29:18,919 judge_handler judge: Grading has begun on: 207
+INFO 2025-08-03 07:29:18,955 judge_handler judge: 2 test case(s) completed on: 207
+INFO 2025-08-03 07:29:18,960 judge_handler judge: Grading has ended on: 207
+INFO 2025-08-03 07:29:18,960 judge_list Judge available after grading 207: judge
+INFO 2025-08-03 07:29:19,835 judge_list Free judges: 1
+INFO 2025-08-03 07:29:19,835 judge_list Dispatched submission 208 to: judge
+INFO 2025-08-03 07:29:19,856 judge_handler Submission acknowledged: 208
+INFO 2025-08-03 07:29:19,947 judge_handler judge: Submission generated compiler messages: 208
+INFO 2025-08-03 07:29:19,949 judge_handler judge: Grading has begun on: 208
+INFO 2025-08-03 07:29:19,989 judge_handler judge: 2 test case(s) completed on: 208
+INFO 2025-08-03 07:29:19,994 judge_handler judge: Grading has ended on: 208
+INFO 2025-08-03 07:29:19,994 judge_list Judge available after grading 208: judge
+INFO 2025-08-03 07:29:20,835 judge_list Free judges: 1
+INFO 2025-08-03 07:29:20,835 judge_list Dispatched submission 209 to: judge
+INFO 2025-08-03 07:29:20,856 judge_handler Submission acknowledged: 209
+INFO 2025-08-03 07:29:20,941 judge_handler judge: Submission generated compiler messages: 209
+INFO 2025-08-03 07:29:20,943 judge_handler judge: Grading has begun on: 209
+INFO 2025-08-03 07:29:20,977 judge_handler judge: 2 test case(s) completed on: 209
+INFO 2025-08-03 07:29:20,981 judge_handler judge: Grading has ended on: 209
+INFO 2025-08-03 07:29:20,981 judge_list Judge available after grading 209: judge
+INFO 2025-08-03 07:29:21,858 judge_list Free judges: 1
+INFO 2025-08-03 07:29:21,858 judge_list Dispatched submission 210 to: judge
+INFO 2025-08-03 07:29:21,879 judge_handler Submission acknowledged: 210
+INFO 2025-08-03 07:29:21,955 judge_handler judge: Submission generated compiler messages: 210
+INFO 2025-08-03 07:29:21,957 judge_handler judge: Grading has begun on: 210
+INFO 2025-08-03 07:29:21,970 judge_handler judge: 2 test case(s) completed on: 210
+INFO 2025-08-03 07:29:21,975 judge_handler judge: Grading has ended on: 210
+INFO 2025-08-03 07:29:21,975 judge_list Judge available after grading 210: judge
+INFO 2025-08-03 07:29:22,878 judge_list Free judges: 1
+INFO 2025-08-03 07:29:22,878 judge_list Dispatched submission 211 to: judge
+INFO 2025-08-03 07:29:22,900 judge_handler Submission acknowledged: 211
+INFO 2025-08-03 07:29:22,976 judge_handler judge: Submission generated compiler messages: 211
+INFO 2025-08-03 07:29:22,978 judge_handler judge: Grading has begun on: 211
+INFO 2025-08-03 07:29:22,991 judge_handler judge: 2 test case(s) completed on: 211
+INFO 2025-08-03 07:29:22,995 judge_handler judge: Grading has ended on: 211
+INFO 2025-08-03 07:29:22,995 judge_list Judge available after grading 211: judge
+INFO 2025-08-03 07:29:23,881 judge_list Free judges: 1
+INFO 2025-08-03 07:29:23,881 judge_list Dispatched submission 212 to: judge
+INFO 2025-08-03 07:29:23,902 judge_handler Submission acknowledged: 212
+INFO 2025-08-03 07:29:23,980 judge_handler judge: Submission generated compiler messages: 212
+INFO 2025-08-03 07:29:23,983 judge_handler judge: Grading has begun on: 212
+INFO 2025-08-03 07:29:23,995 judge_handler judge: 2 test case(s) completed on: 212
+INFO 2025-08-03 07:29:23,999 judge_handler judge: Grading has ended on: 212
+INFO 2025-08-03 07:29:23,999 judge_list Judge available after grading 212: judge
+INFO 2025-08-03 07:29:24,909 judge_list Free judges: 1
+INFO 2025-08-03 07:29:24,909 judge_list Dispatched submission 213 to: judge
+INFO 2025-08-03 07:29:24,930 judge_handler Submission acknowledged: 213
+INFO 2025-08-03 07:29:25,006 judge_handler judge: Submission generated compiler messages: 213
+INFO 2025-08-03 07:29:25,008 judge_handler judge: Grading has begun on: 213
+INFO 2025-08-03 07:29:25,021 judge_handler judge: 2 test case(s) completed on: 213
+INFO 2025-08-03 07:29:25,025 judge_handler judge: Grading has ended on: 213
+INFO 2025-08-03 07:29:25,025 judge_list Judge available after grading 213: judge
+INFO 2025-08-03 07:29:25,905 judge_list Free judges: 1
+INFO 2025-08-03 07:29:25,905 judge_list Dispatched submission 214 to: judge
+INFO 2025-08-03 07:29:25,926 judge_handler Submission acknowledged: 214
+INFO 2025-08-03 07:29:26,005 judge_handler judge: Submission generated compiler messages: 214
+INFO 2025-08-03 07:29:26,007 judge_handler judge: Grading has begun on: 214
+INFO 2025-08-03 07:29:26,020 judge_handler judge: 2 test case(s) completed on: 214
+INFO 2025-08-03 07:29:26,024 judge_handler judge: Grading has ended on: 214
+INFO 2025-08-03 07:29:26,024 judge_list Judge available after grading 214: judge
+INFO 2025-08-03 07:29:26,920 judge_list Free judges: 1
+INFO 2025-08-03 07:29:26,920 judge_list Dispatched submission 215 to: judge
+INFO 2025-08-03 07:29:26,941 judge_handler Submission acknowledged: 215
+INFO 2025-08-03 07:29:27,019 judge_handler judge: Submission generated compiler messages: 215
+INFO 2025-08-03 07:29:27,021 judge_handler judge: Grading has begun on: 215
+INFO 2025-08-03 07:29:27,035 judge_handler judge: 2 test case(s) completed on: 215
+INFO 2025-08-03 07:29:27,038 judge_handler judge: Grading has ended on: 215
+INFO 2025-08-03 07:29:27,039 judge_list Judge available after grading 215: judge
+INFO 2025-08-03 07:29:27,933 judge_list Free judges: 1
+INFO 2025-08-03 07:29:27,933 judge_list Dispatched submission 216 to: judge
+INFO 2025-08-03 07:29:27,953 judge_handler Submission acknowledged: 216
+INFO 2025-08-03 07:29:28,035 judge_handler judge: Submission generated compiler messages: 216
+INFO 2025-08-03 07:29:28,039 judge_handler judge: Grading has begun on: 216
+INFO 2025-08-03 07:29:28,050 judge_handler judge: 2 test case(s) completed on: 216
+INFO 2025-08-03 07:29:28,055 judge_handler judge: Grading has ended on: 216
+INFO 2025-08-03 07:29:28,055 judge_list Judge available after grading 216: judge
+INFO 2025-08-03 07:29:28,951 judge_list Free judges: 1
+INFO 2025-08-03 07:29:28,951 judge_list Dispatched submission 217 to: judge
+INFO 2025-08-03 07:29:28,973 judge_handler Submission acknowledged: 217
+INFO 2025-08-03 07:29:29,053 judge_handler judge: Submission generated compiler messages: 217
+INFO 2025-08-03 07:29:29,055 judge_handler judge: Grading has begun on: 217
+INFO 2025-08-03 07:29:29,068 judge_handler judge: 2 test case(s) completed on: 217
+INFO 2025-08-03 07:29:29,072 judge_handler judge: Grading has ended on: 217
+INFO 2025-08-03 07:29:29,072 judge_list Judge available after grading 217: judge
+INFO 2025-08-03 07:29:29,962 judge_list Free judges: 1
+INFO 2025-08-03 07:29:29,962 judge_list Dispatched submission 218 to: judge
+INFO 2025-08-03 07:29:29,983 judge_handler Submission acknowledged: 218
+INFO 2025-08-03 07:29:30,062 judge_handler judge: Submission generated compiler messages: 218
+INFO 2025-08-03 07:29:30,064 judge_handler judge: Grading has begun on: 218
+INFO 2025-08-03 07:29:30,077 judge_handler judge: 2 test case(s) completed on: 218
+INFO 2025-08-03 07:29:30,083 judge_handler judge: Grading has ended on: 218
+INFO 2025-08-03 07:29:30,083 judge_list Judge available after grading 218: judge
+INFO 2025-08-03 07:29:30,973 judge_list Free judges: 1
+INFO 2025-08-03 07:29:30,973 judge_list Dispatched submission 219 to: judge
+INFO 2025-08-03 07:29:30,994 judge_handler Submission acknowledged: 219
+INFO 2025-08-03 07:29:31,076 judge_handler judge: Submission generated compiler messages: 219
+INFO 2025-08-03 07:29:31,078 judge_handler judge: Grading has begun on: 219
+INFO 2025-08-03 07:29:31,091 judge_handler judge: 2 test case(s) completed on: 219
+INFO 2025-08-03 07:29:31,095 judge_handler judge: Grading has ended on: 219
+INFO 2025-08-03 07:29:31,096 judge_list Judge available after grading 219: judge
+INFO 2025-08-03 07:29:31,992 judge_list Free judges: 1
+INFO 2025-08-03 07:29:31,992 judge_list Dispatched submission 220 to: judge
+INFO 2025-08-03 07:29:32,014 judge_handler Submission acknowledged: 220
+INFO 2025-08-03 07:29:32,094 judge_handler judge: Submission generated compiler messages: 220
+INFO 2025-08-03 07:29:32,096 judge_handler judge: Grading has begun on: 220
+INFO 2025-08-03 07:29:32,108 judge_handler judge: 2 test case(s) completed on: 220
+INFO 2025-08-03 07:29:32,112 judge_handler judge: Grading has ended on: 220
+INFO 2025-08-03 07:29:32,112 judge_list Judge available after grading 220: judge
+INFO 2025-08-03 07:29:33,007 judge_list Free judges: 1
+INFO 2025-08-03 07:29:33,007 judge_list Dispatched submission 221 to: judge
+INFO 2025-08-03 07:29:33,027 judge_handler Submission acknowledged: 221
+INFO 2025-08-03 07:29:33,104 judge_handler judge: Submission generated compiler messages: 221
+INFO 2025-08-03 07:29:33,106 judge_handler judge: Grading has begun on: 221
+INFO 2025-08-03 07:29:33,119 judge_handler judge: 2 test case(s) completed on: 221
+INFO 2025-08-03 07:29:33,124 judge_handler judge: Grading has ended on: 221
+INFO 2025-08-03 07:29:33,124 judge_list Judge available after grading 221: judge
+INFO 2025-08-03 07:29:34,018 judge_list Free judges: 1
+INFO 2025-08-03 07:29:34,019 judge_list Dispatched submission 222 to: judge
+INFO 2025-08-03 07:29:34,039 judge_handler Submission acknowledged: 222
+INFO 2025-08-03 07:29:34,115 judge_handler judge: Submission generated compiler messages: 222
+INFO 2025-08-03 07:29:34,117 judge_handler judge: Grading has begun on: 222
+INFO 2025-08-03 07:29:34,132 judge_handler judge: 2 test case(s) completed on: 222
+INFO 2025-08-03 07:29:34,136 judge_handler judge: Grading has ended on: 222
+INFO 2025-08-03 07:29:34,136 judge_list Judge available after grading 222: judge
+INFO 2025-08-03 07:29:35,038 judge_list Free judges: 1
+INFO 2025-08-03 07:29:35,038 judge_list Dispatched submission 223 to: judge
+INFO 2025-08-03 07:29:35,059 judge_handler Submission acknowledged: 223
+INFO 2025-08-03 07:29:35,136 judge_handler judge: Submission generated compiler messages: 223
+INFO 2025-08-03 07:29:35,138 judge_handler judge: Grading has begun on: 223
+INFO 2025-08-03 07:29:35,153 judge_handler judge: 2 test case(s) completed on: 223
+INFO 2025-08-03 07:29:35,158 judge_handler judge: Grading has ended on: 223
+INFO 2025-08-03 07:29:35,158 judge_list Judge available after grading 223: judge
+INFO 2025-08-03 07:29:36,043 judge_list Free judges: 1
+INFO 2025-08-03 07:29:36,043 judge_list Dispatched submission 224 to: judge
+INFO 2025-08-03 07:29:36,064 judge_handler Submission acknowledged: 224
+INFO 2025-08-03 07:29:36,139 judge_handler judge: Submission generated compiler messages: 224
+INFO 2025-08-03 07:29:36,141 judge_handler judge: Grading has begun on: 224
+INFO 2025-08-03 07:29:36,153 judge_handler judge: 2 test case(s) completed on: 224
+INFO 2025-08-03 07:29:36,160 judge_handler judge: Grading has ended on: 224
+INFO 2025-08-03 07:29:36,160 judge_list Judge available after grading 224: judge
+INFO 2025-08-03 07:29:37,061 judge_list Free judges: 1
+INFO 2025-08-03 07:29:37,062 judge_list Dispatched submission 225 to: judge
+INFO 2025-08-03 07:29:37,082 judge_handler Submission acknowledged: 225
+INFO 2025-08-03 07:29:37,160 judge_handler judge: Submission generated compiler messages: 225
+INFO 2025-08-03 07:29:37,162 judge_handler judge: Grading has begun on: 225
+INFO 2025-08-03 07:29:37,180 judge_handler judge: 2 test case(s) completed on: 225
+INFO 2025-08-03 07:29:37,185 judge_handler judge: Grading has ended on: 225
+INFO 2025-08-03 07:29:37,185 judge_list Judge available after grading 225: judge
+INFO 2025-08-03 07:29:38,073 judge_list Free judges: 1
+INFO 2025-08-03 07:29:38,073 judge_list Dispatched submission 226 to: judge
+INFO 2025-08-03 07:29:38,093 judge_handler Submission acknowledged: 226
+INFO 2025-08-03 07:29:38,172 judge_handler judge: Submission generated compiler messages: 226
+INFO 2025-08-03 07:29:38,174 judge_handler judge: Grading has begun on: 226
+INFO 2025-08-03 07:29:38,186 judge_handler judge: 2 test case(s) completed on: 226
+INFO 2025-08-03 07:29:38,190 judge_handler judge: Grading has ended on: 226
+INFO 2025-08-03 07:29:38,190 judge_list Judge available after grading 226: judge
+INFO 2025-08-03 07:29:39,090 judge_list Free judges: 1
+INFO 2025-08-03 07:29:39,090 judge_list Dispatched submission 227 to: judge
+INFO 2025-08-03 07:29:39,110 judge_handler Submission acknowledged: 227
+INFO 2025-08-03 07:29:39,190 judge_handler judge: Submission generated compiler messages: 227
+INFO 2025-08-03 07:29:39,194 judge_handler judge: Grading has begun on: 227
+INFO 2025-08-03 07:29:39,205 judge_handler judge: 2 test case(s) completed on: 227
+INFO 2025-08-03 07:29:39,209 judge_handler judge: Grading has ended on: 227
+INFO 2025-08-03 07:29:39,209 judge_list Judge available after grading 227: judge
+INFO 2025-08-03 07:29:40,103 judge_list Free judges: 1
+INFO 2025-08-03 07:29:40,103 judge_list Dispatched submission 228 to: judge
+INFO 2025-08-03 07:29:40,124 judge_handler Submission acknowledged: 228
+INFO 2025-08-03 07:29:40,225 judge_handler judge: Submission generated compiler messages: 228
+INFO 2025-08-03 07:29:40,227 judge_handler judge: Grading has begun on: 228
+INFO 2025-08-03 07:29:40,239 judge_handler judge: 2 test case(s) completed on: 228
+INFO 2025-08-03 07:29:40,243 judge_handler judge: Grading has ended on: 228
+INFO 2025-08-03 07:29:40,243 judge_list Judge available after grading 228: judge
+INFO 2025-08-03 07:29:41,123 judge_list Free judges: 1
+INFO 2025-08-03 07:29:41,124 judge_list Dispatched submission 229 to: judge
+INFO 2025-08-03 07:29:41,144 judge_handler Submission acknowledged: 229
+INFO 2025-08-03 07:29:41,230 judge_handler judge: Submission generated compiler messages: 229
+INFO 2025-08-03 07:29:41,232 judge_handler judge: Grading has begun on: 229
+INFO 2025-08-03 07:29:41,245 judge_handler judge: 2 test case(s) completed on: 229
+INFO 2025-08-03 07:29:41,250 judge_handler judge: Grading has ended on: 229
+INFO 2025-08-03 07:29:41,250 judge_list Judge available after grading 229: judge
+INFO 2025-08-03 07:29:42,138 judge_list Free judges: 1
+INFO 2025-08-03 07:29:42,138 judge_list Dispatched submission 230 to: judge
+INFO 2025-08-03 07:29:42,159 judge_handler Submission acknowledged: 230
+INFO 2025-08-03 07:29:42,238 judge_handler judge: Submission generated compiler messages: 230
+INFO 2025-08-03 07:29:42,240 judge_handler judge: Grading has begun on: 230
+INFO 2025-08-03 07:29:42,260 judge_handler judge: 2 test case(s) completed on: 230
+INFO 2025-08-03 07:29:42,267 judge_handler judge: Grading has ended on: 230
+INFO 2025-08-03 07:29:42,267 judge_list Judge available after grading 230: judge
+INFO 2025-08-03 07:29:43,154 judge_list Free judges: 1
+INFO 2025-08-03 07:29:43,154 judge_list Dispatched submission 231 to: judge
+INFO 2025-08-03 07:29:43,175 judge_handler Submission acknowledged: 231
+INFO 2025-08-03 07:29:43,254 judge_handler judge: Submission generated compiler messages: 231
+INFO 2025-08-03 07:29:43,256 judge_handler judge: Grading has begun on: 231
+INFO 2025-08-03 07:29:43,268 judge_handler judge: 2 test case(s) completed on: 231
+INFO 2025-08-03 07:29:43,272 judge_handler judge: Grading has ended on: 231
+INFO 2025-08-03 07:29:43,272 judge_list Judge available after grading 231: judge
+INFO 2025-08-03 07:29:44,163 judge_list Free judges: 1
+INFO 2025-08-03 07:29:44,163 judge_list Dispatched submission 232 to: judge
+INFO 2025-08-03 07:29:44,184 judge_handler Submission acknowledged: 232
+INFO 2025-08-03 07:29:44,263 judge_handler judge: Submission generated compiler messages: 232
+INFO 2025-08-03 07:29:44,265 judge_handler judge: Grading has begun on: 232
+INFO 2025-08-03 07:29:44,304 judge_handler judge: 2 test case(s) completed on: 232
+INFO 2025-08-03 07:29:44,309 judge_handler judge: Grading has ended on: 232
+INFO 2025-08-03 07:29:44,309 judge_list Judge available after grading 232: judge
+INFO 2025-08-03 07:29:45,158 judge_list Free judges: 1
+INFO 2025-08-03 07:29:45,158 judge_list Dispatched submission 233 to: judge
+INFO 2025-08-03 07:29:45,179 judge_handler Submission acknowledged: 233
+INFO 2025-08-03 07:29:45,262 judge_handler judge: Submission generated compiler messages: 233
+INFO 2025-08-03 07:29:45,264 judge_handler judge: Grading has begun on: 233
+INFO 2025-08-03 07:29:45,277 judge_handler judge: 2 test case(s) completed on: 233
+INFO 2025-08-03 07:29:45,281 judge_handler judge: Grading has ended on: 233
+INFO 2025-08-03 07:29:45,281 judge_list Judge available after grading 233: judge
+INFO 2025-08-03 07:29:46,125 judge_list Free judges: 1
+INFO 2025-08-03 07:29:46,125 judge_list Dispatched submission 234 to: judge
+INFO 2025-08-03 07:29:46,146 judge_handler Submission acknowledged: 234
+INFO 2025-08-03 07:29:46,226 judge_handler judge: Submission generated compiler messages: 234
+INFO 2025-08-03 07:29:46,229 judge_handler judge: Grading has begun on: 234
+INFO 2025-08-03 07:29:46,241 judge_handler judge: 2 test case(s) completed on: 234
+INFO 2025-08-03 07:29:46,245 judge_handler judge: Grading has ended on: 234
+INFO 2025-08-03 07:29:46,245 judge_list Judge available after grading 234: judge
+INFO 2025-08-03 07:29:47,103 judge_list Free judges: 1
+INFO 2025-08-03 07:29:47,103 judge_list Dispatched submission 235 to: judge
+INFO 2025-08-03 07:29:47,125 judge_handler Submission acknowledged: 235
+INFO 2025-08-03 07:29:47,206 judge_handler judge: Submission generated compiler messages: 235
+INFO 2025-08-03 07:29:47,208 judge_handler judge: Grading has begun on: 235
+INFO 2025-08-03 07:29:47,222 judge_handler judge: 2 test case(s) completed on: 235
+INFO 2025-08-03 07:29:47,226 judge_handler judge: Grading has ended on: 235
+INFO 2025-08-03 07:29:47,226 judge_list Judge available after grading 235: judge
+INFO 2025-08-03 07:29:48,074 judge_list Free judges: 1
+INFO 2025-08-03 07:29:48,074 judge_list Dispatched submission 236 to: judge
+INFO 2025-08-03 07:29:48,095 judge_handler Submission acknowledged: 236
+INFO 2025-08-03 07:29:48,175 judge_handler judge: Submission generated compiler messages: 236
+INFO 2025-08-03 07:29:48,177 judge_handler judge: Grading has begun on: 236
+INFO 2025-08-03 07:29:48,189 judge_handler judge: 2 test case(s) completed on: 236
+INFO 2025-08-03 07:29:48,195 judge_handler judge: Grading has ended on: 236
+INFO 2025-08-03 07:29:48,195 judge_list Judge available after grading 236: judge
+INFO 2025-08-03 07:29:49,057 judge_list Free judges: 1
+INFO 2025-08-03 07:29:49,057 judge_list Dispatched submission 237 to: judge
+INFO 2025-08-03 07:29:49,078 judge_handler Submission acknowledged: 237
+INFO 2025-08-03 07:29:49,157 judge_handler judge: Submission generated compiler messages: 237
+INFO 2025-08-03 07:29:49,160 judge_handler judge: Grading has begun on: 237
+INFO 2025-08-03 07:29:49,174 judge_handler judge: 2 test case(s) completed on: 237
+INFO 2025-08-03 07:29:49,178 judge_handler judge: Grading has ended on: 237
+INFO 2025-08-03 07:29:49,178 judge_list Judge available after grading 237: judge
+INFO 2025-08-03 07:29:50,062 judge_list Free judges: 1
+INFO 2025-08-03 07:29:50,062 judge_list Dispatched submission 238 to: judge
+INFO 2025-08-03 07:29:50,083 judge_handler Submission acknowledged: 238
+INFO 2025-08-03 07:29:50,158 judge_handler judge: Submission generated compiler messages: 238
+INFO 2025-08-03 07:29:50,161 judge_handler judge: Grading has begun on: 238
+INFO 2025-08-03 07:29:50,181 judge_handler judge: 2 test case(s) completed on: 238
+INFO 2025-08-03 07:29:50,185 judge_handler judge: Grading has ended on: 238
+INFO 2025-08-03 07:29:50,185 judge_list Judge available after grading 238: judge
+INFO 2025-08-03 07:29:51,046 judge_list Free judges: 1
+INFO 2025-08-03 07:29:51,046 judge_list Dispatched submission 239 to: judge
+INFO 2025-08-03 07:29:51,066 judge_handler Submission acknowledged: 239
+INFO 2025-08-03 07:29:51,142 judge_handler judge: Submission generated compiler messages: 239
+INFO 2025-08-03 07:29:51,144 judge_handler judge: Grading has begun on: 239
+INFO 2025-08-03 07:29:51,160 judge_handler judge: 2 test case(s) completed on: 239
+INFO 2025-08-03 07:29:51,164 judge_handler judge: Grading has ended on: 239
+INFO 2025-08-03 07:29:51,164 judge_list Judge available after grading 239: judge
+INFO 2025-08-03 07:29:52,052 judge_list Free judges: 1
+INFO 2025-08-03 07:29:52,052 judge_list Dispatched submission 240 to: judge
+INFO 2025-08-03 07:29:52,073 judge_handler Submission acknowledged: 240
+INFO 2025-08-03 07:29:52,149 judge_handler judge: Submission generated compiler messages: 240
+INFO 2025-08-03 07:29:52,151 judge_handler judge: Grading has begun on: 240
+INFO 2025-08-03 07:29:52,166 judge_handler judge: 2 test case(s) completed on: 240
+INFO 2025-08-03 07:29:52,170 judge_handler judge: Grading has ended on: 240
+INFO 2025-08-03 07:29:52,170 judge_list Judge available after grading 240: judge
+INFO 2025-08-03 07:29:53,038 judge_list Free judges: 1
+INFO 2025-08-03 07:29:53,038 judge_list Dispatched submission 241 to: judge
+INFO 2025-08-03 07:29:53,059 judge_handler Submission acknowledged: 241
+INFO 2025-08-03 07:29:53,135 judge_handler judge: Submission generated compiler messages: 241
+INFO 2025-08-03 07:29:53,137 judge_handler judge: Grading has begun on: 241
+INFO 2025-08-03 07:29:53,151 judge_handler judge: 2 test case(s) completed on: 241
+INFO 2025-08-03 07:29:53,155 judge_handler judge: Grading has ended on: 241
+INFO 2025-08-03 07:29:53,155 judge_list Judge available after grading 241: judge
+INFO 2025-08-03 07:29:54,034 judge_list Free judges: 1
+INFO 2025-08-03 07:29:54,034 judge_list Dispatched submission 242 to: judge
+INFO 2025-08-03 07:29:54,055 judge_handler Submission acknowledged: 242
+INFO 2025-08-03 07:29:54,130 judge_handler judge: Submission generated compiler messages: 242
+INFO 2025-08-03 07:29:54,134 judge_handler judge: Grading has begun on: 242
+INFO 2025-08-03 07:29:54,145 judge_handler judge: 2 test case(s) completed on: 242
+INFO 2025-08-03 07:29:54,150 judge_handler judge: Grading has ended on: 242
+INFO 2025-08-03 07:29:54,150 judge_list Judge available after grading 242: judge
+INFO 2025-08-10 10:05:29,262 judge_handler Judge connected from: ('172.19.0.4', 34766)
+INFO 2025-08-10 10:05:29,285 judge_handler Judge authenticated: ('172.19.0.4', 34766) (judge)
+INFO 2025-08-10 10:20:22,691 daemon Exiting due to SIGINT
+INFO 2025-08-10 10:20:30,425 judge_handler Judge connected from: ('172.19.0.4', 38508)
+INFO 2025-08-10 10:20:30,444 judge_handler Judge authenticated: ('172.19.0.4', 38508) (judge)
+INFO 2025-08-10 10:22:28,498 judge_list Free judges: 1
+INFO 2025-08-10 10:22:28,498 judge_list Dispatched submission 243 to: judge
+INFO 2025-08-10 10:22:28,520 judge_handler Submission acknowledged: 243
+INFO 2025-08-10 10:22:28,680 judge_handler judge: Submission generated compiler messages: 243
+INFO 2025-08-10 10:22:28,682 judge_handler judge: Grading has begun on: 243
+INFO 2025-08-10 10:22:28,699 judge_handler judge: 2 test case(s) completed on: 243
+INFO 2025-08-10 10:22:28,704 judge_handler judge: Grading has ended on: 243
+INFO 2025-08-10 10:22:28,704 judge_list Judge available after grading 243: judge
+INFO 2025-08-10 10:24:02,577 judge_list Free judges: 1
+INFO 2025-08-10 10:24:02,578 judge_list Dispatched submission 244 to: judge
+INFO 2025-08-10 10:24:02,599 judge_handler Submission acknowledged: 244
+INFO 2025-08-10 10:24:02,680 judge_handler judge: Submission generated compiler messages: 244
+INFO 2025-08-10 10:24:02,682 judge_handler judge: Grading has begun on: 244
+ERROR 2025-08-10 10:24:02,685 judge_handler Judge judge failed while handling submission 244
+Traceback (most recent call last):
+  File "/home/dmoj/site/judge/bridge/judge_handler.py", line 458, in on_internal_error
+    raise ValueError('\n\n' + packet['message'])
+ValueError: 
+
+Traceback (most recent call last):
+  File "/judge/dmoj/problem.py", line 271, in open
+    return open(os.path.join(self.problem_root_dir, key), 'rb')
+FileNotFoundError: [Errno 2] No such file or directory: '/problems/aqbil/input1.txt'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/judge/dmoj/judge.py", line 415, in _worker_process_main
+    ipc_msg = next(case_gen)
+  File "/judge/dmoj/judge.py", line 506, in _grade_cases
+    result = self.grader.grade(case)
+  File "/judge/dmoj/graders/standard.py", line 21, in grade
+    input_file = case.input_data_io()
+  File "/judge/dmoj/problem.py", line 463, in input_data_io
+    result = self._input_data_io = self._make_input_data_io()
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/judge/dmoj/problem.py", line 480, in _make_input_data_io
+    return self.problem.problem_data.as_fd(self.config['in'], normalize=not self.has_binary_data)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/judge/dmoj/problem.py", line 280, in as_fd
+    with self.open(key) as f:
+         ~~~~~~~~~^^^^^
+  File "/judge/dmoj/problem.py", line 276, in open
+    raise KeyError('file "%s" could not be found in "%s"' % (key, self.problem_root_dir))
+KeyError: 'file "input1.txt" could not be found in "/problems/aqbil"'
+
+INFO 2025-08-10 10:24:02,701 judge_list Judge available after grading 244: judge
+INFO 2025-08-10 10:26:02,356 judge_list Free judges: 1
+INFO 2025-08-10 10:26:02,356 judge_list Dispatched submission 245 to: judge
+INFO 2025-08-10 10:26:02,377 judge_handler Submission acknowledged: 245
+INFO 2025-08-10 10:26:02,460 judge_handler judge: Submission generated compiler messages: 245
+INFO 2025-08-10 10:26:02,463 judge_handler judge: Grading has begun on: 245
+INFO 2025-08-10 10:26:02,476 judge_handler judge: 2 test case(s) completed on: 245
+INFO 2025-08-10 10:26:02,483 judge_handler judge: Grading has ended on: 245
+INFO 2025-08-10 10:26:02,483 judge_list Judge available after grading 245: judge
+INFO 2025-08-10 10:29:39,030 judge_handler Judge disconnected from: ('172.19.0.4', 38508) with name judge
+INFO 2025-08-10 10:29:47,812 judge_handler Judge connected from: ('172.19.0.4', 55222)
+INFO 2025-08-10 10:29:47,833 judge_handler Judge authenticated: ('172.19.0.4', 55222) (judge)
+INFO 2025-08-10 10:30:28,206 judge_list Free judges: 1
+INFO 2025-08-10 10:30:28,206 judge_list Dispatched submission 246 to: judge
+INFO 2025-08-10 10:30:28,228 judge_handler Submission acknowledged: 246
+INFO 2025-08-10 10:30:28,407 judge_handler judge: Submission generated compiler messages: 246
+INFO 2025-08-10 10:30:28,410 judge_handler judge: Grading has begun on: 246
+INFO 2025-08-10 10:30:28,426 judge_handler judge: 2 test case(s) completed on: 246
+INFO 2025-08-10 10:30:28,431 judge_handler judge: Grading has ended on: 246
+INFO 2025-08-10 10:30:28,431 judge_list Judge available after grading 246: judge
+INFO 2025-08-10 10:31:14,059 judge_handler Judge disconnected from: ('172.19.0.4', 55222) with name judge
+INFO 2025-08-10 10:31:22,891 judge_handler Judge connected from: ('172.19.0.4', 41100)
+INFO 2025-08-10 10:31:22,911 judge_handler Judge authenticated: ('172.19.0.4', 41100) (judge)
+INFO 2025-08-10 10:31:28,507 judge_list Free judges: 1
+INFO 2025-08-10 10:31:28,507 judge_list Dispatched submission 247 to: judge
+INFO 2025-08-10 10:31:28,529 judge_handler Submission acknowledged: 247
+INFO 2025-08-10 10:31:28,622 judge_handler judge: Submission generated compiler messages: 247
+INFO 2025-08-10 10:31:28,625 judge_handler judge: Grading has begun on: 247
+INFO 2025-08-10 10:31:28,640 judge_handler judge: 2 test case(s) completed on: 247
+INFO 2025-08-10 10:31:28,649 judge_handler judge: Grading has ended on: 247
+INFO 2025-08-10 10:31:28,650 judge_list Judge available after grading 247: judge
+INFO 2025-08-10 10:32:04,952 judge_list Free judges: 1
+INFO 2025-08-10 10:32:04,953 judge_list Dispatched submission 248 to: judge
+INFO 2025-08-10 10:32:04,974 judge_handler Submission acknowledged: 248
+INFO 2025-08-10 10:32:05,061 judge_handler judge: Submission generated compiler messages: 248
+INFO 2025-08-10 10:32:05,063 judge_handler judge: Grading has begun on: 248
+INFO 2025-08-10 10:32:05,077 judge_handler judge: 2 test case(s) completed on: 248
+INFO 2025-08-10 10:32:05,081 judge_handler judge: Grading has ended on: 248
+INFO 2025-08-10 10:32:05,081 judge_list Judge available after grading 248: judge
+INFO 2025-08-10 10:33:05,358 judge_list Free judges: 1
+INFO 2025-08-10 10:33:05,358 judge_list Dispatched submission 249 to: judge
+INFO 2025-08-10 10:33:05,380 judge_handler Submission acknowledged: 249
+INFO 2025-08-10 10:33:05,554 judge_handler judge: Submission generated compiler messages: 249
+INFO 2025-08-10 10:33:05,559 judge_handler judge: Grading has begun on: 249
+INFO 2025-08-10 10:33:05,572 judge_handler judge: 2 test case(s) completed on: 249
+INFO 2025-08-10 10:33:05,577 judge_handler judge: Grading has ended on: 249
+INFO 2025-08-10 10:33:05,577 judge_list Judge available after grading 249: judge
+INFO 2025-08-10 10:33:32,389 judge_list Free judges: 1
+INFO 2025-08-10 10:33:32,390 judge_list Dispatched submission 249 to: judge
+INFO 2025-08-10 10:33:32,411 judge_handler Submission acknowledged: 249
+INFO 2025-08-10 10:33:32,499 judge_handler judge: Submission generated compiler messages: 249
+INFO 2025-08-10 10:33:32,501 judge_handler judge: Grading has begun on: 249
+INFO 2025-08-10 10:33:32,515 judge_handler judge: 2 test case(s) completed on: 249
+INFO 2025-08-10 10:33:32,519 judge_handler judge: Grading has ended on: 249
+INFO 2025-08-10 10:33:32,519 judge_list Judge available after grading 249: judge
+INFO 2025-08-10 10:37:15,383 judge_handler Judge disconnected from: ('172.19.0.4', 41100) with name judge
+INFO 2025-08-10 10:37:24,022 judge_handler Judge connected from: ('172.19.0.4', 49744)
+INFO 2025-08-10 10:37:24,042 judge_handler Judge authenticated: ('172.19.0.4', 49744) (judge)
+INFO 2025-08-10 10:37:39,599 judge_list Free judges: 1
+INFO 2025-08-10 10:37:39,599 judge_list Dispatched submission 250 to: judge
+INFO 2025-08-10 10:37:39,622 judge_handler Submission acknowledged: 250
+INFO 2025-08-10 10:37:39,704 judge_handler judge: Submission generated compiler messages: 250
+INFO 2025-08-10 10:37:39,707 judge_handler judge: Grading has begun on: 250
+INFO 2025-08-10 10:37:39,720 judge_handler judge: 2 test case(s) completed on: 250
+INFO 2025-08-10 10:37:39,725 judge_handler judge: Grading has ended on: 250
+INFO 2025-08-10 10:37:39,725 judge_list Judge available after grading 250: judge
+INFO 2025-08-11 12:05:14,781 judge_handler Judge disconnected from: ('172.19.0.4', 49744) with name judge
+INFO 2025-08-11 12:05:23,451 judge_handler Judge connected from: ('172.19.0.4', 47580)
+INFO 2025-08-11 12:05:23,470 judge_handler Judge authenticated: ('172.19.0.4', 47580) (judge)
+INFO 2025-08-11 12:06:09,506 judge_list Free judges: 1
+INFO 2025-08-11 12:06:09,506 judge_list Dispatched submission 251 to: judge
+INFO 2025-08-11 12:06:09,528 judge_handler Submission acknowledged: 251
+INFO 2025-08-11 12:06:09,615 judge_handler judge: Submission generated compiler messages: 251
+INFO 2025-08-11 12:06:09,617 judge_handler judge: Grading has begun on: 251
+INFO 2025-08-11 12:06:09,632 judge_handler judge: 2 test case(s) completed on: 251
+INFO 2025-08-11 12:06:09,634 judge_handler judge: Grading has ended on: 251
+INFO 2025-08-11 12:06:09,634 judge_list Judge available after grading 251: judge
+INFO 2025-08-11 12:06:27,175 judge_list Free judges: 1
+INFO 2025-08-11 12:06:27,175 judge_list Dispatched submission 251 to: judge
+INFO 2025-08-11 12:06:27,196 judge_handler Submission acknowledged: 251
+INFO 2025-08-11 12:06:27,356 judge_handler judge: Submission generated compiler messages: 251
+INFO 2025-08-11 12:06:27,357 judge_handler judge: Grading has begun on: 251
+INFO 2025-08-11 12:06:27,372 judge_handler judge: 2 test case(s) completed on: 251
+INFO 2025-08-11 12:06:27,375 judge_handler judge: Grading has ended on: 251
+INFO 2025-08-11 12:06:27,375 judge_list Judge available after grading 251: judge
+INFO 2025-08-11 12:17:15,731 judge_list Free judges: 1
+INFO 2025-08-11 12:17:15,731 judge_list Dispatched submission 252 to: judge
+INFO 2025-08-11 12:17:15,752 judge_handler Submission acknowledged: 252
+INFO 2025-08-11 12:17:15,836 judge_handler judge: Submission generated compiler messages: 252
+INFO 2025-08-11 12:17:15,837 judge_handler judge: Grading has begun on: 252
+INFO 2025-08-11 12:17:15,852 judge_handler judge: 2 test case(s) completed on: 252
+INFO 2025-08-11 12:17:15,856 judge_handler judge: Grading has ended on: 252
+INFO 2025-08-11 12:17:15,856 judge_list Judge available after grading 252: judge
+INFO 2025-08-13 06:32:32,023 judge_handler Judge connected from: ('172.19.0.5', 46096)
+INFO 2025-08-13 06:32:32,044 judge_handler Judge authenticated: ('172.19.0.5', 46096) (judge)

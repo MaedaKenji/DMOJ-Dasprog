@@ -9,6 +9,7 @@ from django.utils.functional import lazy
 from django.utils.translation import gettext_lazy as _
 from django.views.generic import RedirectView
 from martor.views import markdown_search_user
+from . import views  # Add this line
 
 from judge.feed import AtomBlogFeed, AtomCommentFeed, AtomProblemFeed, BlogFeed, CommentFeed, ProblemFeed
 from judge.sitemap import BlogPostSitemap, ContestSitemap, HomePageSitemap, OrganizationSitemap, ProblemSitemap, \
@@ -88,6 +89,12 @@ def paged_list_view(view, name):
         path('<int:page>', view.as_view(), name=name),
     ])
 
+from django.http import HttpResponse
+
+def loaderio_verification(request):
+    return HttpResponse("loaderio-44990ba2e0a7384333bdf1f158fd79ab", content_type="text/plain")
+
+# from .views import about_view
 
 urlpatterns = [
     path('', blog.PostList.as_view(template_name='home.html', title=_('Home')), kwargs={'page': 1}, name='home'),
@@ -96,7 +103,9 @@ urlpatterns = [
     path('i18n/', include('django.conf.urls.i18n')),
     path('accounts/', include(register_patterns)),
     path('', include('social_django.urls')),
-
+    # path('about/', about_view, name='about'),
+    path('about/', views.about_view, name='about'),
+    path('loaderio-44990ba2e0a7384333bdf1f158fd79ab.txt', loaderio_verification),
     path('problems/', problem.ProblemList.as_view(), name='problem_list'),
     path('problems/random/', problem.RandomProblem.as_view(), name='problem_random'),
 

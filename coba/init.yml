@@ -1,0 +1,7 @@
+archive: test_problem.zip
+hints:
+- unicode
+test_cases:
+- in: test problem/testp1.1.in
+  out: test problem/testp1.1.out
+  points: 100
