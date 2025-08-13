@@ -26,6 +26,24 @@
         window.results_json = {{ results_json }};
     </script>
 
+<script type="text/javascript">
+    $(function () {
+        // ...existing code...
+
+        // Add reset button functionality
+          // Add reset button functionality
+        $('#reset').click(function(e) {
+            e.preventDefault();
+            
+            // Get the base URL without query parameters
+            const baseUrl = window.location.href.split('?')[0];
+            
+            // Redirect to the base URL
+            window.location.href = baseUrl;
+        });
+    });
+</script>
+
     {% compress js %}
         <script type="text/javascript" src="{{ static('event.js') }}"></script>
         {% if request.user.is_authenticated and perms.judge.rejudge_submission %}
@@ -80,6 +98,23 @@
                     placeholder: '{{ _('Filter by language...') }}',
                     matcher: idAndTextMatcher,
                 }).css({'visibility': 'visible'});
+
+                // Initialize problem name input with autocomplete if available
+                {% if all_problems %}
+                $('#problem').select2({
+                    multiple: 1,
+                    placeholder: '{{ _('Filter by problem...') }}',
+                    matcher: idAndTextMatcher,
+                }).css({'visibility': 'visible'});
+                {% else %}
+                // Handle Enter key submission for text input
+                $('#problem').keypress(function(e) {
+                    if (e.which === 13) { // Enter key
+                        e.preventDefault();
+                        document.forms['form'].submit();
+                    }
+                });
+                {% endif %}
             });
 
             // Draw the statistics graph.
@@ -289,6 +324,14 @@
             display: block;
             margin: 0 auto;
         }
+        
+        /* Style for problem filter input */
+        #problem {
+            width: 100%;
+            padding: 5px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+        }
     </style>
 {% endblock %}
 
@@ -322,8 +365,30 @@
                                     {% endfor %}
                                 </select>
                             </div>
+                            
+                            <!-- New Problem Name Filter -->
+                            <div class="filter-form-group">
+                                <label for="problem"><i>{{ _('Problem') }}</i></label>
+                                {% if all_problems %}
+                                    <!-- If problems list is available, use select dropdown -->
+                                    <select id="problem" name="problem" multiple>
+                                        {% for code, name in all_problems %}
+                                            <option {% if code in selected_problems %}selected{% endif %}
+                                                    value="{{ code }}">{{ name }}</option>
+                                        {% endfor %}
+                                    </select>
+                                {% else %}
+                                    <!-- Fallback to text input -->
+                                    <input type="text" id="problem" name="problem" 
+                                           placeholder="{{ _('Enter problem name...') }}"
+                                           {% if selected_problem %}value="{{ selected_problem }}"{% endif %}
+                                           autocomplete="off">
+                                {% endif %}
+                            </div>
+                            
                             <div class="form-submit-group">
                                 <a id="go" onclick="form.submit()" class="button">{{ _('Go') }}</a>
+                                <a id="reset" class="button">{{ _('Reset') }}</a>
                             </div>
                         </form>
                     </div>

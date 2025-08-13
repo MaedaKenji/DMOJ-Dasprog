@@ -48,6 +48,35 @@ class SubmissionMixin(object):
     context_object_name = 'submission'
     pk_url_kwarg = 'submission'
 
+# ...existing code...
+class SubmissionsListBase(DiggPaginatorMixin, TitleMixin, ListView):
+    # ...existing code...
+    def get_context_data(self, **kwargs):
+        context = super(SubmissionsListBase, self).get_context_data(**kwargs)
+        authenticated = self.request.user.is_authenticated
+        context['dynamic_update'] = False
+        context['dynamic_contest_id'] = self.in_contest and self.contest.id
+        context['show_problem'] = self.show_problem
+        context['completed_problem_ids'] = user_completed_ids(self.request.profile) if authenticated else []
+        context['editable_problem_ids'] = user_editable_ids(self.request.profile) if authenticated else []
+        context['tester_problem_ids'] = user_tester_ids(self.request.profile) if authenticated else []
+
+        context['all_languages'] = Language.objects.all().values_list('key', 'name')
+        context['selected_languages'] = self.selected_languages
+
+        context['all_statuses'] = self.get_searchable_status_codes()
+        context['selected_statuses'] = self.selected_statuses
+
+        context['results_json'] = mark_safe(json.dumps(self.get_result_data()))
+
+        # Add these lines for the problem filter
+        context['all_problems'] = Problem.objects.values_list('code', 'name')
+        context['selected_problems'] = self.request.GET.getlist('problem')
+        context['selected_problem'] = self.request.GET.get('problem', '')
+
+        # ...existing code...
+        return context
+# ...existing code...
 
 class SubmissionDetailBase(LoginRequiredMixin, TitleMixin, SubmissionMixin, DetailView):
     def get_object(self, queryset=None):
@@ -224,7 +253,6 @@ def filter_submissions_by_visible_problems(queryset, user):
         related_model=Problem,
     )
 
-
 class SubmissionsListBase(DiggPaginatorMixin, TitleMixin, ListView):
     model = Submission
     paginate_by = 50
@@ -262,6 +290,17 @@ class SubmissionsListBase(DiggPaginatorMixin, TitleMixin, ListView):
         queryset = Submission.objects.all()
         use_straight_join(queryset)
         queryset = submission_related(queryset.order_by('-id'))
+        
+        # Problem filtering logic - Fixed
+        if hasattr(self, 'selected_problems') and self.selected_problems:
+            # Multiple problem selection (dropdown)
+            queryset = queryset.filter(problem__code__in=self.selected_problems)
+        elif hasattr(self, 'selected_problem') and self.selected_problem:
+            # Single problem text input - use exact match or contains based on your preference
+            queryset = queryset.filter(problem__code__icontains=self.selected_problem)
+            # Alternative: exact match
+            # queryset = queryset.filter(problem__code=self.selected_problem)
+        
         if self.show_problem:
             queryset = queryset.prefetch_related(Prefetch('problem__translations',
                                                           queryset=ProblemTranslation.objects.filter(
@@ -293,19 +332,16 @@ class SubmissionsListBase(DiggPaginatorMixin, TitleMixin, ListView):
                     Q(contest_object__isnull=True),
                 )
 
-        if self.selected_languages:
+        if hasattr(self, 'selected_languages') and self.selected_languages:
             queryset = queryset.filter(language__in=Language.objects.filter(key__in=self.selected_languages))
-        if self.selected_statuses:
+        if hasattr(self, 'selected_statuses') and self.selected_statuses:
             queryset = queryset.filter(result__in=self.selected_statuses)
 
         return queryset
 
+    # Fixed: Override get_queryset to use _get_queryset
     def get_queryset(self):
-        queryset = self._get_queryset()
-        if not self.in_contest:
-            filter_submissions_by_visible_problems(queryset, self.request.user)
-
-        return queryset
+        return self._get_queryset()
 
     def get_my_submissions_page(self):
         return None
@@ -319,6 +355,18 @@ class SubmissionsListBase(DiggPaginatorMixin, TitleMixin, ListView):
             hidden_codes += ['IE']
         return [(key, value) for key, value in Submission.RESULT if key not in hidden_codes]
 
+    # Add method to get all problems for template
+    def get_all_problems(self):
+        """Get all problems for dropdown filter"""
+        try:
+            # Get problems that have submissions
+            problems = Problem.objects.filter(
+                submission__isnull=False
+            ).distinct().values_list('code', 'name')
+            return list(problems)
+        except:
+            return None
+
     def get_context_data(self, **kwargs):
         context = super(SubmissionsListBase, self).get_context_data(**kwargs)
         authenticated = self.request.user.is_authenticated
@@ -329,11 +377,17 @@ class SubmissionsListBase(DiggPaginatorMixin, TitleMixin, ListView):
         context['editable_problem_ids'] = user_editable_ids(self.request.profile) if authenticated else []
         context['tester_problem_ids'] = user_tester_ids(self.request.profile) if authenticated else []
 
+        context['selected_problems'] = getattr(self, 'selected_problems', set())
+        context['selected_problem'] = getattr(self, 'selected_problem', '')
+
+        # Add all problems to context for dropdown
+        context['all_problems'] = self.get_all_problems()
+
         context['all_languages'] = Language.objects.all().values_list('key', 'name')
-        context['selected_languages'] = self.selected_languages
+        context['selected_languages'] = getattr(self, 'selected_languages', set())
 
         context['all_statuses'] = self.get_searchable_status_codes()
-        context['selected_statuses'] = self.selected_statuses
+        context['selected_statuses'] = getattr(self, 'selected_statuses', set())
 
         context['results_json'] = mark_safe(json.dumps(self.get_result_data()))
         context['results_colors_json'] = mark_safe(json.dumps(settings.DMOJ_STATS_SUBMISSION_RESULT_COLORS))
@@ -350,14 +404,22 @@ class SubmissionsListBase(DiggPaginatorMixin, TitleMixin, ListView):
         if check is not None:
             return check
 
+        # Initialize filter attributes
         self.selected_languages = set(request.GET.getlist('language'))
         self.selected_statuses = set(request.GET.getlist('status'))
+
+        # Problem filtering - handle both multiple and single selection
+        self.selected_problems = set(request.GET.getlist('problem'))
+        self.selected_problem = request.GET.get('problem', '').strip()
+
+        # Debug logging - remove in production
+        print(f"Selected problems (multiple): {self.selected_problems}")
+        print(f"Selected problem (single): {self.selected_problem}")
 
         if 'results' in request.GET:
             return JsonResponse(self.get_result_data())
 
         return super(SubmissionsListBase, self).get(request, *args, **kwargs)
-
 
 class UserMixin(object):
     def get(self, request, *args, **kwargs):

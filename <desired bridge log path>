@@ -2299,3 +2299,55 @@ INFO 2025-08-11 12:17:15,856 judge_handler judge: Grading has ended on: 252
 INFO 2025-08-11 12:17:15,856 judge_list Judge available after grading 252: judge
 INFO 2025-08-13 06:32:32,023 judge_handler Judge connected from: ('172.19.0.5', 46096)
 INFO 2025-08-13 06:32:32,044 judge_handler Judge authenticated: ('172.19.0.5', 46096) (judge)
+INFO 2025-08-13 08:00:56,053 daemon Exiting due to SIGINT
+INFO 2025-08-13 08:01:04,471 judge_handler Judge connected from: ('172.19.0.5', 33168)
+INFO 2025-08-13 08:01:04,492 judge_handler Judge authenticated: ('172.19.0.5', 33168) (judge)
+INFO 2025-08-13 08:12:57,034 daemon Exiting due to SIGINT
+INFO 2025-08-13 08:13:13,726 judge_handler Judge connected from: ('172.19.0.5', 51578)
+INFO 2025-08-13 08:13:13,746 judge_handler Judge authenticated: ('172.19.0.5', 51578) (judge)
+INFO 2025-08-13 08:15:46,370 judge_list Free judges: 1
+INFO 2025-08-13 08:15:46,370 judge_list Dispatched submission 252 to: judge
+INFO 2025-08-13 08:15:46,392 judge_handler Submission acknowledged: 252
+INFO 2025-08-13 08:15:46,557 judge_handler judge: Submission generated compiler messages: 252
+INFO 2025-08-13 08:15:46,562 judge_handler judge: Grading has begun on: 252
+INFO 2025-08-13 08:15:46,575 judge_handler judge: 2 test case(s) completed on: 252
+INFO 2025-08-13 08:15:46,580 judge_handler judge: Grading has ended on: 252
+INFO 2025-08-13 08:15:46,580 judge_list Judge available after grading 252: judge
+INFO 2025-08-13 08:16:10,775 judge_list Free judges: 1
+INFO 2025-08-13 08:16:10,775 judge_list Dispatched submission 253 to: judge
+INFO 2025-08-13 08:16:10,796 judge_handler Submission acknowledged: 253
+INFO 2025-08-13 08:16:10,874 judge_handler judge: Submission generated compiler messages: 253
+INFO 2025-08-13 08:16:10,877 judge_handler judge: Grading has begun on: 253
+INFO 2025-08-13 08:16:10,889 judge_handler judge: 2 test case(s) completed on: 253
+INFO 2025-08-13 08:16:10,894 judge_handler judge: Grading has ended on: 253
+INFO 2025-08-13 08:16:10,894 judge_list Judge available after grading 253: judge
+INFO 2025-08-13 08:16:23,539 judge_list Free judges: 1
+INFO 2025-08-13 08:16:23,539 judge_list Dispatched submission 254 to: judge
+INFO 2025-08-13 08:16:23,560 judge_handler Submission acknowledged: 254
+INFO 2025-08-13 08:16:23,636 judge_handler judge: Submission generated compiler messages: 254
+INFO 2025-08-13 08:16:23,640 judge_handler judge: Grading has begun on: 254
+INFO 2025-08-13 08:16:23,650 judge_handler judge: 2 test case(s) completed on: 254
+INFO 2025-08-13 08:16:23,655 judge_handler judge: Grading has ended on: 254
+INFO 2025-08-13 08:16:23,655 judge_list Judge available after grading 254: judge
+INFO 2025-08-13 09:03:48,252 daemon Exiting due to SIGINT
+INFO 2025-08-13 09:04:03,040 judge_handler Judge connected from: ('172.19.0.5', 54268)
+INFO 2025-08-13 09:04:03,059 judge_handler Judge authenticated: ('172.19.0.5', 54268) (judge)
+INFO 2025-08-13 09:14:28,291 daemon Exiting due to SIGINT
+INFO 2025-08-13 09:20:43,921 judge_handler Judge connected from: ('172.19.0.5', 50558)
+INFO 2025-08-13 09:20:43,941 judge_handler Judge authenticated: ('172.19.0.5', 50558) (judge)
+INFO 2025-08-13 09:20:57,433 judge_list Free judges: 1
+INFO 2025-08-13 09:20:57,433 judge_list Dispatched submission 257 to: judge
+INFO 2025-08-13 09:20:57,455 judge_handler Submission acknowledged: 257
+INFO 2025-08-13 09:20:57,629 judge_handler judge: Submission generated compiler messages: 257
+INFO 2025-08-13 09:20:57,632 judge_handler judge: Grading has begun on: 257
+INFO 2025-08-13 09:20:57,645 judge_handler judge: 2 test case(s) completed on: 257
+INFO 2025-08-13 09:20:57,650 judge_handler judge: Grading has ended on: 257
+INFO 2025-08-13 09:20:57,650 judge_list Judge available after grading 257: judge
+INFO 2025-08-13 09:21:31,023 judge_list Free judges: 1
+INFO 2025-08-13 09:21:31,024 judge_list Dispatched submission 258 to: judge
+INFO 2025-08-13 09:21:31,044 judge_handler Submission acknowledged: 258
+INFO 2025-08-13 09:21:31,215 judge_handler judge: Submission generated compiler messages: 258
+INFO 2025-08-13 09:21:31,218 judge_handler judge: Grading has begun on: 258
+INFO 2025-08-13 09:21:31,234 judge_handler judge: 2 test case(s) completed on: 258
+INFO 2025-08-13 09:21:31,239 judge_handler judge: Grading has ended on: 258
+INFO 2025-08-13 09:21:31,239 judge_list Judge available after grading 258: judge
