@@ -2359,3 +2359,5 @@ INFO 2025-08-14 05:27:46,917 judge_handler Judge connected from: ('172.19.0.5', 
 INFO 2025-08-14 05:27:46,939 judge_handler Judge authenticated: ('172.19.0.5', 48346) (judge)
 INFO 2025-08-15 03:57:40,531 judge_handler Judge connected from: ('172.19.0.3', 43958)
 INFO 2025-08-15 03:57:40,552 judge_handler Judge authenticated: ('172.19.0.3', 43958) (judge)
+INFO 2025-08-23 13:03:25,025 judge_handler Judge connected from: ('172.19.0.3', 34592)
+INFO 2025-08-23 13:03:25,045 judge_handler Judge authenticated: ('172.19.0.3', 34592) (judge)

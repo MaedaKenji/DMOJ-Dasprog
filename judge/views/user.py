@@ -463,6 +463,7 @@ class FixedContestRanking(ContestRanking):
         return self.contest
 
 
+
 def users(request):
     if request.user.is_authenticated:
         participation = request.profile.current_contest
