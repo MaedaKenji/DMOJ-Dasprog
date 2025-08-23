@@ -2351,3 +2351,11 @@ INFO 2025-08-13 09:21:31,218 judge_handler judge: Grading has begun on: 258
 INFO 2025-08-13 09:21:31,234 judge_handler judge: 2 test case(s) completed on: 258
 INFO 2025-08-13 09:21:31,239 judge_handler judge: Grading has ended on: 258
 INFO 2025-08-13 09:21:31,239 judge_list Judge available after grading 258: judge
+INFO 2025-08-13 11:06:34,346 daemon Exiting due to SIGINT
+INFO 2025-08-13 11:06:48,426 judge_handler Judge connected from: ('172.19.0.5', 37064)
+INFO 2025-08-13 11:06:48,447 judge_handler Judge authenticated: ('172.19.0.5', 37064) (judge)
+INFO 2025-08-14 05:27:30,149 daemon Exiting due to SIGINT
+INFO 2025-08-14 05:27:46,917 judge_handler Judge connected from: ('172.19.0.5', 48346)
+INFO 2025-08-14 05:27:46,939 judge_handler Judge authenticated: ('172.19.0.5', 48346) (judge)
+INFO 2025-08-15 03:57:40,531 judge_handler Judge connected from: ('172.19.0.3', 43958)
+INFO 2025-08-15 03:57:40,552 judge_handler Judge authenticated: ('172.19.0.3', 43958) (judge)

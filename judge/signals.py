@@ -1,6 +1,10 @@
 import errno
 import os
 
+from django.db.models.signals import post_save
+from django.contrib.auth.models import User
+from judge.models import Profile
+
 from django.conf import settings
 from django.contrib.sites.models import Site
 from django.core.cache import cache
@@ -12,6 +16,34 @@ from .caching import finished_submission
 from .models import BlogPost, Comment, Contest, ContestSubmission, EFFECTIVE_MATH_ENGINES, Judge, Language, License, \
     MiscConfig, Organization, Problem, Profile, Submission, WebAuthnCredential
 
+
+@receiver(post_save, sender=User)
+def create_user_profile(sender, instance, created, **kwargs):
+    """
+    Automatically create a Profile when a User is created
+    """
+    if created:
+        try:
+            # Check if profile already exists (safety check)
+            if not hasattr(instance, 'profile') or not instance.profile:
+                Profile.objects.create(user=instance)
+        except Exception as e:
+            # Log the error but don't crash the user creation
+            print(f"Error creating profile for user {instance.username}: {e}")
+
+
+@receiver(post_save, sender=User)
+def save_user_profile(sender, instance, **kwargs):
+    """
+    Save the profile when the user is saved
+    """
+    try:
+        if hasattr(instance, 'profile') and instance.profile:
+            instance.profile.save()
+        elif not kwargs.get('created', False):  # Only for existing users without profiles
+            Profile.objects.get_or_create(user=instance)
+    except Exception as e:
+        print(f"Error saving profile for user {instance.username}: {e}")
 
 def get_pdf_path(basename):
     return os.path.join(settings.DMOJ_PDF_PROBLEM_CACHE, basename)
